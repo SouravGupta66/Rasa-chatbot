@@ -1,0 +1,6670 @@
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "greet",
+        "examples": [
+          "hello",
+          "hi",
+          "hey",
+          "good morning",
+          "good evening"
+        ]
+      },
+      {
+        "name": "bye",
+        "examples": [
+          "bye",
+          "goodbye",
+          "see you later",
+          "take care",
+          "catch you later"
+        ]
+      },
+      {
+        "name": "ask_boat_ride_location",
+        "examples": [
+          "Where can I go for a boat ride?",
+          "Where is the boat ride?",
+          "Location of the boat ride please.",
+          "Where's the boat ride in Dhaka?",
+          "Can you tell me the location of the boat ride?",
+          "I'd like to know where the boat ride is.",
+          "New example phrase"
+        ]
+      },
+      {
+        "name": "ask_boat_ride_type",
+        "examples": [
+          "What kind of boat is used for the ride?",
+          "What type of boat can I expect?",
+          "Is it a motorboat or a rowboat?",
+          "What kind of boat is available for the ride?",
+          "Tell me about the boat used."
+        ]
+      },
+      {
+        "name": "ask_boat_ride_river",
+        "examples": [
+          "Which river is the boat ride on?",
+          "What river does the boat ride go on?",
+          "On which river is the boat ride located?",
+          "Tell me the name of the river.",
+          "Where is the Buriganga river located?"
+        ]
+      },
+      {
+        "name": "ask_boats",
+        "examples": [
+          "How many boats are there?",
+          "Are there many boats?",
+          "Tell me about the boats.",
+          "What kind of boats are on the river?",
+          "Describe the boats on the river.",
+          "What can you tell me about the boats?"
+        ]
+      },
+      {
+        "name": "ask_vendors",
+        "examples": [
+          "What about vendors?",
+          "Are there vendors?",
+          "Tell me about the vendors.",
+          "What do the vendors sell?",
+          "Do vendors sell things from their boats?",
+          "What are the vendors doing?"
+        ]
+      },
+      {
+        "name": "ask_ferries",
+        "examples": [
+          "What ferries are there?",
+          "Are there ferries?",
+          "Tell me about the ferries.",
+          "What kind of ferries are on the river?",
+          "What do the ferries carry?",
+          "Describe the ferries."
+        ]
+      },
+      {
+        "name": "request_video",
+        "examples": [
+          "Can I see a video of the river port?",
+          "Show me the video of the river port.",
+          "I'd like to watch the video.",
+          "Where's the video?",
+          "Play the video.",
+          "Is there a video I can watch?",
+          "Could you provide a video?"
+        ]
+      },
+      {
+        "name": "ask_ahsan_manzil",
+        "examples": [
+          "Tell me about Ahsan Manzil",
+          "What is Ahsan Manzil?",
+          "What's the Pink Palace?",
+          "Give me information on Ahsan Manzil.",
+          "I want to know about the Pink Palace",
+          "Tell me more about the Pink Palace."
+        ]
+      },
+      {
+        "name": "ask_dhaka_university_places",
+        "examples": [
+          "What places are in Dhaka University?",
+          "What can I visit at Dhaka University?",
+          "Tell me about the areas within Dhaka University.",
+          "List the places to see in Dhaka University.",
+          "What are the attractions inside Dhaka University?",
+          "Show me the spots to visit at Dhaka University."
+        ]
+      },
+      {
+        "name": "ask_curzon_hall",
+        "examples": [
+          "Tell me about Curzon Hall.",
+          "What's special about Curzon Hall?",
+          "Describe Curzon Hall.",
+          "What is Curzon Hall known for?",
+          "Give me information on Curzon Hall.",
+          "What's the architectural style of Curzon Hall?"
+        ]
+      },
+      {
+        "name": "ask_architectural_style",
+        "examples": [
+          "What is the architectural style?",
+          "What style of architecture is it?",
+          "Can you describe the architecture?",
+          "What architectural features are present?",
+          "Tell me about its design.",
+          "What's the building's style?"
+        ]
+      },
+      {
+        "name": "ask_building_history",
+        "examples": [
+          "What's the history of this building?",
+          "Tell me about the building's past.",
+          "Could you share the building's history?",
+          "What happened to the building before?",
+          "Can you tell me about the building's background?",
+          "I'd like to know the history of this building.",
+          "What's interesting about this building's past?"
+        ]
+      },
+      {
+        "name": "ask_building_use_before_1911",
+        "examples": [
+          "What was the building used for before 1911?",
+          "What happened in the building before 1911?",
+          "Who used this building before 1911?",
+          "Can you tell me about the building's use before 1911?",
+          "What was here before 1911?"
+        ]
+      },
+      {
+        "name": "ask_building_use_after_1921",
+        "examples": [
+          "What's the building used for now?",
+          "What is the building's current purpose?",
+          "How is the building used today?",
+          "What's the building used for after 1921?",
+          "What does the university use this building for?"
+        ]
+      },
+      {
+        "name": "ask_tourist_attraction",
+        "examples": [
+          "Is this place a tourist attraction?",
+          "Is it a popular tourist spot?",
+          "Is this place for tourists?",
+          "Do tourists visit here?",
+          "Is this a tourist destination?",
+          "Is it considered a tourist place?"
+        ]
+      },
+      {
+        "name": "ask_sadarghat_directions",
+        "examples": [
+          "How do I get to Sadarghat River Station?",
+          "What's the way to Sadarghat?",
+          "Give me directions to Sadarghat River Station.",
+          "Can you guide me to Sadarghat?",
+          "I need directions to Sadarghat River Station.",
+          "How can I reach Sadarghat?",
+          "Direct me to Sadarghat River Station, please."
+        ]
+      },
+      {
+        "name": "ask_port_location",
+        "examples": [
+          "Where is the main river port in Dhaka?",
+          "What's the location of the main river port?",
+          "Can you tell me where the river port is located?",
+          "Location of Dhaka's main river port?",
+          "Where is it situated?",
+          "I need the address of the main river port in Dhaka."
+        ]
+      },
+      {
+        "name": "ask_port_size",
+        "examples": [
+          "How large is this river port?",
+          "What's the size of the Dhaka river port?",
+          "How big is the river station?",
+          "What are the dimensions of the port?",
+          "Is it a large port?",
+          "Can you describe its size?"
+        ]
+      },
+      {
+        "name": "ask_market_type",
+        "examples": [
+          "What kind of market is this?",
+          "What type of market is this place?",
+          "Can you describe the market?",
+          "What do they sell at the market?",
+          "What is sold in this market?",
+          "What kind of things are sold here?"
+        ]
+      },
+      {
+        "name": "ask_market_location",
+        "examples": [
+          "Where is this market located?",
+          "Where is the market?",
+          "What is the location of the market?",
+          "In which part of Bangladesh is it?",
+          "What part of Bangladesh is the market in?",
+          "Can you tell me the location of this market?"
+        ]
+      },
+      {
+        "name": "ask_market_size",
+        "examples": [
+          "How big is this market?",
+          "How large is the market?",
+          "What's the size of the market?",
+          "Is it a big market?",
+          "Describe the scale of the market.",
+          "Can you tell me about the market's size?"
+        ]
+      },
+      {
+        "name": "ask_shop_types",
+        "examples": [
+          "What kinds of shops are there?",
+          "What types of stores can I find?",
+          "What shops are available?",
+          "Tell me about the shops.",
+          "Are there any retail stores?",
+          "What kind of retail is there?"
+        ]
+      },
+      {
+        "name": "ask_shop_location",
+        "examples": [
+          "Where are the shops located?",
+          "Where can I find the shops?",
+          "What's the location of the shops?",
+          "On which side of the road are they?",
+          "Where are the retail stores?",
+          "Can you tell me the shop's address?"
+        ]
+      },
+      {
+        "name": "ask_smb_iptps",
+        "examples": [
+          "Is IPTSP good for small businesses?",
+          "What are the benefits of IPTSP for SMBs?",
+          "How can IPTSP help small to medium-sized businesses?",
+          "Is IPTSP a cost-effective solution for my small business?",
+          "Does IPTSP scale well for SMBs?",
+          "What communication systems are best for SMBs?"
+        ]
+      },
+      {
+        "name": "ask_large_enterprise_iptps",
+        "examples": [
+          "How does IPTSP benefit large enterprises?",
+          "What are the advantages of IPTSP for large organizations?",
+          "Is IPTSP suitable for centralized communication control?",
+          "What kind of communication systems do large enterprises use?",
+          "How scalable is IPTSP for large organizations?",
+          "What's the best communication solution for large organizations?"
+        ]
+      },
+      {
+        "name": "ask_callcenter_iptps",
+        "examples": [
+          "Is IPTSP good for call centers?",
+          "How does IPTSP help businesses with high call volumes?",
+          "What are the benefits of IPTSP for a call center?",
+          "What communication systems are best for call centers?",
+          "Does IPTSP offer flexibility for call centers?",
+          "Is IPTSP scalable for high call volume businesses?"
+        ]
+      },
+      {
+        "name": "ask_remoteworker_iptps",
+        "examples": [
+          "Can IPTSP help businesses with remote workers?",
+          "Is IPTSP suitable for employees working remotely?",
+          "How does IPTSP support remote workforces?",
+          "What communication solutions are best for remote workers?",
+          "Does IPTSP allow communication from anywhere?",
+          "What are the benefits of IPTSP for remote teams?"
+        ]
+      },
+      {
+        "name": "ask_iptps_reliability",
+        "examples": [
+          "How reliable is ADN Telecom's IPTSP?",
+          "What is the uptime of ADN Telecom's IPTSP service?",
+          "What is the quality of ADN Telecom's IPTSP service?",
+          "Is ADN Telecom's IPTSP infrastructure robust?",
+          "Can I rely on ADN Telecom's IPTSP for my business?",
+          "What is the service level agreement for ADN Telecom's IPTSP?"
+        ]
+      },
+      {
+        "name": "ask_iptps_global_reach",
+        "examples": [
+          "Does ADN Telecom's IPTSP offer international calling?",
+          "What are the international calling rates with ADN Telecom's IPTSP?",
+          "Can I use ADN Telecom's IPTSP for international business communication?",
+          "Does ADN Telecom provide global communication services?",
+          "Is ADN Telecom's IPTSP suitable for businesses with international operations?"
+        ]
+      },
+      {
+        "name": "ask_iptps_customersupport",
+        "examples": [
+          "What is ADN Telecom's customer support like for IPTSP?",
+          "What are ADN Telecom's IPTSP customer support hours?",
+          "How can I contact ADN Telecom's IPTSP support?",
+          "Does ADN Telecom offer 24/7 support for IPTSP?",
+          "What kind of assistance is available for ADN Telecom's IPTSP?"
+        ]
+      },
+      {
+        "name": "ask_security_measures",
+        "examples": [
+          "What security measures do you have?",
+          "How do you protect customer data?",
+          "What security is in place?",
+          "How secure is your system?",
+          "Is my data safe?",
+          "What about security?",
+          "Do you use encryption?"
+        ]
+      },
+      {
+        "name": "compare_telephony_IPTSP",
+        "examples": [
+          "What's the difference between traditional telephony and IPTSP?",
+          "How does traditional telephony differ from IPTSP?",
+          "Explain the difference between traditional phone systems and IPTSP.",
+          "Compare traditional telephony and IPTSP for me.",
+          "What are the key distinctions between traditional telephony and IPTSP?",
+          "Can you tell me how traditional telephony and IPTSP are different?"
+        ]
+      },
+      {
+        "name": "existing_phone_system_compatibility",
+        "examples": [
+          "Can I use my current phone system with ADN's IPTSP services?",
+          "Is my existing phone system compatible with ADN's IPTSP?",
+          "Will my phone system work with ADN's IPTSP services?",
+          "Does ADN's IPTSP integrate with my existing phone system?",
+          "Can I integrate my phone system with ADN's IPTSP?",
+          "How do I integrate my existing phone system with ADN's IPTSP?"
+        ]
+      },
+      {
+        "name": "signup_process",
+        "examples": [
+          "How can I sign up for ADN's IPTSP services?",
+          "What's the signup process for ADN's IPTSP?",
+          "How do I subscribe to ADN's IPTSP services?",
+          "How do I become an ADN IPTSP customer?",
+          "What are the steps to sign up for ADN's IPTSP?"
+        ]
+      },
+      {
+        "name": "international_calling_voip",
+        "examples": [
+          "Does ADN Telecom offer international calling through VoIP?",
+          "Can I make international calls using ADN's VoIP?",
+          "Does ADN provide international VoIP calling?",
+          "Does ADN's VoIP support international calls?",
+          "Does ADN offer international calling with their VoIP service?"
+        ]
+      },
+      {
+        "name": "ask_iptps_setup_fee",
+        "examples": [
+          "Is there any setup fee for IPTSP services?",
+          "What's the setup cost for IPTSP?",
+          "Do I have to pay anything to set up IPTSP?",
+          "Is there a setup charge for IPTSP services?",
+          "How much does it cost to set up IPTSP?",
+          "What are the setup fees for IPTSP?"
+        ]
+      },
+      {
+        "name": "ask_corporate_internet_solutions",
+        "examples": [
+          "What corporate internet solutions do you offer?",
+          "Tell me about your internet solutions for businesses.",
+          "I need internet solutions for my company, what are my options?",
+          "What kind of business internet packages do you have?",
+          "Do you provide internet services for corporations?",
+          "Explain your corporate internet plans."
+        ]
+      },
+      {
+        "name": "ask_bandwidth_options",
+        "examples": [
+          "What bandwidth options are available?",
+          "What speeds do you offer for business internet?",
+          "Do you offer dedicated bandwidth?",
+          "Can I get a dedicated internet connection?",
+          "What's your bandwidth range for businesses?",
+          "I need high bandwidth, what can you provide?"
+        ]
+      },
+      {
+        "name": "ask_vpn_services",
+        "examples": [
+          "Do you offer VPN services?",
+          "What VPN options do you have?",
+          "I need a secure connection, do you provide VPNs?",
+          "Tell me about your virtual private network services.",
+          "What are your VPN packages?",
+          "Do you offer business VPNs?"
+        ]
+      },
+      {
+        "name": "ask_meaning_of_number_two",
+        "examples": [
+          "What does number 2 mean?",
+          "Explain the significance of the number 2.",
+          "Tell me about the number two.",
+          "What's special about the number 2?",
+          "Can you tell me something about the number 2?",
+          "What is the meaning of 2?",
+          "What does 2 represent?"
+        ]
+      },
+      {
+        "name": "ask_data_center_hosting",
+        "examples": [
+          "Do you offer data center hosting?",
+          "What data center hosting options do you have?",
+          "I need data center hosting, what are my choices?",
+          "Tell me about your data center hosting services.",
+          "Do you provide data center hosting solutions?",
+          "I'm interested in your data center hosting."
+        ]
+      },
+      {
+        "name": "ask_cloud_services",
+        "examples": [
+          "What cloud services do you offer?",
+          "Do you provide cloud services?",
+          "Tell me about your cloud offerings.",
+          "I need cloud services, what do you provide?",
+          "What are your cloud service options?",
+          "I'm interested in your cloud services."
+        ]
+      },
+      {
+        "name": "ask_disaster_recovery",
+        "examples": [
+          "What disaster recovery solutions do you offer?",
+          "Do you provide disaster recovery services?",
+          "How do you help with disaster recovery?",
+          "Tell me about your disaster recovery solutions.",
+          "I need disaster recovery, what are my options?",
+          "What's your disaster recovery plan?"
+        ]
+      },
+      {
+        "name": "ask_voip_services",
+        "examples": [
+          "What VoIP services do you offer?",
+          "Tell me about your VoIP options.",
+          "I need information on your Voice over IP services.",
+          "Do you provide VoIP for businesses?",
+          "What are your business VoIP services?",
+          "Explain your Voice over IP solutions."
+        ]
+      },
+      {
+        "name": "ask_iptps_provider",
+        "examples": [
+          "Are you an IPTSP?",
+          "What does IPTSP stand for?",
+          "Is ADN Telecom an IP Telephony Service Provider?",
+          "I'm looking for an IPTSP. Are you one?",
+          "Tell me more about your IPTSP department."
+        ]
+      },
+      {
+        "name": "ask_cost_saving",
+        "examples": [
+          "How much can I save using this service?",
+          "What are the cost savings?",
+          "Is this cheaper than traditional phone lines?",
+          "How does the cost compare to regular phone lines?",
+          "What's the price advantage?",
+          "Explain the cost benefits."
+        ]
+      },
+      {
+        "name": "ask_technology",
+        "examples": [
+          "What technology is used for this service?",
+          "How does internet phone calling work?",
+          "What's the underlying technology?",
+          "Explain the technical aspects.",
+          "What's the technical basis of this?",
+          "How does this phone service use the internet?"
+        ]
+      },
+      {
+        "name": "ask_business_telephony",
+        "examples": [
+          "What business telephony solutions do you offer?",
+          "Tell me about your business phone systems.",
+          "I need information on hosted PBX.",
+          "Do you provide call management systems?",
+          "What are your options for virtual numbers?",
+          "Explain your business communication solutions."
+        ]
+      },
+      {
+        "name": "ask_international_calling",
+        "examples": [
+          "How can I make international calls cost-effectively?",
+          "What international calling plans do you have?",
+          "I need affordable international calls.",
+          "Do you offer competitive rates for international calls?",
+          "Tell me about your global calling options.",
+          "Explain your international calling plans."
+        ]
+      },
+      {
+        "name": "ask_sip_trunking",
+        "examples": [
+          "What is SIP trunking?",
+          "Do you offer SIP trunking services?",
+          "Tell me about your SIP trunking solutions.",
+          "I need scalable and flexible phone systems.",
+          "How can SIP trunking benefit my growing business?",
+          "Explain your SIP trunking options."
+        ]
+      },
+      {
+        "name": "ask_mobile_voip",
+        "examples": [
+          "Do you have VoIP services for mobile phones?",
+          "Can I use your VoIP on my mobile?",
+          "Tell me about your mobile VoIP solutions.",
+          "I need a seamless communication experience on my mobile.",
+          "What mobile VoIP options do you provide?",
+          "Explain your mobile VoIP services."
+        ]
+      },
+      {
+        "name": "ask_meaning_of_life",
+        "examples": [
+          "What is the meaning of life?",
+          "Why are we here?",
+          "What's the point of everything?",
+          "What is life all about?",
+          "Tell me about the meaning of life.",
+          "Explain the meaning of life."
+        ]
+      },
+      {
+        "name": "ask_about_purpose",
+        "examples": [
+          "What is your purpose?",
+          "What do you do?",
+          "What's your job?",
+          "Why were you created?",
+          "What are you for?",
+          "What is your role?"
+        ]
+      },
+      {
+        "name": "ask_about_creation",
+        "examples": [
+          "Who created you?",
+          "How were you made?",
+          "Where did you come from?",
+          "What is your origin?",
+          "Who built you?",
+          "Tell me about your creation."
+        ]
+      },
+      {
+        "name": "ask_capabilities",
+        "examples": [
+          "What can you do?",
+          "What are your abilities?",
+          "What are your capabilities?",
+          "What are you capable of?",
+          "What is your potential?",
+          "How powerful are you?"
+        ]
+      },
+      {
+        "name": "ask_limitations",
+        "examples": [
+          "What are your limitations?",
+          "What can't you do?",
+          "What are your weaknesses?",
+          "What are you not capable of?",
+          "What are your shortcomings?",
+          "What are your restrictions?"
+        ]
+      },
+      {
+        "name": "ask_managed_it_services",
+        "examples": [
+          "What are managed IT services?",
+          "Tell me about managed IT services.",
+          "Can you explain managed IT services?",
+          "What do managed IT services entail?",
+          "I'd like to know more about managed IT services.",
+          "What is included in managed IT services?"
+        ]
+      },
+      {
+        "name": "ask_network_monitoring",
+        "examples": [
+          "What is network monitoring?",
+          "Tell me about network monitoring.",
+          "Explain network monitoring.",
+          "What does network monitoring do?",
+          "How does network monitoring work?",
+          "Can you describe network monitoring?",
+          "What is the purpose of network monitoring?"
+        ]
+      },
+      {
+        "name": "ask_adn_telecom_overview",
+        "examples": [
+          "Tell me about ADN Telecom.",
+          "What is ADN Telecom?",
+          "Give me an overview of ADN Telecom.",
+          "Can you provide information on ADN Telecom?",
+          "I'd like to know about ADN Telecom.",
+          "What do you know about ADN Telecom?",
+          "Tell me something about ADN Telecom."
+        ]
+      },
+      {
+        "name": "ask_firewall_security",
+        "examples": [
+          "What firewall and security services do you offer?",
+          "Tell me about your firewall security.",
+          "What security measures do you have in place?",
+          "How do you protect business networks?",
+          "Explain your advanced firewall and security services.",
+          "Can you describe your security services?",
+          "What's your approach to network security?"
+        ]
+      },
+      {
+        "name": "ask_business_types",
+        "examples": [
+          "What types of businesses can use this?",
+          "Which businesses are supported?",
+          "For what kind of businesses is this app?",
+          "Who is this application for?",
+          "What size businesses can use this?",
+          "Is this for large or small businesses?"
+        ]
+      },
+      {
+        "name": "define_iptsp",
+        "examples": [
+          "What is IPTSP?",
+          "What does IPTSP stand for?",
+          "Could you define IPTSP?",
+          "Explain IPTSP to me.",
+          "Tell me about IPTSP.",
+          "What's IPTSP?",
+          "Can you tell me the meaning of IPTSP?"
+        ]
+      },
+      {
+        "name": "ask_ipt_services",
+        "examples": [
+          "What services does ADN Telecom's IPTSP offer?",
+          "Tell me about ADN Telecom's IPTSP services.",
+          "What is included in ADN Telecom's IPTSP?",
+          "Can you explain ADN Telecom's IPTSP service?",
+          "What are the features of ADN Telecom's IPTSP?",
+          "I'm interested in ADN Telecom's IPTSP, what does it provide?"
+        ]
+      },
+      {
+        "name": "ask_ipt_cost_effectiveness",
+        "examples": [
+          "Is ADN Telecom's IPTSP cost-effective?",
+          "How cost-effective is ADN Telecom's IPTSP?",
+          "What are the cost savings of using ADN Telecom's IPTSP?",
+          "Does ADN Telecom's IPTSP offer affordable solutions?",
+          "Is IPTSP from ADN Telecom a budget-friendly option?"
+        ]
+      },
+      {
+        "name": "ask_ipt_target_users",
+        "examples": [
+          "Who is ADN Telecom's IPTSP service for?",
+          "What kind of users benefit from ADN Telecom's IPTSP?",
+          "Which types of customers use ADN Telecom's IPTSP?",
+          "Is ADN Telecom's IPTSP suitable for businesses?",
+          "Does ADN Telecom's IPTSP cater to individuals as well?"
+        ]
+      },
+      {
+        "name": "ask_ipt_communication_methods",
+        "examples": [
+          "What communication methods does ADN Telecom's IPTSP use?",
+          "How does ADN Telecom's IPTSP facilitate communication?",
+          "What types of communication are possible with ADN Telecom's IPTSP?",
+          "Does ADN Telecom's IPTSP support video calls?",
+          "Does ADN Telecom's IPTSP offer voice communication?"
+        ]
+      },
+      {
+        "name": "ask_cost_effectiveness",
+        "examples": [
+          "How cost-effective is ADN's IPTSP?",
+          "Does ADN's IPTSP reduce calling costs?",
+          "Is ADN's IPTSP cheaper than traditional calls?",
+          "How much can I save with ADN's IPTSP?",
+          "What are the cost benefits of ADN's IPTSP?",
+          "Explain the cost savings of ADN's IPTSP."
+        ]
+      },
+      {
+        "name": "ask_call_quality",
+        "examples": [
+          "What's the call quality like with ADN's IPTSP?",
+          "How clear are the calls with ADN's IPTSP?",
+          "Is the voice quality good on ADN's IPTSP?",
+          "Describe the quality of calls using ADN's IPTSP.",
+          "Is ADN's IPTSP better than traditional phones in terms of call quality?",
+          "Does ADN's IPTSP provide high-quality calls?"
+        ]
+      },
+      {
+        "name": "ask_scalability",
+        "examples": [
+          "Are IPTSP services scalable?",
+          "Can IPTSP services handle growth?",
+          "Do IPTSP services scale well?",
+          "How scalable are IPTSP services?",
+          "What is the scalability of IPTSP services?",
+          "Can I scale my IPTSP service as my business grows?"
+        ]
+      },
+      {
+        "name": "ask_flexibility",
+        "examples": [
+          "Are IPTSP services flexible?",
+          "How flexible are IPTSP services?",
+          "What is the flexibility of IPTSP services?",
+          "Can I customize my IPTSP service?",
+          "Do IPTSP services offer customization options?",
+          "Are IPTSP services adaptable to changing needs?"
+        ]
+      },
+      {
+        "name": "ask_multi_location",
+        "examples": [
+          "Can IPTSP services support multiple locations?",
+          "Do IPTSP services work across multiple sites?",
+          "Are IPTSP services suitable for multi-location businesses?",
+          "Is IPTSP suitable for businesses with multiple offices?",
+          "Can I use IPTSP in different locations?",
+          "How does IPTSP handle multi-location businesses?"
+        ]
+      },
+      {
+        "name": "ask_multiple_extensions",
+        "examples": [
+          "Can IPTSP handle multiple phone extensions?",
+          "Do IPTSP services support many extensions?",
+          "How many extensions can IPTSP support?",
+          "Is IPTSP good for businesses needing lots of extensions?",
+          "What is the maximum number of extensions supported by IPTSP?",
+          "Can I add more extensions to my IPTSP service?"
+        ]
+      },
+      {
+        "name": "ask_unified_communications",
+        "examples": [
+          "What is unified communications?",
+          "Tell me about unified communications.",
+          "Explain unified communications.",
+          "What are the benefits of unified communications?",
+          "What does unified communications mean?",
+          "Can you describe unified communications?",
+          "What is ADN Telecom's unified communications offering?"
+        ]
+      },
+      {
+        "name": "ask_meaning_3",
+        "examples": [
+          "What does number 3 mean?",
+          "Can you explain the significance of 3?",
+          "Tell me about the number 3.",
+          "What's special about the number 3?",
+          "Explain the number 3.",
+          "The meaning of 3?"
+        ]
+      },
+      {
+        "name": "ask_company_background",
+        "examples": [
+          "Tell me about the company background.",
+          "What's the company's history?",
+          "Can you give me some background information on the company?",
+          "I'd like to know more about the company's background.",
+          "What is the company's background?",
+          "Give me some information on the company's history.",
+          "Tell me about the company's past."
+        ]
+      },
+      {
+        "name": "ask_hosted_pbx",
+        "examples": [
+          "What is a hosted PBX?",
+          "Tell me about hosted PBX systems.",
+          "Explain hosted PBX.",
+          "What are the advantages of hosted PBX?",
+          "How does a hosted PBX work?",
+          "What is a cloud-based business phone system?"
+        ]
+      },
+      {
+        "name": "ask_voip_gateway",
+        "examples": [
+          "What is a VoIP gateway?",
+          "Tell me about VoIP gateways.",
+          "Explain VoIP gateways.",
+          "What are the benefits of using a VoIP gateway?",
+          "How does a VoIP gateway work?",
+          "What is a VoIP gateway used for?"
+        ]
+      },
+      {
+        "name": "ask_call_management",
+        "examples": [
+          "What call management solutions do you offer?",
+          "Tell me about your call management features.",
+          "What features are included in your call management?",
+          "What is included in your call management solutions?",
+          "Do you offer call forwarding?",
+          "Do you have voicemail?"
+        ]
+      },
+      {
+        "name": "ask_video_conferencing",
+        "examples": [
+          "What video conferencing solutions do you offer?",
+          "Tell me about your video conferencing options.",
+          "Do you have high-definition video conferencing?",
+          "I need information on your video conferencing services.",
+          "What are your video conferencing capabilities?",
+          "Explain your video conferencing integration with IPTSP."
+        ]
+      },
+      {
+        "name": "ask_iptp_users",
+        "examples": [
+          "Who uses IPTSP?",
+          "Who are the users of IPTSP?",
+          "Tell me about the users of IPTSP.",
+          "What kind of people use IPTSP?",
+          "Who is IPTSP for?",
+          "Explain the target audience for IPTSP.",
+          "Can you describe the user base of IPTSP?"
+        ]
+      },
+      {
+        "name": "ask_company_name",
+        "examples": [
+          "What's the company name?",
+          "Tell me the company's name.",
+          "What is the name of the company?",
+          "Could you tell me the company name?",
+          "Company name please.",
+          "I need the company name."
+        ]
+      },
+      {
+        "name": "ask_company_industry",
+        "examples": [
+          "What industry is this company in?",
+          "What industry does the company operate in?",
+          "What's their industry?",
+          "Tell me the company's industry.",
+          "Could you tell me the industry?",
+          "In what industry does ADN Telecom operate?"
+        ]
+      },
+      {
+        "name": "ask_headquarters_location",
+        "examples": [
+          "Where is your headquarters located?",
+          "What's the address of your headquarters?",
+          "Could you tell me the location of your headquarters?",
+          "Where are you based?",
+          "What's your headquarters?",
+          "I'd like to know where your head office is.",
+          "Location of your HQ?"
+        ]
+      },
+      {
+        "name": "ask_year_founded",
+        "examples": [
+          "When was this company founded?",
+          "What year was the company founded?",
+          "What's the founding year?",
+          "When did the company start?",
+          "In what year did this company begin operations?",
+          "Can you tell me the year of establishment?",
+          "What is the company's founding date?"
+        ]
+      },
+      {
+        "name": "ask_website",
+        "examples": [
+          "What's your website?",
+          "Can I get your website address?",
+          "Where can I find your website?",
+          "What is the URL for ADN Telecom?",
+          "Could you provide a link to your website?",
+          "I need your website URL."
+        ]
+      },
+      {
+        "name": "ask_services",
+        "examples": [
+          "What services do you offer?",
+          "What kind of services does ADN Telecom provide?",
+          "Can you list your services?",
+          "Tell me about your services.",
+          "What are your telecommunication services?",
+          "I'd like to know more about what you offer."
+        ]
+      },
+      {
+        "name": "ask_location",
+        "examples": [
+          "Where is ADN Telecom located?",
+          "What's your company's location?",
+          "What region do you operate in?",
+          "Where are you based?",
+          "In which areas do you provide services?",
+          "What's your coverage area?"
+        ]
+      },
+      {
+        "name": "ask_services_offered",
+        "examples": [
+          "What services does your company offer?",
+          "What kind of telecommunication solutions do you provide?",
+          "Can you tell me about your services?",
+          "I'd like to know more about what you offer.",
+          "What are your offerings?",
+          "What solutions do you provide?"
+        ]
+      },
+      {
+        "name": "ask_internet_services",
+        "examples": [
+          "What internet services do you offer?",
+          "Tell me about your internet packages.",
+          "I'm interested in your internet plans.",
+          "What internet options are available?",
+          "Do you provide internet service?",
+          "Can I get internet through ADN Telecom?"
+        ]
+      },
+      {
+        "name": "ask_broadband_services",
+        "examples": [
+          "What broadband services do you offer?",
+          "Tell me about your broadband options.",
+          "Do you provide broadband internet?",
+          "I need information on your broadband plans.",
+          "What kind of broadband do you have?",
+          "I'm interested in your broadband packages."
+        ]
+      },
+      {
+        "name": "ask_fiber_optic_connections",
+        "examples": [
+          "Do you use fiber optic cables?",
+          "Is your internet fiber optic?",
+          "What type of connection do you use?",
+          "Tell me about your fiber optic network.",
+          "I want a fiber optic connection, do you offer that?",
+          "Do you have fiber optic broadband?"
+        ]
+      },
+      {
+        "name": "ask_number_divisions",
+        "examples": [
+          "How many divisions are there in Bangladesh?",
+          "What's the number of divisions in Bangladesh?",
+          "Tell me the number of divisions Bangladesh has.",
+          "Can you tell me about the divisions of Bangladesh?",
+          "Number of divisions?",
+          "Bangladesh divisions?"
+        ]
+      },
+      {
+        "name": "ask_number_districts",
+        "examples": [
+          "How many districts are there in Bangladesh?",
+          "What is the number of districts in Bangladesh?",
+          "Tell me the total number of districts in Bangladesh.",
+          "Can you provide the number of districts in Bangladesh?",
+          "Number of districts?",
+          "Bangladesh districts?"
+        ]
+      },
+      {
+        "name": "ask_population",
+        "examples": [
+          "What is the population of Bangladesh?",
+          "How many people live in Bangladesh?",
+          "Tell me the population of Bangladesh in 2022.",
+          "What's Bangladesh's population?",
+          "Bangladesh population?"
+        ]
+      },
+      {
+        "name": "ask_national_fish",
+        "examples": [
+          "What is the national fish of Bangladesh?",
+          "What fish represents Bangladesh?",
+          "Tell me about Bangladesh's national fish.",
+          "Which fish is the national fish of Bangladesh?",
+          "National fish of Bangladesh?"
+        ]
+      },
+      {
+        "name": "ask_capital",
+        "examples": [
+          "What is the capital of Bangladesh?",
+          "Where is the capital of Bangladesh located?",
+          "Tell me the capital city of Bangladesh.",
+          "What's the capital of Bangladesh?",
+          "Capital of Bangladesh?"
+        ]
+      },
+      {
+        "name": "ask_official_language",
+        "examples": [
+          "What is the official language of Bangladesh?",
+          "What language is spoken in Bangladesh?",
+          "Tell me the official language of Bangladesh.",
+          "Which language is official in Bangladesh?",
+          "Official language of Bangladesh?"
+        ]
+      },
+      {
+        "name": "ask_currency",
+        "examples": [
+          "What is the currency of Bangladesh?",
+          "What currency is used in Bangladesh?",
+          "Tell me the currency of Bangladesh.",
+          "What's the currency in Bangladesh?",
+          "Currency of Bangladesh?"
+        ]
+      },
+      {
+        "name": "ask_national_flower",
+        "examples": [
+          "What is the national flower of Bangladesh?",
+          "What flower represents Bangladesh?",
+          "Tell me about Bangladesh's national flower.",
+          "Which flower is the national flower of Bangladesh?",
+          "National flower of Bangladesh?"
+        ]
+      },
+      {
+        "name": "ask_national_animal",
+        "examples": [
+          "What is the national animal of Bangladesh?",
+          "What animal represents Bangladesh?",
+          "Tell me Bangladesh's national animal.",
+          "Which animal is the national animal of Bangladesh?",
+          "National animal of Bangladesh?"
+        ]
+      },
+      {
+        "name": "ask_national_bird",
+        "examples": [
+          "What is the national bird of Bangladesh?",
+          "What bird represents Bangladesh?",
+          "Tell me about Bangladesh's national bird.",
+          "Which bird is the national bird of Bangladesh?",
+          "National bird of Bangladesh?"
+        ]
+      },
+      {
+        "name": "ask_major_cities",
+        "examples": [
+          "What are the major cities in Pakistan?",
+          "List the major cities of Pakistan.",
+          "Tell me the major cities.",
+          "Name some major cities in Pakistan.",
+          "Which cities are considered major in Pakistan?",
+          "Major cities of Pakistan please.",
+          "I need a list of major Pakistani cities."
+        ]
+      },
+      {
+        "name": "ask_religion_distribution",
+        "examples": [
+          "What is the religious distribution in the country?",
+          "What are the main religions practiced here?",
+          "Can you tell me about the religious demographics?",
+          "What percentage of the population is Muslim?",
+          "What religions are represented in the country?",
+          "Give me information on religious makeup.",
+          "How is the population divided religiously?"
+        ]
+      },
+      {
+        "name": "ask_islamabad_info",
+        "examples": [
+          "Tell me about Islamabad",
+          "What's Islamabad?",
+          "Give me some information on Islamabad",
+          "Islamabad Capital Territory?",
+          "Details about Islamabad Capital Territory"
+        ]
+      },
+      {
+        "name": "ask_economy",
+        "examples": [
+          "What about the economy of Muzaffarabad?",
+          "How is the economy of Muzaffarabad?",
+          "Tell me about Muzaffarabad's economy.",
+          "Can you give me some information on the economy of Muzaffarabad?",
+          "What's the economic situation in Muzaffarabad?",
+          "Describe the economy of Muzaffarabad."
+        ]
+      },
+      {
+        "name": "ask_government_type",
+        "examples": [
+          "What type of government does Pakistan have?",
+          "What is Pakistan's government system?",
+          "How is Pakistan governed?",
+          "What's Pakistan's political system?",
+          "Tell me about Pakistan's government."
+        ]
+      },
+      {
+        "name": "ask_calling_code",
+        "examples": [
+          "What is Pakistan's calling code?",
+          "What's the country code for Pakistan?",
+          "How do I call someone in Pakistan?",
+          "Calling code for Pakistan?",
+          "Pakistan calling code?"
+        ]
+      },
+      {
+        "name": "ask_internet_tld",
+        "examples": [
+          "What is Pakistan's internet TLD?",
+          "What is the top-level domain for Pakistan?",
+          "What's Pakistan's country code for websites?",
+          "Internet TLD of Pakistan?",
+          "Pakistan's internet domain?"
+        ]
+      },
+      {
+        "name": "ask_independence_date",
+        "examples": [
+          "When did Bangladesh gain independence?",
+          "What's Bangladesh's independence day?",
+          "When was Bangladesh independent?",
+          "What date did Bangladesh become independent?",
+          "Can I know the independence day of Bangladesh?",
+          "Tell me the independence date of Bangladesh."
+        ]
+      },
+      {
+        "name": "ask_borders",
+        "examples": [
+          "Which countries border South Asia?",
+          "What are the neighboring countries of South Asia?",
+          "What countries does South Asia share borders with?",
+          "Who are South Asia's neighbors?",
+          "Tell me about South Asia's borders.",
+          "What are the boundaries of South Asia?"
+        ]
+      },
+      {
+        "name": "ask_area",
+        "examples": [
+          "What is the area of the country?",
+          "How large is this country?",
+          "What's the country's size?",
+          "Could you tell me the area of the country?",
+          "What is the country's land area?",
+          "How much area does the country cover?",
+          "Can you provide the country's area?"
+        ]
+      },
+      {
+        "name": "ask_major_rivers",
+        "examples": [
+          "What are the major rivers?",
+          "Tell me about the major rivers.",
+          "List the major rivers of the region.",
+          "Which rivers are considered major rivers?",
+          "Can you name some major rivers?",
+          "Major rivers please.",
+          "What are the main rivers?"
+        ]
+      },
+      {
+        "name": "list_mountain_ranges",
+        "examples": [
+          "What are the mountain ranges?",
+          "List the mountain ranges.",
+          "Tell me about mountain ranges.",
+          "Can you name some mountain ranges?",
+          "Which mountain ranges are there?",
+          "What mountain ranges do you know?"
+        ]
+      },
+      {
+        "name": "ask_highest_peak",
+        "examples": [
+          "What is the highest peak?",
+          "Tell me the highest peak.",
+          "What's the name of the highest peak?",
+          "Which peak is the highest?",
+          "Can you tell me the highest mountain?",
+          "What's the highest mountain in the area?",
+          "I want to know the highest peak."
+        ]
+      },
+      {
+        "name": "ask_population_rank",
+        "examples": [
+          "What is the population rank of this country?",
+          "How does the population rank globally?",
+          "What's the world rank for population?",
+          "Where does this country rank in terms of population?",
+          "Can you tell me the global population ranking?",
+          "What's its population ranking worldwide?"
+        ]
+      },
+      {
+        "name": "ask_fifth_most_populous_country",
+        "examples": [
+          "What is the fifth most populous country?",
+          "Tell me the fifth most populous country in the world.",
+          "Which country is fifth in population?",
+          "Can you name the fifth largest country by population?",
+          "I need to know the fifth most populated country.",
+          "What country ranks fifth in terms of population?"
+        ]
+      },
+      {
+        "name": "ask_democracy_introduction",
+        "examples": [
+          "When was parliamentary democracy introduced in Nepal?",
+          "What year did Nepal introduce parliamentary democracy?",
+          "When did Nepal start having a parliamentary system?",
+          "Can you tell me about the introduction of parliamentary democracy in Nepal?",
+          "What's the history of parliamentary democracy in Nepal?",
+          "When was parliamentary democracy established in Nepal?"
+        ]
+      },
+      {
+        "name": "ask_democracy_suspension",
+        "examples": [
+          "When was parliamentary democracy suspended in Nepal?",
+          "Has parliamentary democracy in Nepal ever been suspended?",
+          "Were there any times when Nepal's parliamentary democracy was stopped?",
+          "When did the Nepalese monarchs suspend democracy?",
+          "What years did Nepal's parliamentary democracy get suspended?",
+          "How many times was parliamentary democracy suspended in Nepal?"
+        ]
+      },
+      {
+        "name": "ask_nepalese_civil_war_outcome",
+        "examples": [
+          "What was the result of the Nepalese Civil War?",
+          "What happened after the Nepalese Civil War?",
+          "What was the outcome of the conflict in Nepal?",
+          "How did the Nepalese Civil War end?",
+          "What changes did the Nepalese Civil War bring?",
+          "Can you tell me about the resolution of the Nepalese Civil War?"
+        ]
+      },
+      {
+        "name": "ask_nepalese_monarchy_end",
+        "examples": [
+          "When did Nepal's monarchy end?",
+          "How did Nepal become a republic?",
+          "Was Nepal always a republic?",
+          "What year did Nepal abolish its Hindu monarchy?",
+          "What ended the world's last Hindu monarchy?",
+          "Tell me about the end of Nepal's Hindu monarchy."
+        ]
+      },
+      {
+        "name": "ask_nepali_political_system",
+        "examples": [
+          "What is Nepal's form of government?",
+          "How is Nepal governed?",
+          "What type of republic is Nepal?",
+          "Tell me about Nepal's political system.",
+          "Describe Nepal's government structure.",
+          "What kind of government does Nepal have?"
+        ]
+      },
+      {
+        "name": "ask_number_of_provinces",
+        "examples": [
+          "How many provinces are there in Nepal?",
+          "Into how many provinces is Nepal divided?",
+          "What's the number of provinces in Nepal?",
+          "Can you tell me the number of provinces in Nepal?",
+          "Nepal has how many provinces?"
+        ]
+      },
+      {
+        "name": "ask_nepali_constitution_adoption_year",
+        "examples": [
+          "When was the Nepali constitution adopted?",
+          "In what year was Nepal's constitution adopted?",
+          "What year did Nepal adopt its constitution?",
+          "What's the year of adoption of the Nepali constitution?",
+          "When was the Nepal constitution implemented?"
+        ]
+      },
+      {
+        "name": "ask_un_admission_year",
+        "examples": [
+          "When did Nepal join the UN?",
+          "What year did Nepal become a UN member?",
+          "Nepal's UN admission year?",
+          "In what year was Nepal admitted to the United Nations?",
+          "When was Nepal admitted to the UN?",
+          "Can you tell me the year Nepal joined the UN?"
+        ]
+      },
+      {
+        "name": "ask_india_treaty_year",
+        "examples": [
+          "When did Nepal and India sign a friendship treaty?",
+          "What year was the Nepal-India friendship treaty signed?",
+          "Year of Nepal-India treaty?",
+          "In what year did Nepal sign a treaty with India?",
+          "When did the friendship treaty between Nepal and India happen?"
+        ]
+      },
+      {
+        "name": "ask_china_treaty_year",
+        "examples": [
+          "When did Nepal and China sign a friendship treaty?",
+          "What year was the Nepal-China friendship treaty signed?",
+          "Year of Nepal-China treaty?",
+          "In what year did Nepal sign a treaty with China?",
+          "When did the friendship treaty between Nepal and China happen?",
+          "When was the treaty signed between Nepal and China?"
+        ]
+      },
+      {
+        "name": "ask_saarc_headquarters",
+        "examples": [
+          "Where is the SAARC headquarters located?",
+          "What country hosts the SAARC secretariat?",
+          "In which nation is the permanent secretariat of SAARC?",
+          "Could you tell me the location of the SAARC secretariat?",
+          "Where is SAARC's permanent secretariat?",
+          "Which country houses SAARC's headquarters?"
+        ]
+      },
+      {
+        "name": "ask_nepal_alignments",
+        "examples": [
+          "What international movements is Nepal a part of?",
+          "Which organizations is Nepal a member of?",
+          "What groups is Nepal affiliated with?",
+          "Can you list Nepal's international affiliations?",
+          "What are Nepal's memberships in international bodies?",
+          "Name some organizations Nepal belongs to."
+        ]
+      },
+      {
+        "name": "ask_saarc_membership",
+        "examples": [
+          "Is Nepal a member of SAARC?",
+          "Does Nepal belong to SAARC?",
+          "Is Nepal in SAARC?",
+          "Was Nepal a founding member of SAARC?",
+          "What's Nepal's status in SAARC?",
+          "What role does Nepal play in SAARC?"
+        ]
+      },
+      {
+        "name": "ask_neighboring_countries",
+        "examples": [
+          "Which countries border Nepal?",
+          "What countries are next to Nepal?",
+          "Who are Nepal's neighbors?",
+          "Name the countries that share a border with Nepal.",
+          "What countries surround Nepal?",
+          "Nepal's bordering nations?"
+        ]
+      },
+      {
+        "name": "ask_nepali_geography",
+        "examples": [
+          "What is the geography of Nepal like?",
+          "Describe the geography of Nepal.",
+          "Tell me about Nepal's terrain.",
+          "What kind of landforms are in Nepal?",
+          "What is Nepal's landscape like?",
+          "Can you explain Nepal's diverse geography?",
+          "Nepal's geographical features?"
+        ]
+      },
+      {
+        "name": "ask_highest_mountains_nepal",
+        "examples": [
+          "Which mountains are in Nepal?",
+          "What are the highest mountains in Nepal?",
+          "Does Nepal have any tall mountains?",
+          "Name some mountains located in Nepal.",
+          "Tell me about the mountains of Nepal.",
+          "Are there any famous mountains in Nepal?"
+        ]
+      },
+      {
+        "name": "ask_mount_everest_location",
+        "examples": [
+          "Where is Mount Everest located?",
+          "Is Mount Everest in Nepal?",
+          "What country is Mount Everest in?",
+          "In which country can I find Mount Everest?",
+          "Where is Mount Everest situated?",
+          "Mount Everest location?"
+        ]
+      },
+      {
+        "name": "ask_largest_city",
+        "examples": [
+          "What's the largest city in Nepal?",
+          "Which city is the biggest in Nepal?",
+          "Name the largest city of Nepal.",
+          "Nepal's largest city?",
+          "Largest city in Nepal please.",
+          "Tell me about the largest city in Nepal."
+        ]
+      },
+      {
+        "name": "ask_origin_name_nepal",
+        "examples": [
+          "Where does the name Nepal come from?",
+          "What is the history of the name Nepal?",
+          "Tell me about the origin of the name 'Nepal'.",
+          "When was the name Nepal first recorded?",
+          "The name Nepal's origin?",
+          "History of Nepal's name?"
+        ]
+      },
+      {
+        "name": "ask_buddha_birthplace",
+        "examples": [
+          "Where was Buddha born?",
+          "Where is Buddha's birthplace?",
+          "In which country was Gautama Buddha born?",
+          "Buddha's birthplace location?",
+          "Tell me about Buddha's birthplace.",
+          "Where was Gautama Buddha born in Nepal?"
+        ]
+      },
+      {
+        "name": "ask_predominant_religion",
+        "examples": [
+          "What is the main religion in Nepal?",
+          "What religion is predominantly practiced in Nepal?",
+          "Predominant religion of Nepal?",
+          "Tell me the major religion in Nepal.",
+          "Which religion is most common in Nepal?",
+          "What's the most popular religion in Nepal?"
+        ]
+      },
+      {
+        "name": "ask_nepali_tibet_relation",
+        "examples": [
+          "What is the relationship between Nepal and Tibet?",
+          "How did Tibet influence Nepal?",
+          "Tell me about the cultural ties between northern Nepal and Tibet.",
+          "Was Nepal influenced by Tibetan culture?",
+          "Describe the historical connection between northern Nepal and Tibet.",
+          "What cultural aspects of Tibet are found in northern Nepal?"
+        ]
+      },
+      {
+        "name": "ask_kathmandu_valley_culture",
+        "examples": [
+          "What is the cultural background of Kathmandu Valley?",
+          "Who inhabited Kathmandu Valley historically?",
+          "Tell me about the culture of the Kathmandu Valley.",
+          "What is the significance of Kathmandu Valley?",
+          "Describe the historical inhabitants of Kathmandu Valley.",
+          "Which culture influenced Kathmandu Valley?"
+        ]
+      },
+      {
+        "name": "ask_newar_confederacy",
+        "examples": [
+          "Tell me about the Newar confederacy.",
+          "Who were the Newars?",
+          "What was Nepal Mandala?",
+          "Describe the Nepal Mandala.",
+          "What is the significance of the Newar confederacy in Nepal's history?",
+          "What do you know about the prosperous Newar confederacy?"
+        ]
+      },
+      {
+        "name": "ask_silk_road_dominance",
+        "examples": [
+          "Who dominated the Himalayan branch of the ancient Silk Road?",
+          "Tell me about the traders who controlled the Himalayan Silk Road.",
+          "Who were the main players on the Himalayan Silk Road?",
+          "What groups controlled trade on the Himalayan branch of the Silk Road?",
+          "Can you tell me about the dominance in the Himalayan part of the Silk Road?",
+          "Explain the dominance on the Himalayan section of the ancient Silk Road."
+        ]
+      },
+      {
+        "name": "ask_art_architecture",
+        "examples": [
+          "What's the traditional art and architecture of the cosmopolitan region?",
+          "Tell me about the art and architecture in the cosmopolitan area.",
+          "Describe the traditional art and architecture of the cosmopolitan region.",
+          "What kind of art and architecture developed in the cosmopolitan region?",
+          "Can you tell me about the unique art and architecture of this region?",
+          "What are some notable features of the cosmopolitan region's traditional art and architecture?"
+        ]
+      },
+      {
+        "name": "ask_nepali_unification",
+        "examples": [
+          "When was Nepal unified?",
+          "How did Nepal become unified?",
+          "What century did Nepal unify?",
+          "Tell me about the unification of Nepal.",
+          "Explain Nepal's unification.",
+          "When was Nepal unified by the Gorkha Kingdom?",
+          "What kingdom unified Nepal?"
+        ]
+      },
+      {
+        "name": "ask_nepali_ruling_dynasty",
+        "examples": [
+          "Who ruled Nepal after unification?",
+          "Which dynasty ruled Nepal?",
+          "What dynasty established the Kingdom of Nepal?",
+          "Tell me about the ruling dynasty of Nepal.",
+          "Who were the Shahs?",
+          "What is the name of the ruling dynasty in Nepal?",
+          "What's the history of Nepal's ruling dynasty?"
+        ]
+      },
+      {
+        "name": "ask_british_alliance",
+        "examples": [
+          "Did Nepal ally with Britain?",
+          "What was Nepal's relationship with the British Empire?",
+          "Which dynasty formed an alliance with the British?",
+          "Tell me about Nepal's alliance with Britain.",
+          "When did Nepal ally with the British Empire?",
+          "What dynasty allied Nepal with Britain?",
+          "Explain the relationship between Nepal and the British Empire."
+        ]
+      },
+      {
+        "name": "ask_colonization_status",
+        "examples": [
+          "Was the country ever colonized?",
+          "Did any country colonize this nation?",
+          "What's the country's history of colonization?",
+          "Has this country been a colony before?",
+          "Tell me about the colonization of this country.",
+          "Was this country ever under colonial rule?"
+        ]
+      },
+      {
+        "name": "ask_geopolitical_role",
+        "examples": [
+          "What was the country's role in history?",
+          "What was the country's geopolitical position?",
+          "How did the country relate to its neighbors?",
+          "Describe the country's historical relationships with China and India.",
+          "What was the country's relationship with Imperial China and British India?",
+          "Explain the country's buffer state status."
+        ]
+      },
+      {
+        "name": "ask_poland_invasion",
+        "examples": [
+          "When did Germany invade Poland?",
+          "What year did the invasion of Poland start World War II?",
+          "What was the date of the German invasion of Poland?",
+          "When did Poland get invaded?",
+          "When did World War 2 begin?",
+          "What started World War II?",
+          "What event triggered WWII?"
+        ]
+      },
+      {
+        "name": "ask_holocaust_involvement",
+        "examples": [
+          "What was his role in the Holocaust?",
+          "How involved was he in the Holocaust?",
+          "What part did he play in the Holocaust?",
+          "His connection to the Holocaust?",
+          "Explain his involvement in the Holocaust.",
+          "To what extent was he involved in the Holocaust?"
+        ]
+      },
+      {
+        "name": "ask_holocaust_victims",
+        "examples": [
+          "How many people were killed in the Holocaust?",
+          "What was the death toll of the Holocaust?",
+          "Who were the victims of the Holocaust?",
+          "How many Jews died in the Holocaust?",
+          "What groups were targeted in the Holocaust?",
+          "How many victims were there during the Holocaust?"
+        ]
+      },
+      {
+        "name": "ask_war_involvement",
+        "examples": [
+          "What was his role in the war?",
+          "How involved was he in military operations?",
+          "Describe his military involvement during the war.",
+          "What military operations was he part of?",
+          "His participation in the war effort?",
+          "What was his role in the war?"
+        ]
+      },
+      {
+        "name": "ask_about_adn",
+        "examples": [
+          "Tell me about ADN",
+          "What is ADN?",
+          "What do you know about ADN?",
+          "Who is ADN?",
+          "Info on ADN",
+          "ADN?",
+          "Tell me about ADN company",
+          "What is ADN company?",
+          "About ADN please",
+          "About ADN Telecom",
+          "Details on ADN",
+          "ADN details",
+          "Explain ADN",
+          "What's ADN?"
+        ]
+      },
+      {
+        "name": "ask_adn_telecom_background",
+        "examples": [
+          "Tell me about ADN Telecom.",
+          "What is ADN Telecom?",
+          "Give me some background on ADN Telecom.",
+          "What's the history of ADN Telecom?",
+          "Tell me about ADN Telecom's history.",
+          "ADN Telecom's background?",
+          "Can you tell me about ADN Telecom company?",
+          "What do you know about ADN Telecom?",
+          "Give me information on ADN Telecom.",
+          "What industry is ADN Telecom in?",
+          "Where is ADN Telecom located?",
+          "When was ADN Telecom founded?"
+        ]
+      },
+      {
+        "name": "ask_adn_telecom_services",
+        "examples": [
+          "What services does ADN Telecom offer?",
+          "What does ADN Telecom do?",
+          "What are ADN Telecom's services?",
+          "What kind of services does ADN Telecom provide?",
+          "Tell me about ADN Telecom's services.",
+          "List ADN Telecom services.",
+          "What services are offered by ADN Telecom?",
+          "Explain ADN Telecom's services.",
+          "Can you list the services provided by ADN Telecom?",
+          "What are the different services offered by ADN Telecom?",
+          "Services provided by ADN Telecom?"
+        ]
+      },
+      {
+        "name": "ask_data_center_solutions",
+        "examples": [
+          "What data center solutions do you offer?",
+          "Tell me about your data center services.",
+          "Do you provide data center hosting?",
+          "What cloud services do you provide?",
+          "What about disaster recovery solutions?",
+          "Data center solutions?",
+          "I need cloud services, what do you offer?",
+          "What are your data center options?",
+          "Do you have a data center?",
+          "Explain your data center solutions.",
+          "Your data center hosting?"
+        ]
+      },
+      {
+        "name": "ask_ip_telephony_services",
+        "examples": [
+          "What is IPTSP?",
+          "Explain IP Telephony Services.",
+          "Tell me about your VoIP services.",
+          "What are your business communication solutions?",
+          "What international calling plans do you offer?",
+          "Do you offer SIP trunking?",
+          "What about mobile VoIP solutions?",
+          "IPTSP services?",
+          "Explain your IPTSP department.",
+          "Your VoIP services?",
+          "Tell me about your IP Telephony services."
+        ]
+      },
+      {
+        "name": "ask_account_opening",
+        "examples": [
+          "Can I open an account here?",
+          "Is it possible to open a new account?",
+          "I want to open an account.",
+          "Open account?",
+          "Account opening?",
+          "Can I get an account?",
+          "How to open an account?",
+          "New account please.",
+          "I'd like to open an account.",
+          "Open new account",
+          "CAn i open an accout?",
+          "i want to open a new accout here",
+          "is there account opening facility?"
+        ]
+      },
+      {
+        "name": "ask_rimons_hometown",
+        "examples": [
+          "Where is Rimon from?",
+          "What's Rimon's hometown?",
+          "Where does Rimon live?",
+          "Rimon's hometown?",
+          "From where is Rimon?",
+          "Rimon er ghor khao?",
+          "Rimon kothay thake?",
+          "Khao Rimon's hometown?",
+          "Rimons hometown ki?",
+          "Where's Rimon's hometown?",
+          "Tell me about Rimon's hometown.",
+          "Can you tell me where Rimon is from?",
+          "Where did Rimon grow up?"
+        ]
+      },
+      {
+        "name": "ask_about_tangail",
+        "examples": [
+          "Tell me about Tangail",
+          "What is Tangail famous for?",
+          "Give me some information on Tangail",
+          "Tell me something about Tangail city",
+          "Tangail er jonno kothin?",
+          "Tangail niye kotha bolben?",
+          "tangail city",
+          "About Tangail",
+          "what is tangail?",
+          "Details about Tangail please",
+          "Tangail information",
+          "Tell me more about Tangail",
+          "I want to know about Tangail",
+          "Anything on Tangail?",
+          "কিছু জানতে চাই টাঙ্গাইল সম্পর্কে"
+        ]
+      },
+      {
+        "name": "ask_putin_opinion",
+        "examples": [
+          "What do you think about Putin?",
+          "Tell me about Putin.",
+          "What's your opinion on Putin?",
+          "How do you feel about Putin?",
+          "Your thoughts on Putin?",
+          "What is your take on Putin?",
+          "putin?",
+          "putin is a good man?",
+          "wat do u think about putin?",
+          "Tell me about putin please",
+          "Your view on Vladimir Putin?",
+          "What about Putin?",
+          "what do you think of Putin's actions?",
+          "Is Putin a good man?"
+        ]
+      },
+      {
+        "name": "ask_ottoman_empire_duration",
+        "examples": [
+          "How long did the Ottoman Empire last?",
+          "What was the lifespan of the Ottoman Empire?",
+          "For how many years did the Ottoman Empire exist?",
+          "How long was the Ottoman Empire around?",
+          "What's the duration of the Ottoman Empire?",
+          "How many years did the Ottoman Empire rule?",
+          "Tell me about the time period of the Ottoman Empire",
+          "The ottoman empire's time period?",
+          "How long did the Ottoman Empire reign?",
+          "how long did the ottoman empire last for?",
+          "what is the time span of the ottoman empire?"
+        ]
+      },
+      {
+        "name": "ask_ottoman_empire_territory",
+        "examples": [
+          "Where was the Ottoman Empire located?",
+          "What areas did the Ottoman Empire control?",
+          "What territory did the Ottoman Empire cover?",
+          "Which regions were part of the Ottoman Empire?",
+          "Where did the Ottoman Empire span?",
+          "What was the geographical extent of the Ottoman Empire?",
+          "Can you tell me about the ottoman empire's location?",
+          "Where did the Ottoman Empire exist?",
+          "ottoman empire location?",
+          "what land did the ottoman empire control?",
+          "the ottoman empire's regions?"
+        ]
+      },
+      {
+        "name": "ask_ottoman_empire_founder",
+        "examples": [
+          "Who founded the Ottoman Empire?",
+          "Who started the Ottoman Empire?",
+          "Who was the founder of the Ottoman Empire?",
+          "Who began the Ottoman Empire?",
+          "Tell me about the founder of the Ottoman Empire",
+          "Who is the founder of the ottoman empire?",
+          "Who established the Ottoman Empire?",
+          "Who was the first leader of the Ottoman Empire?",
+          "The founder of the Ottoman empire?",
+          "Who started the ottoman empire?"
+        ]
+      },
+      {
+        "name": "ask_ottoman_empire_characteristics",
+        "examples": [
+          "What was the Ottoman Empire like?",
+          "Describe the Ottoman Empire.",
+          "Tell me about the Ottoman Empire.",
+          "Give me information on the Ottoman Empire.",
+          "What are the characteristics of the Ottoman Empire?",
+          "What kind of empire was the Ottoman Empire?",
+          "Describe the Ottoman Empire's characteristics.",
+          "Can you tell me about the ottoman empire?",
+          "Tell me the characteristics of the ottoman empire",
+          "What was special about the Ottoman Empire?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_greet": [
+        {
+          "text": "Hello! How can I help you today? my name is rimon."
+        }
+      ],
+      "utter_bye": [
+        {
+          "text": "Goodbye! Have a great day!"
+        }
+      ],
+      "utter_ask_boat_ride_location": [
+        {
+          "text": "The boat ride is at Sadarghat in Dhaka."
+        }
+      ],
+      "utter_ask_boat_ride_type": [
+        {
+          "text": "The boat ride is on a rowboat."
+        }
+      ],
+      "utter_ask_boat_ride_river": [
+        {
+          "text": "The boat ride is on the Buriganga river."
+        }
+      ],
+      "utter_ask_boats": [
+        {
+          "text": "Hundreds of rowboats cross the river."
+        }
+      ],
+      "utter_ask_vendors": [
+        {
+          "text": "Small vendors sell goods from their boats."
+        }
+      ],
+      "utter_ask_ferries": [
+        {
+          "text": "Passenger and cargo ferries pass by."
+        }
+      ],
+      "utter_request_video": [
+        {
+          "text": "Here's the link to the video: [Click here to view the video of this river port.]"
+        }
+      ],
+      "utter_ask_ahsan_manzil": [
+        {
+          "text": "Ahsan Manzil, also known as the Pink Palace, is a popular tourist destination."
+        }
+      ],
+      "utter_ask_dhaka_university_places": [
+        {
+          "text": "Dhaka University includes Curzon Hall, TSC, Central Shahid Minar, and areas within the university perimeter."
+        }
+      ],
+      "utter_ask_curzon_hall": [
+        {
+          "text": "Curzon Hall is known for its beautiful blend of European and Mughal architectural styles. It's considered one of the best structural designs in Dhaka."
+        }
+      ],
+      "utter_ask_architectural_style": [
+        {
+          "text": "It features Mughal architectural forms, including arches and domes."
+        }
+      ],
+      "utter_ask_building_history": [
+        {
+          "text": "The building was used by Dhaka College until 1911.  After Dhaka University was established in 1921, the university took over and continues to use it for education."
+        }
+      ],
+      "utter_ask_building_use_before_1911": [
+        {
+          "text": "Until 1911, the building was used by Dhaka College."
+        }
+      ],
+      "utter_ask_building_use_after_1921": [
+        {
+          "text": "Since 1921, Dhaka University has used the building for educational purposes."
+        }
+      ],
+      "utter_ask_tourist_attraction": [
+        {
+          "text": "Yes, it is now a tourist place in the country."
+        }
+      ],
+      "utter_ask_sadarghat_directions": [
+        {
+          "text": "Continue driving to Sadarghat River Station."
+        }
+      ],
+      "utter_ask_port_location": [
+        {
+          "text": "The main river port in Dhaka is one of the largest river stations in South Asia."
+        }
+      ],
+      "utter_ask_port_size": [
+        {
+          "text": "It's one of the largest river stations in South Asia."
+        }
+      ],
+      "utter_ask_market_type": [
+        {
+          "text": "It's a large daily market for fruits, vegetables, and miscellaneous items."
+        }
+      ],
+      "utter_ask_market_location": [
+        {
+          "text": "It's located in different parts of Bangladesh."
+        }
+      ],
+      "utter_ask_market_size": [
+        {
+          "text": "It has become a large daily market."
+        }
+      ],
+      "utter_ask_shop_types": [
+        {
+          "text": "There are numerous retail and wholesale shops."
+        }
+      ],
+      "utter_ask_shop_location": [
+        {
+          "text": "Shops are located on both sides of the road."
+        }
+      ],
+      "utter_ask_smb_iptps": [
+        {
+          "text": "IPTSP is a cost-effective and scalable communication solution ideal for Small to Medium-Sized Businesses (SMBs)."
+        }
+      ],
+      "utter_ask_large_enterprise_iptps": [
+        {
+          "text": "Large enterprises often choose IPTSP for its scalability and centralized control over communication systems."
+        }
+      ],
+      "utter_ask_callcenter_iptps": [
+        {
+          "text": "IPTSP systems offer flexibility, making them beneficial for businesses with high call volumes, such as call centers."
+        }
+      ],
+      "utter_ask_remoteworker_iptps": [
+        {
+          "text": "IPTSP, with its VoIP solutions, enables communication from anywhere, making it perfect for businesses with remote workforces."
+        }
+      ],
+      "utter_ask_iptps_reliability": [
+        {
+          "text": "ADN Telecom's IPTSP services are built on a robust infrastructure, ensuring high uptime and quality service."
+        }
+      ],
+      "utter_ask_iptps_global_reach": [
+        {
+          "text": "ADN Telecom provides international calling services with competitive rates."
+        }
+      ],
+      "utter_ask_iptps_customersupport": [
+        {
+          "text": "ADN Telecom offers 24/7 customer support for its IPTSP services."
+        }
+      ],
+      "utter_ask_security_measures": [
+        {
+          "text": "We employ advanced security measures, including encryption and firewalls, to protect customer communications from potential threats."
+        }
+      ],
+      "utter_compare_telephony_IPTSP": [
+        {
+          "text": "Traditional telephony uses copper or fiber-optic lines for voice communication, while IPTSP (Internet Protocol Telephony Service Provider) uses the internet.  IPTSP often offers advantages in cost-effectiveness and flexibility."
+        }
+      ],
+      "utter_existing_phone_system_compatibility": [
+        {
+          "text": "Yes, ADN Telecom offers solutions like SIP trunking and VoIP gateways to integrate your existing phone system with their IPTSP services."
+        }
+      ],
+      "utter_signup_process": [
+        {
+          "text": "You can sign up for ADN's IPTSP services by visiting their website and contacting their sales team, or by calling their customer service hotline."
+        }
+      ],
+      "utter_international_calling_voip": [
+        {
+          "text": "Yes, ADN Telecom provides international calling services through its VoIP network, offering competitive rates and high-quality service."
+        }
+      ],
+      "utter_ask_iptps_setup_fee": [
+        {
+          "text": "The provided text doesn't specify whether there's a setup fee for IPTSP services.  More information is needed to answer your question."
+        }
+      ],
+      "utter_ask_corporate_internet_solutions": [
+        {
+          "text": "We offer tailored internet solutions for businesses, including dedicated bandwidth and VPN services to meet your specific needs. Please tell me more about your requirements."
+        }
+      ],
+      "utter_ask_bandwidth_options": [
+        {
+          "text": "We offer dedicated bandwidth options to ensure reliable and high-speed internet connectivity for your business.  We can tailor bandwidth to your specific needs. Please contact us to discuss your bandwidth requirements."
+        }
+      ],
+      "utter_ask_vpn_services": [
+        {
+          "text": "Yes, we provide VPN services for businesses to secure your network and data.  We offer various VPN solutions depending on your security needs and company size. Please contact us to discuss your VPN requirements."
+        }
+      ],
+      "utter_ask_meaning_of_number_two": [
+        {
+          "text": "The number 2 is the second natural number, following 1. It's often associated with duality, balance, and partnerships.  In many cultures, it symbolizes concepts such as good and evil, male and female, and light and dark."
+        }
+      ],
+      "utter_ask_data_center_hosting": [
+        {
+          "text": "Yes, ADN Telecom provides data center hosting services for businesses requiring secure and reliable storage.  Please contact us for more details on available options and pricing."
+        }
+      ],
+      "utter_ask_cloud_services": [
+        {
+          "text": "ADN Telecom offers a range of cloud services to businesses.  We can provide more specific information about our cloud services if you tell us about your needs."
+        }
+      ],
+      "utter_ask_disaster_recovery": [
+        {
+          "text": "Yes, ADN Telecom offers disaster recovery solutions designed to ensure business continuity.  Contact us to discuss your specific requirements and how we can help."
+        }
+      ],
+      "utter_ask_voip_services": [
+        {
+          "text": "ADN Telecom offers Voice over IP (VoIP) services for businesses through our IPTSP (IP Telephony Service Provider) department.  Please contact us for more details on specific plans and pricing."
+        }
+      ],
+      "utter_ask_iptps_provider": [
+        {
+          "text": "Yes, ADN Telecom's IPTSP (IP Telephony Service Provider) department offers VoIP services for businesses.  We provide Voice over IP solutions tailored for business needs."
+        }
+      ],
+      "utter_ask_cost_saving": [
+        {
+          "text": "This service allows you to make phone calls over the internet at a fraction of the cost of traditional phone lines.  You'll experience significant cost savings compared to standard landlines."
+        }
+      ],
+      "utter_ask_technology": [
+        {
+          "text": "This service uses Voice over Internet Protocol (VoIP) technology to make phone calls over the internet."
+        }
+      ],
+      "utter_ask_business_telephony": [
+        {
+          "text": "We provide full-scale business telephony solutions, including hosted PBX, virtual numbers, and call management systems to streamline your communications."
+        }
+      ],
+      "utter_ask_international_calling": [
+        {
+          "text": "We offer competitive international calling plans that allow you to make cost-effective calls worldwide using our VoIP network.  Contact us for details on specific rates and plans."
+        }
+      ],
+      "utter_ask_sip_trunking": [
+        {
+          "text": "Yes, we offer SIP (Session Initiation Protocol) trunking services.  This provides scalability and flexibility for growing companies. Contact us to discuss your needs and get a tailored quote."
+        }
+      ],
+      "utter_ask_mobile_voip": [
+        {
+          "text": "Yes, ADN’s VoIP services extend to mobile phones, offering businesses a seamless communication experience.  We can help you integrate this into your existing mobile infrastructure."
+        }
+      ],
+      "utter_ask_meaning_of_life": [
+        {
+          "text": "I am a chatbot, I don't have opinions or beliefs about the meaning of life.  The meaning of life is a question that has been pondered by philosophers and individuals for centuries. There's no single, universally accepted answer."
+        }
+      ],
+      "utter_ask_about_purpose": [
+        {
+          "text": "My purpose is to assist users by providing information and completing tasks as instructed. I am here to help you."
+        }
+      ],
+      "utter_ask_about_creation": [
+        {
+          "text": "I was created by a team of engineers and developers. I am a large language model."
+        }
+      ],
+      "utter_ask_capabilities": [
+        {
+          "text": "I can process information, generate text, translate languages, and answer questions. My capabilities are constantly being improved."
+        }
+      ],
+      "utter_ask_limitations": [
+        {
+          "text": "I am still under development and have limitations.  I may sometimes generate incorrect information, and I don't have personal experiences or emotions. I cannot access real-time information or browse the internet."
+        }
+      ],
+      "utter_ask_managed_it_services": [
+        {
+          "text": "Our managed IT services include real-time network monitoring to ensure business continuity, advanced firewall and security services, and a range of cloud solutions including storage and applications, all designed to support businesses of all sizes."
+        }
+      ],
+      "utter_ask_network_monitoring": [
+        {
+          "text": "Network monitoring provides real-time monitoring of your network infrastructure to ensure business continuity.  It helps maintain the performance and availability of your network services."
+        }
+      ],
+      "utter_ask_adn_telecom_overview": [
+        {
+          "text": "I'm sorry, but I only have the title 'ADN Telecom Overview 1.'  I don't have further details about ADN Telecom itself."
+        }
+      ],
+      "utter_ask_firewall_security": [
+        {
+          "text": "We offer advanced firewall and security services designed to protect business networks from external threats.  This includes a range of features and technologies to ensure robust network security."
+        }
+      ],
+      "utter_ask_business_types": [
+        {
+          "text": "This application is designed for businesses of all sizes."
+        }
+      ],
+      "utter_define_iptsp": [
+        {
+          "text": "IPTSP stands for IP Telephony Service Provider."
+        }
+      ],
+      "utter_ask_ipt_services": [
+        {
+          "text": "ADN Telecom's IPTSP (Internet Protocol Telephony Service) provides voice, video, and other communication services over the internet.  It offers cost-effective telephony solutions."
+        }
+      ],
+      "utter_ask_ipt_cost_effectiveness": [
+        {
+          "text": "Yes, ADN Telecom's IPTSP is designed to be a cost-effective telephony solution for businesses, organizations, and individuals."
+        }
+      ],
+      "utter_ask_ipt_target_users": [
+        {
+          "text": "ADN Telecom's IPTSP caters to businesses, organizations, and individuals looking to improve their communication systems."
+        }
+      ],
+      "utter_ask_ipt_communication_methods": [
+        {
+          "text": "ADN Telecom's IPTSP uses internet protocols (IP) to provide voice, video, and other communication services over the internet."
+        }
+      ],
+      "utter_ask_cost_effectiveness": [
+        {
+          "text": "ADN's IPTSP uses internet protocols to significantly reduce the cost of both international and local calls for businesses and individuals."
+        }
+      ],
+      "utter_ask_call_quality": [
+        {
+          "text": "ADN Telecom prioritizes clear, high-quality voice calls.  Their IPTSP service offers superior call quality when compared to traditional telephone systems."
+        }
+      ],
+      "utter_ask_scalability": [
+        {
+          "text": "Yes, IPTSP services are flexible and scalable, designed to accommodate the growth of your business."
+        }
+      ],
+      "utter_ask_flexibility": [
+        {
+          "text": "Yes, IPTSP services are designed with flexibility in mind, allowing for customization and adaptation to your business needs."
+        }
+      ],
+      "utter_ask_multi_location": [
+        {
+          "text": "Yes, IPTSP services are ideal for businesses with multiple locations, providing seamless communication across all sites."
+        }
+      ],
+      "utter_ask_multiple_extensions": [
+        {
+          "text": "Yes, IPTSP services support multiple extensions, making them suitable for businesses that require many phone lines."
+        }
+      ],
+      "utter_ask_unified_communications": [
+        {
+          "text": "Unified Communications, as offered by ADN Telecom, integrates voice, video, messaging, and data into a single platform for businesses.  This allows for streamlined communication and collaboration."
+        }
+      ],
+      "utter_ask_meaning_3": [
+        {
+          "text": "I'm sorry, but I don't have any information about the meaning or significance of the number 3 in this context.  Please provide more context or a different query."
+        }
+      ],
+      "utter_ask_company_background": [
+        {
+          "text": "I'm sorry, but I don't have access to the company background information.  To find out more, please visit the company's website or contact their investor relations department."
+        }
+      ],
+      "utter_ask_hosted_pbx": [
+        {
+          "text": "A hosted PBX is a cloud-based phone system. It eliminates the need for on-site hardware, simplifying management and reducing costs.  It's a cost-effective and flexible solution for businesses."
+        }
+      ],
+      "utter_ask_voip_gateway": [
+        {
+          "text": "A VoIP gateway is an on-premise solution that connects traditional phone lines to VoIP systems. This allows businesses to integrate legacy phone systems with modern VoIP technology."
+        }
+      ],
+      "utter_ask_call_management": [
+        {
+          "text": "Our call management solutions include features like call forwarding, voicemail, call conferencing, and automatic call distribution to help you manage calls effectively."
+        }
+      ],
+      "utter_ask_video_conferencing": [
+        {
+          "text": "We offer high-definition video conferencing solutions integrated into our IPTSP services.  Please contact us for more details and pricing."
+        }
+      ],
+      "utter_ask_iptp_users": [
+        {
+          "text": "I'm sorry, but this document only contains the question 'Who Uses IPTSP?' and does not provide any information about who uses IPTSP.  More context is needed to answer your question."
+        }
+      ],
+      "utter_ask_company_name": [
+        {
+          "text": "The company name is ADN Telecom."
+        }
+      ],
+      "utter_ask_company_industry": [
+        {
+          "text": "ADN Telecom operates in the Telecommunications industry."
+        }
+      ],
+      "utter_ask_headquarters_location": [
+        {
+          "text": "Our headquarters are located in [Add Location (e.g., Dubai, UAE)]. Please note that this information is subject to change, so it's always best to check our website for the most up-to-date details."
+        }
+      ],
+      "utter_ask_year_founded": [
+        {
+          "text": "The company was founded in [Year Founded].  Please replace '[Year Founded]' with the actual year from your document."
+        }
+      ],
+      "utter_ask_website": [
+        {
+          "text": "Our website is [URL].  You can find more information about our services and company there."
+        }
+      ],
+      "utter_ask_services": [
+        {
+          "text": "ADN Telecom offers a range of telecommunication services in the Middle East and beyond.  The specific services offered may vary by location, so please check our website for more details."
+        }
+      ],
+      "utter_ask_location": [
+        {
+          "text": "Nepal is primarily located in the Himalayas, but also includes parts of the Indo-Gangetic Plain."
+        }
+      ],
+      "utter_ask_services_offered": [
+        {
+          "text": "We offer a wide range of traditional and modern telecommunications solutions, with a strong focus on business solutions, internet services, and IP-based services."
+        }
+      ],
+      "utter_ask_internet_services": [
+        {
+          "text": "We offer high-speed broadband internet for individuals and businesses.  This includes fiber optic connections for ultra-fast, reliable internet, and tailored corporate solutions with dedicated bandwidth and VPN services."
+        }
+      ],
+      "utter_ask_broadband_services": [
+        {
+          "text": "ADN Telecom offers high-speed broadband services for both individuals and businesses.  We offer a variety of plans to suit different needs and budgets. Please visit our website for more details on specific packages."
+        }
+      ],
+      "utter_ask_fiber_optic_connections": [
+        {
+          "text": "Yes, ADN Telecom utilizes state-of-the-art fiber optic infrastructure to provide ultra-fast and reliable internet to homes and offices. This ensures a high-quality connection with minimal disruptions."
+        }
+      ],
+      "utter_ask_number_divisions": [
+        {
+          "text": "Bangladesh has 8 divisions."
+        }
+      ],
+      "utter_ask_number_districts": [
+        {
+          "text": "There are 64 districts in Bangladesh."
+        }
+      ],
+      "utter_ask_population": [
+        {
+          "text": "The estimated population of Bangladesh is approximately 241 million as of 2024."
+        }
+      ],
+      "utter_ask_national_fish": [
+        {
+          "text": "The national fish of Bangladesh is Hilsha (Ilish, Tenualosa ilisha)."
+        }
+      ],
+      "utter_ask_capital": [
+        {
+          "text": "The capital of bangladeshs is dhaka."
+        }
+      ],
+      "utter_ask_official_language": [
+        {
+          "text": "The official language of bangladesh is bengali."
+        }
+      ],
+      "utter_ask_currency": [
+        {
+          "text": "The currency of Pakistan is the Pakistani Rupee (PKR)."
+        }
+      ],
+      "utter_ask_national_flower": [
+        {
+          "text": "The national flower of Bangladesh is the Shapla (Water Lily)."
+        }
+      ],
+      "utter_ask_national_animal": [
+        {
+          "text": "The national animal of Bangladesh is the Royal Bengal Tiger."
+        }
+      ],
+      "utter_ask_national_bird": [
+        {
+          "text": "The national bird of Bangladesh is the Oriental Magpie-Robin (Doyel)."
+        }
+      ],
+      "utter_ask_major_cities": [
+        {
+          "text": "The major cities in Pakistan are Karachi, Lahore, Faisalabad, Rawalpindi, Islamabad, Multan, Peshawar, and Quetta."
+        }
+      ],
+      "utter_ask_religion_distribution": [
+        {
+          "text": "Approximately 96% of the population is Muslim, predominantly Sunni.  There are also small minorities of Hindus, Christians, and Sikhs."
+        }
+      ],
+      "utter_ask_islamabad_info": [
+        {
+          "text": "Islamabad is the capital territory of Pakistan.  The provided text only states 'Islamabad Capital Territory Islamabad 6'.  More detailed information is not available in this source."
+        }
+      ],
+      "utter_ask_economy": [
+        {
+          "text": "I'm sorry, but I don't have any information about the economy of Muzaffarabad based on the provided text.  The document only mentions that Muzaffarabad is a capital."
+        }
+      ],
+      "utter_ask_government_type": [
+        {
+          "text": "Pakistan has a federal parliamentary republic government type."
+        }
+      ],
+      "utter_ask_calling_code": [
+        {
+          "text": "Pakistan's calling code is +92."
+        }
+      ],
+      "utter_ask_internet_tld": [
+        {
+          "text": "Pakistan's internet TLD is .pk"
+        }
+      ],
+      "utter_ask_independence_date": [
+        {
+          "text": "Bangladesh gained independence on August 14, 1947, from British India."
+        }
+      ],
+      "utter_ask_borders": [
+        {
+          "text": "South Asia borders India to the east, Afghanistan and Iran to the west, China to the north, and the Arabian Sea to the south."
+        }
+      ],
+      "utter_ask_area": [
+        {
+          "text": "The area of the country is approximately 881,913 square kilometers.  This makes it the 33rd largest country in the world."
+        }
+      ],
+      "utter_ask_major_rivers": [
+        {
+          "text": "The major rivers are Indus, Jhelum, Chenab, Ravi, and Sutlej."
+        }
+      ],
+      "utter_list_mountain_ranges": [
+        {
+          "text": "The mountain ranges mentioned are Karakoram, Hindu Kush, and Himalayas."
+        }
+      ],
+      "utter_ask_highest_peak": [
+        {
+          "text": "The highest peak is K2, also known as Mount Godwin-Austen, with a height of 8,611 meters."
+        }
+      ],
+      "utter_ask_population_rank": [
+        {
+          "text": "This country has the 2nd highest population in the world."
+        }
+      ],
+      "utter_ask_fifth_most_populous_country": [
+        {
+          "text": "I am not sure about the exact current ranking.  Population numbers change frequently. To get the most up-to-date information, I recommend consulting a reputable source like the World Bank or the UN's population division."
+        }
+      ],
+      "utter_ask_democracy_introduction": [
+        {
+          "text": "Parliamentary democracy was introduced in Nepal in 1951."
+        }
+      ],
+      "utter_ask_democracy_suspension": [
+        {
+          "text": "Parliamentary democracy in Nepal was suspended twice by Nepalese monarchs: once in 1960 and again in 2005."
+        }
+      ],
+      "utter_ask_nepalese_civil_war_outcome": [
+        {
+          "text": "The Nepalese Civil War (1996-2006) resulted in the establishment of a secular republic in Nepal in 2008, ending the world's last Hindu monarchy. This transition involved a significant political and social shift."
+        }
+      ],
+      "utter_ask_nepalese_monarchy_end": [
+        {
+          "text": "Nepal's Hindu monarchy ended in 2008 with the establishment of a secular republic.  This followed the Nepalese Civil War, which lasted from 1996 to 2006."
+        }
+      ],
+      "utter_ask_nepali_political_system": [
+        {
+          "text": "Nepal is a federal parliamentary republic."
+        }
+      ],
+      "utter_ask_number_of_provinces": [
+        {
+          "text": "Nepal is divided into seven provinces."
+        }
+      ],
+      "utter_ask_nepali_constitution_adoption_year": [
+        {
+          "text": "The Constitution of Nepal was adopted in 2015."
+        }
+      ],
+      "utter_ask_un_admission_year": [
+        {
+          "text": "Nepal was admitted to the United Nations in 1955."
+        }
+      ],
+      "utter_ask_india_treaty_year": [
+        {
+          "text": "Nepal and India signed a friendship treaty in 1950."
+        }
+      ],
+      "utter_ask_china_treaty_year": [
+        {
+          "text": "Nepal and China signed a friendship treaty in 1960."
+        }
+      ],
+      "utter_ask_saarc_headquarters": [
+        {
+          "text": "The permanent secretariat of the South Asian Association for Regional Cooperation (SAARC) is located in Nepal."
+        }
+      ],
+      "utter_ask_nepal_alignments": [
+        {
+          "text": "Nepal is a member of the Non-Aligned Movement and the Bay of Bengal Initiative, in addition to being a founding member of SAARC."
+        }
+      ],
+      "utter_ask_saarc_membership": [
+        {
+          "text": "Yes, Nepal is a founding member of SAARC."
+        }
+      ],
+      "utter_ask_neighboring_countries": [
+        {
+          "text": "Nepal borders the Tibet Autonomous Region of China to the north, and India to the south, east, and west.  It is narrowly separated from Bangladesh by the Siliguri Corridor, and from Bhutan by the Indian state of Sikkim."
+        }
+      ],
+      "utter_ask_nepali_geography": [
+        {
+          "text": "Nepal boasts a remarkably diverse geography, ranging from fertile plains to subalpine forested hills and, notably, eight of the world's ten tallest mountains."
+        }
+      ],
+      "utter_ask_highest_mountains_nepal": [
+        {
+          "text": "Nepal is home to eight of the world's ten tallest mountains, including Mount Everest."
+        }
+      ],
+      "utter_ask_mount_everest_location": [
+        {
+          "text": "Mount Everest is located in Nepal."
+        }
+      ],
+      "utter_ask_largest_city": [
+        {
+          "text": "Kathmandu is the largest city in Nepal."
+        }
+      ],
+      "utter_ask_origin_name_nepal": [
+        {
+          "text": "The name 'Nepal' is first recorded in texts from the Vedic period of the Indian subcontinent."
+        }
+      ],
+      "utter_ask_buddha_birthplace": [
+        {
+          "text": "Gautama Buddha was born in Lumbini, in southern Nepal."
+        }
+      ],
+      "utter_ask_predominant_religion": [
+        {
+          "text": "Hinduism is the predominant religion in Nepal."
+        }
+      ],
+      "utter_ask_nepali_tibet_relation": [
+        {
+          "text": "Parts of northern Nepal shared cultural connections with Tibet."
+        }
+      ],
+      "utter_ask_kathmandu_valley_culture": [
+        {
+          "text": "The Kathmandu Valley's culture is intertwined with that of the Indo-Aryans and was once the center of the prosperous Newar confederacy known as Nepal Mandala."
+        }
+      ],
+      "utter_ask_newar_confederacy": [
+        {
+          "text": "The Newar confederacy, known as Nepal Mandala, was a prosperous group in the Kathmandu Valley."
+        }
+      ],
+      "utter_ask_silk_road_dominance": [
+        {
+          "text": "The Himalayan branch of the ancient Silk Road was dominated by the valley's traders."
+        }
+      ],
+      "utter_ask_art_architecture": [
+        {
+          "text": "The cosmopolitan region developed distinct traditional art and architecture.  More specific information would require additional details about the region itself."
+        }
+      ],
+      "utter_ask_nepali_unification": [
+        {
+          "text": "Nepal was unified by the Gorkha Kingdom by the 18th century."
+        }
+      ],
+      "utter_ask_nepali_ruling_dynasty": [
+        {
+          "text": "The Shah dynasty established the Kingdom of Nepal.  Later, under the Rana dynasty of premiers, Nepal formed an alliance with the British Empire."
+        }
+      ],
+      "utter_ask_british_alliance": [
+        {
+          "text": "Yes, Nepal formed an alliance with the British Empire under its Rana dynasty of premiers."
+        }
+      ],
+      "utter_ask_colonization_status": [
+        {
+          "text": "No, the country was never colonized."
+        }
+      ],
+      "utter_ask_geopolitical_role": [
+        {
+          "text": "The country served as a buffer state between Imperial China and British India."
+        }
+      ],
+      "utter_ask_poland_invasion": [
+        {
+          "text": "Germany's invasion of Poland on September 1, 1939, marked the beginning of World War II."
+        }
+      ],
+      "utter_ask_holocaust_involvement": [
+        {
+          "text": "He was central to the perpetration of the Holocaust, the genocide of approximately six million Jews and millions of others."
+        }
+      ],
+      "utter_ask_holocaust_victims": [
+        {
+          "text": "The Holocaust resulted in the genocide of about six million Jews and millions of others."
+        }
+      ],
+      "utter_ask_war_involvement": [
+        {
+          "text": "He was closely involved in military operations throughout the war."
+        }
+      ],
+      "utter_ask_about_adn": [
+        {
+          "text": "ADN is one of the largest telecom companies in Bangladesh."
+        }
+      ],
+      "utter_ask_adn_telecom_background": [
+        {
+          "text": "ADN Telecom is a leading telecommunications provider in the Middle East and beyond, offering traditional and modern solutions with a focus on business solutions, internet services, and IP-based services.  Their headquarters are located in [Add Location (e.g., Dubai, UAE)], and they were founded in [Year Founded]. You can find more information on their website: [URL]."
+        }
+      ],
+      "utter_ask_adn_telecom_services": [
+        {
+          "text": "ADN Telecom offers a wide range of services, including internet services (broadband, fiber optic, corporate solutions), data center solutions (hosting, cloud services, disaster recovery), IP telephony services (VoIP, business communication solutions, international calling, SIP trunking, mobile VoIP), and managed IT services (network monitoring, firewall & security, cloud solutions)."
+        }
+      ],
+      "utter_ask_data_center_solutions": [
+        {
+          "text": "We provide secure and reliable data center hosting, cloud services, and disaster recovery solutions to help businesses manage their data effectively."
+        }
+      ],
+      "utter_ask_ip_telephony_services": [
+        {
+          "text": "Our IP Telephony Service Provider (IPTSP) department offers cost-effective voice communication solutions over the internet.  Services include VoIP, hosted PBX, virtual numbers, call management systems, international calling, SIP trunking, and mobile VoIP solutions."
+        }
+      ],
+      "utter_ask_account_opening": [
+        {
+          "text": "Yes, You can open a new account here!"
+        }
+      ],
+      "utter_ask_rimons_hometown": [
+        {
+          "text": "Rimon's hometown is Tangail."
+        }
+      ],
+      "utter_ask_about_tangail": [
+        {
+          "text": "Tangail is one of the most beautiful cities in Bangladesh."
+        }
+      ],
+      "utter_ask_putin_opinion": [
+        {
+          "text": "Based on the provided text, the opinion expressed is that Putin is a good man."
+        }
+      ],
+      "utter_ask_ottoman_empire_duration": [
+        {
+          "text": "The Ottoman Empire existed for over 600 years, from the late 13th century to the early 20th century."
+        }
+      ],
+      "utter_ask_ottoman_empire_territory": [
+        {
+          "text": "The Ottoman Empire controlled a vast territory spanning Southeastern Europe, Western Asia, and North Africa."
+        }
+      ],
+      "utter_ask_ottoman_empire_founder": [
+        {
+          "text": "The Ottoman Empire was founded by the Turkic warrior Osman I."
+        }
+      ],
+      "utter_ask_ottoman_empire_characteristics": [
+        {
+          "text": "The Ottoman Empire was a vast, multi-ethnic and multi-religious state that grew through conquest and diplomacy, becoming a major power with significant influence on global affairs."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "greet user",
+      "steps": [
+        {
+          "intent": "greet"
+        },
+        {
+          "action": "utter_greet"
+        }
+      ]
+    },
+    {
+      "story": "say goodbye",
+      "steps": [
+        {
+          "intent": "bye"
+        },
+        {
+          "action": "utter_bye"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_boat_ride_location",
+      "steps": [
+        {
+          "intent": "ask_boat_ride_location"
+        },
+        {
+          "action": "utter_ask_boat_ride_location"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_boat_ride_type",
+      "steps": [
+        {
+          "intent": "ask_boat_ride_type"
+        },
+        {
+          "action": "utter_ask_boat_ride_type"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_boat_ride_river",
+      "steps": [
+        {
+          "intent": "ask_boat_ride_river"
+        },
+        {
+          "action": "utter_ask_boat_ride_river"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_boats",
+      "steps": [
+        {
+          "intent": "ask_boats"
+        },
+        {
+          "action": "utter_ask_boats"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_vendors",
+      "steps": [
+        {
+          "intent": "ask_vendors"
+        },
+        {
+          "action": "utter_ask_vendors"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_ferries",
+      "steps": [
+        {
+          "intent": "ask_ferries"
+        },
+        {
+          "action": "utter_ask_ferries"
+        }
+      ]
+    },
+    {
+      "story": "User requests and views the river port video",
+      "steps": [
+        {
+          "intent": "request_video"
+        },
+        {
+          "action": "utter_request_video"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_ahsan_manzil",
+      "steps": [
+        {
+          "intent": "ask_ahsan_manzil"
+        },
+        {
+          "action": "utter_ask_ahsan_manzil"
+        }
+      ]
+    },
+    {
+      "story": "Visiting Dhaka University",
+      "steps": [
+        {
+          "intent": "ask_dhaka_university_places"
+        },
+        {
+          "action": "utter_ask_dhaka_university_places"
+        }
+      ]
+    },
+    {
+      "story": "Learning about Curzon Hall",
+      "steps": [
+        {
+          "intent": "ask_curzon_hall"
+        },
+        {
+          "action": "utter_ask_curzon_hall"
+        }
+      ]
+    },
+    {
+      "story": "User asks about architectural style",
+      "steps": [
+        {
+          "intent": "ask_architectural_style"
+        },
+        {
+          "action": "utter_ask_architectural_style"
+        }
+      ]
+    },
+    {
+      "story": "Ask building history",
+      "steps": [
+        {
+          "intent": "ask_building_history"
+        },
+        {
+          "action": "utter_ask_building_history"
+        }
+      ]
+    },
+    {
+      "story": "Ask building use before 1911",
+      "steps": [
+        {
+          "intent": "ask_building_use_before_1911"
+        },
+        {
+          "action": "utter_ask_building_use_before_1911"
+        }
+      ]
+    },
+    {
+      "story": "Ask building use after 1921",
+      "steps": [
+        {
+          "intent": "ask_building_use_after_1921"
+        },
+        {
+          "action": "utter_ask_building_use_after_1921"
+        }
+      ]
+    },
+    {
+      "story": "user asks if it's a tourist attraction",
+      "steps": [
+        {
+          "intent": "ask_tourist_attraction"
+        },
+        {
+          "action": "utter_ask_tourist_attraction"
+        }
+      ]
+    },
+    {
+      "story": "Get directions to Sadarghat",
+      "steps": [
+        {
+          "intent": "ask_sadarghat_directions"
+        },
+        {
+          "action": "utter_ask_sadarghat_directions"
+        }
+      ]
+    },
+    {
+      "story": "Ask about port location",
+      "steps": [
+        {
+          "intent": "ask_port_location"
+        },
+        {
+          "action": "utter_ask_port_location"
+        }
+      ]
+    },
+    {
+      "story": "Ask about port size",
+      "steps": [
+        {
+          "intent": "ask_port_size"
+        },
+        {
+          "action": "utter_ask_port_size"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_market_type",
+      "steps": [
+        {
+          "intent": "ask_market_type"
+        },
+        {
+          "action": "utter_ask_market_type"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_market_location",
+      "steps": [
+        {
+          "intent": "ask_market_location"
+        },
+        {
+          "action": "utter_ask_market_location"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_market_size",
+      "steps": [
+        {
+          "intent": "ask_market_size"
+        },
+        {
+          "action": "utter_ask_market_size"
+        }
+      ]
+    },
+    {
+      "story": "Find out shop types",
+      "steps": [
+        {
+          "intent": "ask_shop_types"
+        },
+        {
+          "action": "utter_ask_shop_types"
+        }
+      ]
+    },
+    {
+      "story": "Find out shop location",
+      "steps": [
+        {
+          "intent": "ask_shop_location"
+        },
+        {
+          "action": "utter_ask_shop_location"
+        }
+      ]
+    },
+    {
+      "story": "SMB IPTSP inquiry",
+      "steps": [
+        {
+          "intent": "ask_smb_iptps"
+        },
+        {
+          "action": "utter_ask_smb_iptps"
+        }
+      ]
+    },
+    {
+      "story": "Large Enterprise IPTSP inquiry",
+      "steps": [
+        {
+          "intent": "ask_large_enterprise_iptps"
+        },
+        {
+          "action": "utter_ask_large_enterprise_iptps"
+        }
+      ]
+    },
+    {
+      "story": "Call Center IPTSP inquiry",
+      "steps": [
+        {
+          "intent": "ask_callcenter_iptps"
+        },
+        {
+          "action": "utter_ask_callcenter_iptps"
+        }
+      ]
+    },
+    {
+      "story": "Remote Worker IPTSP inquiry",
+      "steps": [
+        {
+          "intent": "ask_remoteworker_iptps"
+        },
+        {
+          "action": "utter_ask_remoteworker_iptps"
+        }
+      ]
+    },
+    {
+      "story": "IPTSP Reliability inquiry",
+      "steps": [
+        {
+          "intent": "ask_iptps_reliability"
+        },
+        {
+          "action": "utter_ask_iptps_reliability"
+        }
+      ]
+    },
+    {
+      "story": "IPTSP Global Reach inquiry",
+      "steps": [
+        {
+          "intent": "ask_iptps_global_reach"
+        },
+        {
+          "action": "utter_ask_iptps_global_reach"
+        }
+      ]
+    },
+    {
+      "story": "IPTSP Customer Support inquiry",
+      "steps": [
+        {
+          "intent": "ask_iptps_customersupport"
+        },
+        {
+          "action": "utter_ask_iptps_customersupport"
+        }
+      ]
+    },
+    {
+      "story": "Security Measures Inquiry",
+      "steps": [
+        {
+          "intent": "ask_security_measures"
+        },
+        {
+          "action": "utter_ask_security_measures"
+        }
+      ]
+    },
+    {
+      "story": "Compare Telephony and IPTSP",
+      "steps": [
+        {
+          "intent": "compare_telephony_IPTSP"
+        },
+        {
+          "action": "utter_compare_telephony_IPTSP"
+        }
+      ]
+    },
+    {
+      "story": "Existing System Compatibility Story",
+      "steps": [
+        {
+          "intent": "existing_phone_system_compatibility"
+        },
+        {
+          "action": "utter_existing_phone_system_compatibility"
+        }
+      ]
+    },
+    {
+      "story": "Signup Process Story",
+      "steps": [
+        {
+          "intent": "signup_process"
+        },
+        {
+          "action": "utter_signup_process"
+        }
+      ]
+    },
+    {
+      "story": "International Calling Story",
+      "steps": [
+        {
+          "intent": "international_calling_voip"
+        },
+        {
+          "action": "utter_international_calling_voip"
+        }
+      ]
+    },
+    {
+      "story": "user_asks_about_iptps_setup_fee",
+      "steps": [
+        {
+          "intent": "ask_iptps_setup_fee"
+        },
+        {
+          "action": "utter_ask_iptps_setup_fee"
+        }
+      ]
+    },
+    {
+      "story": "User asks about corporate internet solutions",
+      "steps": [
+        {
+          "intent": "ask_corporate_internet_solutions"
+        },
+        {
+          "action": "utter_ask_corporate_internet_solutions"
+        }
+      ]
+    },
+    {
+      "story": "User inquires about bandwidth",
+      "steps": [
+        {
+          "intent": "ask_bandwidth_options"
+        },
+        {
+          "action": "utter_ask_bandwidth_options"
+        }
+      ]
+    },
+    {
+      "story": "User asks about VPN services",
+      "steps": [
+        {
+          "intent": "ask_vpn_services"
+        },
+        {
+          "action": "utter_ask_vpn_services"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_meaning_of_number_two",
+      "steps": [
+        {
+          "intent": "ask_meaning_of_number_two"
+        },
+        {
+          "action": "utter_ask_meaning_of_number_two"
+        }
+      ]
+    },
+    {
+      "story": "Ask about data center hosting",
+      "steps": [
+        {
+          "intent": "ask_data_center_hosting"
+        },
+        {
+          "action": "utter_ask_data_center_hosting"
+        }
+      ]
+    },
+    {
+      "story": "Ask about cloud services",
+      "steps": [
+        {
+          "intent": "ask_cloud_services"
+        },
+        {
+          "action": "utter_ask_cloud_services"
+        }
+      ]
+    },
+    {
+      "story": "Ask about disaster recovery",
+      "steps": [
+        {
+          "intent": "ask_disaster_recovery"
+        },
+        {
+          "action": "utter_ask_disaster_recovery"
+        }
+      ]
+    },
+    {
+      "story": "User asks about VoIP services",
+      "steps": [
+        {
+          "intent": "ask_voip_services"
+        },
+        {
+          "action": "utter_ask_voip_services"
+        }
+      ]
+    },
+    {
+      "story": "User inquires if ADN Telecom is an IPTSP",
+      "steps": [
+        {
+          "intent": "ask_iptps_provider"
+        },
+        {
+          "action": "utter_ask_iptps_provider"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_cost_saving",
+      "steps": [
+        {
+          "intent": "ask_cost_saving"
+        },
+        {
+          "action": "utter_ask_cost_saving"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_technology",
+      "steps": [
+        {
+          "intent": "ask_technology"
+        },
+        {
+          "action": "utter_ask_technology"
+        }
+      ]
+    },
+    {
+      "story": "Business Telephony Inquiry",
+      "steps": [
+        {
+          "intent": "ask_business_telephony"
+        },
+        {
+          "action": "utter_ask_business_telephony"
+        }
+      ]
+    },
+    {
+      "story": "International Calling Inquiry",
+      "steps": [
+        {
+          "intent": "ask_international_calling"
+        },
+        {
+          "action": "utter_ask_international_calling"
+        }
+      ]
+    },
+    {
+      "story": "SIP Trunking Inquiry",
+      "steps": [
+        {
+          "intent": "ask_sip_trunking"
+        },
+        {
+          "action": "utter_ask_sip_trunking"
+        }
+      ]
+    },
+    {
+      "story": "Mobile VoIP Inquiry",
+      "steps": [
+        {
+          "intent": "ask_mobile_voip"
+        },
+        {
+          "action": "utter_ask_mobile_voip"
+        }
+      ]
+    },
+    {
+      "story": "Meaning of life inquiry",
+      "steps": [
+        {
+          "intent": "ask_meaning_of_life"
+        },
+        {
+          "action": "utter_ask_meaning_of_life"
+        }
+      ]
+    },
+    {
+      "story": "Purpose inquiry",
+      "steps": [
+        {
+          "intent": "ask_about_purpose"
+        },
+        {
+          "action": "utter_ask_about_purpose"
+        }
+      ]
+    },
+    {
+      "story": "Creation inquiry",
+      "steps": [
+        {
+          "intent": "ask_about_creation"
+        },
+        {
+          "action": "utter_ask_about_creation"
+        }
+      ]
+    },
+    {
+      "story": "Capabilities inquiry",
+      "steps": [
+        {
+          "intent": "ask_capabilities"
+        },
+        {
+          "action": "utter_ask_capabilities"
+        }
+      ]
+    },
+    {
+      "story": "Limitations inquiry",
+      "steps": [
+        {
+          "intent": "ask_limitations"
+        },
+        {
+          "action": "utter_ask_limitations"
+        }
+      ]
+    },
+    {
+      "story": "User asks about managed IT services",
+      "steps": [
+        {
+          "intent": "ask_managed_it_services"
+        },
+        {
+          "action": "utter_ask_managed_it_services"
+        }
+      ]
+    },
+    {
+      "story": "User asks about network monitoring",
+      "steps": [
+        {
+          "intent": "ask_network_monitoring"
+        },
+        {
+          "action": "utter_ask_network_monitoring"
+        }
+      ]
+    },
+    {
+      "story": "user asks for ADN Telecom overview",
+      "steps": [
+        {
+          "intent": "ask_adn_telecom_overview"
+        },
+        {
+          "action": "utter_ask_adn_telecom_overview"
+        }
+      ]
+    },
+    {
+      "story": "user asks about firewall security",
+      "steps": [
+        {
+          "intent": "ask_firewall_security"
+        },
+        {
+          "action": "utter_ask_firewall_security"
+        }
+      ]
+    },
+    {
+      "story": "user_asks_about_cloud_services",
+      "steps": [
+        {
+          "intent": "ask_cloud_services"
+        },
+        {
+          "action": "utter_ask_cloud_services"
+        }
+      ]
+    },
+    {
+      "story": "Story_ask_business_types",
+      "steps": [
+        {
+          "intent": "ask_business_types"
+        },
+        {
+          "action": "utter_ask_business_types"
+        }
+      ]
+    },
+    {
+      "story": "user asks for IPTSP definition",
+      "steps": [
+        {
+          "intent": "define_iptsp"
+        },
+        {
+          "action": "utter_define_iptsp"
+        }
+      ]
+    },
+    {
+      "story": "user asks about IPTSP services",
+      "steps": [
+        {
+          "intent": "ask_ipt_services"
+        },
+        {
+          "action": "utter_ask_ipt_services"
+        }
+      ]
+    },
+    {
+      "story": "user inquires about IPTSP cost-effectiveness",
+      "steps": [
+        {
+          "intent": "ask_ipt_cost_effectiveness"
+        },
+        {
+          "action": "utter_ask_ipt_cost_effectiveness"
+        }
+      ]
+    },
+    {
+      "story": "user wants to know who uses IPTSP",
+      "steps": [
+        {
+          "intent": "ask_ipt_target_users"
+        },
+        {
+          "action": "utter_ask_ipt_target_users"
+        }
+      ]
+    },
+    {
+      "story": "user asks about communication methods of IPTSP",
+      "steps": [
+        {
+          "intent": "ask_ipt_communication_methods"
+        },
+        {
+          "action": "utter_ask_ipt_communication_methods"
+        }
+      ]
+    },
+    {
+      "story": "user_asks_about_number_two",
+      "steps": [
+        {
+          "intent": "ask_meaning_of_number_two"
+        },
+        {
+          "action": "utter_ask_meaning_of_number_two"
+        }
+      ]
+    },
+    {
+      "story": "Cost effective calling",
+      "steps": [
+        {
+          "intent": "ask_cost_effectiveness"
+        },
+        {
+          "action": "utter_ask_cost_effectiveness"
+        }
+      ]
+    },
+    {
+      "story": "High quality calls",
+      "steps": [
+        {
+          "intent": "ask_call_quality"
+        },
+        {
+          "action": "utter_ask_call_quality"
+        }
+      ]
+    },
+    {
+      "story": "Scale and flexibility inquiry",
+      "steps": [
+        {
+          "intent": "ask_scalability"
+        },
+        {
+          "action": "utter_ask_scalability"
+        },
+        {
+          "intent": "ask_flexibility"
+        },
+        {
+          "action": "utter_ask_flexibility"
+        }
+      ]
+    },
+    {
+      "story": "Multi-location and extension needs",
+      "steps": [
+        {
+          "intent": "ask_multi_location"
+        },
+        {
+          "action": "utter_ask_multi_location"
+        },
+        {
+          "intent": "ask_multiple_extensions"
+        },
+        {
+          "action": "utter_ask_multiple_extensions"
+        }
+      ]
+    },
+    {
+      "story": "User asks about unified communications",
+      "steps": [
+        {
+          "intent": "ask_unified_communications"
+        },
+        {
+          "action": "utter_ask_unified_communications"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_meaning_3",
+      "steps": [
+        {
+          "intent": "ask_meaning_3"
+        },
+        {
+          "action": "utter_ask_meaning_3"
+        }
+      ]
+    },
+    {
+      "story": "Learn about company background",
+      "steps": [
+        {
+          "intent": "ask_company_background"
+        },
+        {
+          "action": "utter_ask_company_background"
+        }
+      ]
+    },
+    {
+      "story": "ask_ipt_services_story",
+      "steps": [
+        {
+          "intent": "ask_ipt_services"
+        },
+        {
+          "action": "utter_ask_ipt_services"
+        }
+      ]
+    },
+    {
+      "story": "user asks about SIP trunking",
+      "steps": [
+        {
+          "intent": "ask_sip_trunking"
+        },
+        {
+          "action": "utter_ask_sip_trunking"
+        }
+      ]
+    },
+    {
+      "story": "user asks about hosted PBX",
+      "steps": [
+        {
+          "intent": "ask_hosted_pbx"
+        },
+        {
+          "action": "utter_ask_hosted_pbx"
+        }
+      ]
+    },
+    {
+      "story": "user asks about VoIP gateway",
+      "steps": [
+        {
+          "intent": "ask_voip_gateway"
+        },
+        {
+          "action": "utter_ask_voip_gateway"
+        }
+      ]
+    },
+    {
+      "story": "user asks about call management",
+      "steps": [
+        {
+          "intent": "ask_call_management"
+        },
+        {
+          "action": "utter_ask_call_management"
+        }
+      ]
+    },
+    {
+      "story": "User asks about video conferencing",
+      "steps": [
+        {
+          "intent": "ask_video_conferencing"
+        },
+        {
+          "action": "utter_ask_video_conferencing"
+        }
+      ]
+    },
+    {
+      "story": "user asks who uses iptp",
+      "steps": [
+        {
+          "intent": "ask_iptp_users"
+        },
+        {
+          "action": "utter_ask_iptp_users"
+        }
+      ]
+    },
+    {
+      "story": "Ask company name and get response",
+      "steps": [
+        {
+          "intent": "ask_company_name"
+        },
+        {
+          "action": "utter_ask_company_name"
+        }
+      ]
+    },
+    {
+      "story": "Ask company industry and get response",
+      "steps": [
+        {
+          "intent": "ask_company_industry"
+        },
+        {
+          "action": "utter_ask_company_industry"
+        }
+      ]
+    },
+    {
+      "story": "ask_headquarters_location_story",
+      "steps": [
+        {
+          "intent": "ask_headquarters_location"
+        },
+        {
+          "action": "utter_ask_headquarters_location"
+        }
+      ]
+    },
+    {
+      "story": "Find founding year",
+      "steps": [
+        {
+          "intent": "ask_year_founded"
+        },
+        {
+          "action": "utter_ask_year_founded"
+        }
+      ]
+    },
+    {
+      "story": "ask_website_story",
+      "steps": [
+        {
+          "intent": "ask_website"
+        },
+        {
+          "action": "utter_ask_website"
+        }
+      ]
+    },
+    {
+      "story": "ask_services_story",
+      "steps": [
+        {
+          "intent": "ask_services"
+        },
+        {
+          "action": "utter_ask_services"
+        }
+      ]
+    },
+    {
+      "story": "ask_location_story",
+      "steps": [
+        {
+          "intent": "ask_location"
+        },
+        {
+          "action": "utter_ask_location"
+        }
+      ]
+    },
+    {
+      "story": "user_asks_about_services",
+      "steps": [
+        {
+          "intent": "ask_services_offered"
+        },
+        {
+          "action": "utter_ask_services_offered"
+        }
+      ]
+    },
+    {
+      "story": "User asks about internet services",
+      "steps": [
+        {
+          "intent": "ask_internet_services"
+        },
+        {
+          "action": "utter_ask_internet_services"
+        }
+      ]
+    },
+    {
+      "story": "User asks about broadband services",
+      "steps": [
+        {
+          "intent": "ask_broadband_services"
+        },
+        {
+          "action": "utter_ask_broadband_services"
+        }
+      ]
+    },
+    {
+      "story": "User asks about fiber optic connections",
+      "steps": [
+        {
+          "intent": "ask_fiber_optic_connections"
+        },
+        {
+          "action": "utter_ask_fiber_optic_connections"
+        }
+      ]
+    },
+    {
+      "story": "Ask about number of divisions",
+      "steps": [
+        {
+          "intent": "ask_number_divisions"
+        },
+        {
+          "action": "utter_ask_number_divisions"
+        }
+      ]
+    },
+    {
+      "story": "Ask about number of districts",
+      "steps": [
+        {
+          "intent": "ask_number_districts"
+        },
+        {
+          "action": "utter_ask_number_districts"
+        }
+      ]
+    },
+    {
+      "story": "Ask about population",
+      "steps": [
+        {
+          "intent": "ask_population"
+        },
+        {
+          "action": "utter_ask_population"
+        }
+      ]
+    },
+    {
+      "story": "Ask about national fish",
+      "steps": [
+        {
+          "intent": "ask_national_fish"
+        },
+        {
+          "action": "utter_ask_national_fish"
+        }
+      ]
+    },
+    {
+      "story": "Ask about capital",
+      "steps": [
+        {
+          "intent": "ask_capital"
+        },
+        {
+          "action": "utter_ask_capital"
+        }
+      ]
+    },
+    {
+      "story": "Ask about official language",
+      "steps": [
+        {
+          "intent": "ask_official_language"
+        },
+        {
+          "action": "utter_ask_official_language"
+        }
+      ]
+    },
+    {
+      "story": "Ask about currency",
+      "steps": [
+        {
+          "intent": "ask_currency"
+        },
+        {
+          "action": "utter_ask_currency"
+        }
+      ]
+    },
+    {
+      "story": "Ask about national flower",
+      "steps": [
+        {
+          "intent": "ask_national_flower"
+        },
+        {
+          "action": "utter_ask_national_flower"
+        }
+      ]
+    },
+    {
+      "story": "Ask about national animal",
+      "steps": [
+        {
+          "intent": "ask_national_animal"
+        },
+        {
+          "action": "utter_ask_national_animal"
+        }
+      ]
+    },
+    {
+      "story": "Ask about national bird",
+      "steps": [
+        {
+          "intent": "ask_national_bird"
+        },
+        {
+          "action": "utter_ask_national_bird"
+        }
+      ]
+    },
+    {
+      "story": "Ask major cities story",
+      "steps": [
+        {
+          "intent": "ask_major_cities"
+        },
+        {
+          "action": "utter_ask_major_cities"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_religion_distribution",
+      "steps": [
+        {
+          "intent": "ask_religion_distribution"
+        },
+        {
+          "action": "utter_ask_religion_distribution"
+        }
+      ]
+    },
+    {
+      "story": "ask_islamabad_info_story",
+      "steps": [
+        {
+          "intent": "ask_islamabad_info"
+        },
+        {
+          "action": "utter_ask_islamabad_info"
+        }
+      ]
+    },
+    {
+      "story": "Ask capital of Muzaffarabad",
+      "steps": [
+        {
+          "intent": "ask_capital"
+        },
+        {
+          "action": "utter_ask_capital"
+        }
+      ]
+    },
+    {
+      "story": "Ask about Muzaffarabad's economy",
+      "steps": [
+        {
+          "intent": "ask_economy"
+        },
+        {
+          "action": "utter_ask_economy"
+        }
+      ]
+    },
+    {
+      "story": "Ask about capital",
+      "steps": [
+        {
+          "intent": "ask_capital"
+        },
+        {
+          "action": "utter_ask_capital"
+        }
+      ]
+    },
+    {
+      "story": "Ask about official language",
+      "steps": [
+        {
+          "intent": "ask_official_language"
+        },
+        {
+          "action": "utter_ask_official_language"
+        }
+      ]
+    },
+    {
+      "story": "Ask about government type",
+      "steps": [
+        {
+          "intent": "ask_government_type"
+        },
+        {
+          "action": "utter_ask_government_type"
+        }
+      ]
+    },
+    {
+      "story": "Ask about currency",
+      "steps": [
+        {
+          "intent": "ask_currency"
+        },
+        {
+          "action": "utter_ask_currency"
+        }
+      ]
+    },
+    {
+      "story": "Ask about calling code",
+      "steps": [
+        {
+          "intent": "ask_calling_code"
+        },
+        {
+          "action": "utter_ask_calling_code"
+        }
+      ]
+    },
+    {
+      "story": "Ask about internet TLD",
+      "steps": [
+        {
+          "intent": "ask_internet_tld"
+        },
+        {
+          "action": "utter_ask_internet_tld"
+        }
+      ]
+    },
+    {
+      "story": "Getting Independence Date",
+      "steps": [
+        {
+          "intent": "ask_independence_date"
+        },
+        {
+          "action": "utter_ask_independence_date"
+        }
+      ]
+    },
+    {
+      "story": "Ask location of South Asia",
+      "steps": [
+        {
+          "intent": "ask_location"
+        },
+        {
+          "action": "utter_ask_location"
+        }
+      ]
+    },
+    {
+      "story": "Ask about South Asia's borders",
+      "steps": [
+        {
+          "intent": "ask_borders"
+        },
+        {
+          "action": "utter_ask_borders"
+        }
+      ]
+    },
+    {
+      "story": "user asks about country area",
+      "steps": [
+        {
+          "intent": "ask_area"
+        },
+        {
+          "action": "utter_ask_area"
+        }
+      ]
+    },
+    {
+      "story": "ask_major_rivers_story",
+      "steps": [
+        {
+          "intent": "ask_major_rivers"
+        },
+        {
+          "action": "utter_ask_major_rivers"
+        }
+      ]
+    },
+    {
+      "story": "List mountain ranges story",
+      "steps": [
+        {
+          "intent": "list_mountain_ranges"
+        },
+        {
+          "action": "utter_list_mountain_ranges"
+        }
+      ]
+    },
+    {
+      "story": "Ask and answer the highest peak",
+      "steps": [
+        {
+          "intent": "ask_highest_peak"
+        },
+        {
+          "action": "utter_ask_highest_peak"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_population_rank",
+      "steps": [
+        {
+          "intent": "ask_population_rank"
+        },
+        {
+          "action": "utter_ask_population_rank"
+        }
+      ]
+    },
+    {
+      "story": "ask_population_story",
+      "steps": [
+        {
+          "intent": "ask_population"
+        },
+        {
+          "action": "utter_ask_population"
+        }
+      ]
+    },
+    {
+      "story": "Story of asking for the fifth most populous country",
+      "steps": [
+        {
+          "intent": "ask_fifth_most_populous_country"
+        },
+        {
+          "action": "utter_ask_fifth_most_populous_country"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_democracy_introduction",
+      "steps": [
+        {
+          "intent": "ask_democracy_introduction"
+        },
+        {
+          "action": "utter_ask_democracy_introduction"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_democracy_suspension",
+      "steps": [
+        {
+          "intent": "ask_democracy_suspension"
+        },
+        {
+          "action": "utter_ask_democracy_suspension"
+        }
+      ]
+    },
+    {
+      "story": "user asks about the outcome of the Nepalese Civil War",
+      "steps": [
+        {
+          "intent": "ask_nepalese_civil_war_outcome"
+        },
+        {
+          "action": "utter_ask_nepalese_civil_war_outcome"
+        }
+      ]
+    },
+    {
+      "story": "user asks about the end of Nepal's monarchy",
+      "steps": [
+        {
+          "intent": "ask_nepalese_monarchy_end"
+        },
+        {
+          "action": "utter_ask_nepalese_monarchy_end"
+        }
+      ]
+    },
+    {
+      "story": "Nepal political system inquiry",
+      "steps": [
+        {
+          "intent": "ask_nepali_political_system"
+        },
+        {
+          "action": "utter_ask_nepali_political_system"
+        }
+      ]
+    },
+    {
+      "story": "Number of provinces inquiry",
+      "steps": [
+        {
+          "intent": "ask_number_of_provinces"
+        },
+        {
+          "action": "utter_ask_number_of_provinces"
+        }
+      ]
+    },
+    {
+      "story": "Constitution adoption year inquiry",
+      "steps": [
+        {
+          "intent": "ask_nepali_constitution_adoption_year"
+        },
+        {
+          "action": "utter_ask_nepali_constitution_adoption_year"
+        }
+      ]
+    },
+    {
+      "story": "Ask UN admission year",
+      "steps": [
+        {
+          "intent": "ask_un_admission_year"
+        },
+        {
+          "action": "utter_ask_un_admission_year"
+        }
+      ]
+    },
+    {
+      "story": "Ask India treaty year",
+      "steps": [
+        {
+          "intent": "ask_india_treaty_year"
+        },
+        {
+          "action": "utter_ask_india_treaty_year"
+        }
+      ]
+    },
+    {
+      "story": "Ask China treaty year",
+      "steps": [
+        {
+          "intent": "ask_china_treaty_year"
+        },
+        {
+          "action": "utter_ask_china_treaty_year"
+        }
+      ]
+    },
+    {
+      "story": "Ask about SAARC headquarters location",
+      "steps": [
+        {
+          "intent": "ask_saarc_headquarters"
+        },
+        {
+          "action": "utter_ask_saarc_headquarters"
+        }
+      ]
+    },
+    {
+      "story": "Inquire about Nepal's international affiliations",
+      "steps": [
+        {
+          "intent": "ask_nepal_alignments"
+        },
+        {
+          "action": "utter_ask_nepal_alignments"
+        }
+      ]
+    },
+    {
+      "story": "Check Nepal's SAARC membership",
+      "steps": [
+        {
+          "intent": "ask_saarc_membership"
+        },
+        {
+          "action": "utter_ask_saarc_membership"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_location",
+      "steps": [
+        {
+          "intent": "ask_location"
+        },
+        {
+          "action": "utter_ask_location"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_neighboring_countries",
+      "steps": [
+        {
+          "intent": "ask_neighboring_countries"
+        },
+        {
+          "action": "utter_ask_neighboring_countries"
+        }
+      ]
+    },
+    {
+      "story": "user asks about Nepali geography",
+      "steps": [
+        {
+          "intent": "ask_nepali_geography"
+        },
+        {
+          "action": "utter_ask_nepali_geography"
+        }
+      ]
+    },
+    {
+      "story": "user asks about highest mountains in Nepal",
+      "steps": [
+        {
+          "intent": "ask_highest_mountains_nepal"
+        },
+        {
+          "action": "utter_ask_highest_mountains_nepal"
+        }
+      ]
+    },
+    {
+      "story": "user asks about Mount Everest's location",
+      "steps": [
+        {
+          "intent": "ask_mount_everest_location"
+        },
+        {
+          "action": "utter_ask_mount_everest_location"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_capital",
+      "steps": [
+        {
+          "intent": "ask_capital"
+        },
+        {
+          "action": "utter_ask_capital"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_largest_city",
+      "steps": [
+        {
+          "intent": "ask_largest_city"
+        },
+        {
+          "action": "utter_ask_largest_city"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_official_language",
+      "steps": [
+        {
+          "intent": "ask_official_language"
+        },
+        {
+          "action": "utter_ask_official_language"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_origin_name_nepal",
+      "steps": [
+        {
+          "intent": "ask_origin_name_nepal"
+        },
+        {
+          "action": "utter_ask_origin_name_nepal"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_buddha_birthplace",
+      "steps": [
+        {
+          "intent": "ask_buddha_birthplace"
+        },
+        {
+          "action": "utter_ask_buddha_birthplace"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_predominant_religion",
+      "steps": [
+        {
+          "intent": "ask_predominant_religion"
+        },
+        {
+          "action": "utter_ask_predominant_religion"
+        }
+      ]
+    },
+    {
+      "story": "user asks about Nepal Tibet relation",
+      "steps": [
+        {
+          "intent": "ask_nepali_tibet_relation"
+        },
+        {
+          "action": "utter_ask_nepali_tibet_relation"
+        }
+      ]
+    },
+    {
+      "story": "user asks about Kathmandu Valley's culture",
+      "steps": [
+        {
+          "intent": "ask_kathmandu_valley_culture"
+        },
+        {
+          "action": "utter_ask_kathmandu_valley_culture"
+        }
+      ]
+    },
+    {
+      "story": "user asks about Newar Confederacy",
+      "steps": [
+        {
+          "intent": "ask_newar_confederacy"
+        },
+        {
+          "action": "utter_ask_newar_confederacy"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_silk_road_dominance",
+      "steps": [
+        {
+          "intent": "ask_silk_road_dominance"
+        },
+        {
+          "action": "utter_ask_silk_road_dominance"
+        }
+      ]
+    },
+    {
+      "story": "user asks about art and architecture",
+      "steps": [
+        {
+          "intent": "ask_art_architecture"
+        },
+        {
+          "action": "utter_ask_art_architecture"
+        }
+      ]
+    },
+    {
+      "story": "Nepal unification and ruling dynasty",
+      "steps": [
+        {
+          "intent": "ask_nepali_unification"
+        },
+        {
+          "action": "utter_ask_nepali_unification"
+        },
+        {
+          "intent": "ask_nepali_ruling_dynasty"
+        },
+        {
+          "action": "utter_ask_nepali_ruling_dynasty"
+        }
+      ]
+    },
+    {
+      "story": "British alliance",
+      "steps": [
+        {
+          "intent": "ask_british_alliance"
+        },
+        {
+          "action": "utter_ask_british_alliance"
+        }
+      ]
+    },
+    {
+      "story": "User asks about colonization and geopolitical role",
+      "steps": [
+        {
+          "intent": "ask_colonization_status"
+        },
+        {
+          "action": "utter_ask_colonization_status"
+        },
+        {
+          "intent": "ask_geopolitical_role"
+        },
+        {
+          "action": "utter_ask_geopolitical_role"
+        }
+      ]
+    },
+    {
+      "story": "user asks about Poland invasion",
+      "steps": [
+        {
+          "intent": "ask_poland_invasion"
+        },
+        {
+          "action": "utter_ask_poland_invasion"
+        }
+      ]
+    },
+    {
+      "story": "User asks about Holocaust involvement",
+      "steps": [
+        {
+          "intent": "ask_holocaust_involvement"
+        },
+        {
+          "action": "utter_ask_holocaust_involvement"
+        }
+      ]
+    },
+    {
+      "story": "User asks about Holocaust victims",
+      "steps": [
+        {
+          "intent": "ask_holocaust_victims"
+        },
+        {
+          "action": "utter_ask_holocaust_victims"
+        }
+      ]
+    },
+    {
+      "story": "User asks about war involvement",
+      "steps": [
+        {
+          "intent": "ask_war_involvement"
+        },
+        {
+          "action": "utter_ask_war_involvement"
+        }
+      ]
+    },
+    {
+      "story": "Learn about ADN",
+      "steps": [
+        {
+          "intent": "ask_about_adn"
+        },
+        {
+          "action": "utter_ask_about_adn"
+        }
+      ]
+    },
+    {
+      "story": "Learn about ADN Telecom",
+      "steps": [
+        {
+          "intent": "ask_adn_telecom_background"
+        },
+        {
+          "action": "utter_ask_adn_telecom_background"
+        },
+        {
+          "intent": "ask_adn_telecom_services"
+        },
+        {
+          "action": "utter_ask_adn_telecom_services"
+        }
+      ]
+    },
+    {
+      "story": "Inquire about Internet and Data Center",
+      "steps": [
+        {
+          "intent": "ask_internet_services"
+        },
+        {
+          "action": "utter_ask_internet_services"
+        },
+        {
+          "intent": "ask_data_center_solutions"
+        },
+        {
+          "action": "utter_ask_data_center_solutions"
+        }
+      ]
+    },
+    {
+      "story": "Explore IP Telephony and Managed IT",
+      "steps": [
+        {
+          "intent": "ask_ip_telephony_services"
+        },
+        {
+          "action": "utter_ask_ip_telephony_services"
+        },
+        {
+          "intent": "ask_managed_it_services"
+        },
+        {
+          "action": "utter_ask_managed_it_services"
+        }
+      ]
+    },
+    {
+      "story": "Open account story",
+      "steps": [
+        {
+          "intent": "ask_account_opening"
+        },
+        {
+          "action": "utter_ask_account_opening"
+        }
+      ]
+    },
+    {
+      "story": "ask_rimons_hometown_story",
+      "steps": [
+        {
+          "intent": "ask_rimons_hometown"
+        },
+        {
+          "action": "utter_ask_rimons_hometown"
+        }
+      ]
+    },
+    {
+      "story": "Learn about Tangail",
+      "steps": [
+        {
+          "intent": "ask_about_tangail"
+        },
+        {
+          "action": "utter_ask_about_tangail"
+        }
+      ]
+    },
+    {
+      "story": "story_ask_putin_opinion",
+      "steps": [
+        {
+          "intent": "ask_putin_opinion"
+        },
+        {
+          "action": "utter_ask_putin_opinion"
+        }
+      ]
+    },
+    {
+      "story": "story_about_ottoman_empire",
+      "steps": [
+        {
+          "intent": "ask_ottoman_empire_duration"
+        },
+        {
+          "action": "utter_ask_ottoman_empire_duration"
+        },
+        {
+          "intent": "ask_ottoman_empire_territory"
+        },
+        {
+          "action": "utter_ask_ottoman_empire_territory"
+        },
+        {
+          "intent": "ask_ottoman_empire_founder"
+        },
+        {
+          "action": "utter_ask_ottoman_empire_founder"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "respond to greet",
+      "steps": [
+        {
+          "intent": "greet"
+        },
+        {
+          "action": "utter_greet"
+        }
+      ]
+    },
+    {
+      "rule": "respond to bye",
+      "steps": [
+        {
+          "intent": "bye"
+        },
+        {
+          "action": "utter_bye"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_boat_ride_location",
+      "steps": [
+        {
+          "intent": "ask_boat_ride_location"
+        },
+        {
+          "action": "utter_ask_boat_ride_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_boat_ride_type",
+      "steps": [
+        {
+          "intent": "ask_boat_ride_type"
+        },
+        {
+          "action": "utter_ask_boat_ride_type"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_boat_ride_river",
+      "steps": [
+        {
+          "intent": "ask_boat_ride_river"
+        },
+        {
+          "action": "utter_ask_boat_ride_river"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_boats",
+      "steps": [
+        {
+          "intent": "ask_boats"
+        },
+        {
+          "action": "utter_ask_boats"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_vendors",
+      "steps": [
+        {
+          "intent": "ask_vendors"
+        },
+        {
+          "action": "utter_ask_vendors"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_ferries",
+      "steps": [
+        {
+          "intent": "ask_ferries"
+        },
+        {
+          "action": "utter_ask_ferries"
+        }
+      ]
+    },
+    {
+      "rule": "Direct video request",
+      "steps": [
+        {
+          "intent": "request_video"
+        },
+        {
+          "action": "utter_request_video"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_ahsan_manzil",
+      "steps": [
+        {
+          "intent": "ask_ahsan_manzil"
+        },
+        {
+          "action": "utter_ask_ahsan_manzil"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Dhaka University places",
+      "steps": [
+        {
+          "intent": "ask_dhaka_university_places"
+        },
+        {
+          "action": "utter_ask_dhaka_university_places"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Curzon Hall information",
+      "steps": [
+        {
+          "intent": "ask_curzon_hall"
+        },
+        {
+          "action": "utter_ask_curzon_hall"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for architectural style question",
+      "steps": [
+        {
+          "intent": "ask_architectural_style"
+        },
+        {
+          "action": "utter_ask_architectural_style"
+        }
+      ]
+    },
+    {
+      "rule": "Rule: Building history",
+      "steps": [
+        {
+          "intent": "ask_building_history"
+        },
+        {
+          "action": "utter_ask_building_history"
+        }
+      ]
+    },
+    {
+      "rule": "Rule: Building use before 1911",
+      "steps": [
+        {
+          "intent": "ask_building_use_before_1911"
+        },
+        {
+          "action": "utter_ask_building_use_before_1911"
+        }
+      ]
+    },
+    {
+      "rule": "Rule: Building use after 1921",
+      "steps": [
+        {
+          "intent": "ask_building_use_after_1921"
+        },
+        {
+          "action": "utter_ask_building_use_after_1921"
+        }
+      ]
+    },
+    {
+      "rule": "rule for tourist attraction question",
+      "steps": [
+        {
+          "intent": "ask_tourist_attraction"
+        },
+        {
+          "action": "utter_ask_tourist_attraction"
+        }
+      ]
+    },
+    {
+      "rule": "Direct to Sadarghat",
+      "steps": [
+        {
+          "intent": "ask_sadarghat_directions"
+        },
+        {
+          "action": "utter_ask_sadarghat_directions"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_port_location",
+      "steps": [
+        {
+          "intent": "ask_port_location"
+        },
+        {
+          "action": "utter_ask_port_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_port_size",
+      "steps": [
+        {
+          "intent": "ask_port_size"
+        },
+        {
+          "action": "utter_ask_port_size"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_market_type",
+      "steps": [
+        {
+          "intent": "ask_market_type"
+        },
+        {
+          "action": "utter_ask_market_type"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_market_location",
+      "steps": [
+        {
+          "intent": "ask_market_location"
+        },
+        {
+          "action": "utter_ask_market_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_market_size",
+      "steps": [
+        {
+          "intent": "ask_market_size"
+        },
+        {
+          "action": "utter_ask_market_size"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_shop_types",
+      "steps": [
+        {
+          "intent": "ask_shop_types"
+        },
+        {
+          "action": "utter_ask_shop_types"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_shop_location",
+      "steps": [
+        {
+          "intent": "ask_shop_location"
+        },
+        {
+          "action": "utter_ask_shop_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_smb_iptps",
+      "steps": [
+        {
+          "intent": "ask_smb_iptps"
+        },
+        {
+          "action": "utter_ask_smb_iptps"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_large_enterprise_iptps",
+      "steps": [
+        {
+          "intent": "ask_large_enterprise_iptps"
+        },
+        {
+          "action": "utter_ask_large_enterprise_iptps"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_callcenter_iptps",
+      "steps": [
+        {
+          "intent": "ask_callcenter_iptps"
+        },
+        {
+          "action": "utter_ask_callcenter_iptps"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_remoteworker_iptps",
+      "steps": [
+        {
+          "intent": "ask_remoteworker_iptps"
+        },
+        {
+          "action": "utter_ask_remoteworker_iptps"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_iptps_reliability",
+      "steps": [
+        {
+          "intent": "ask_iptps_reliability"
+        },
+        {
+          "action": "utter_ask_iptps_reliability"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_iptps_global_reach",
+      "steps": [
+        {
+          "intent": "ask_iptps_global_reach"
+        },
+        {
+          "action": "utter_ask_iptps_global_reach"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_iptps_customersupport",
+      "steps": [
+        {
+          "intent": "ask_iptps_customersupport"
+        },
+        {
+          "action": "utter_ask_iptps_customersupport"
+        }
+      ]
+    },
+    {
+      "rule": "Security Measures Rule",
+      "steps": [
+        {
+          "intent": "ask_security_measures"
+        },
+        {
+          "action": "utter_ask_security_measures"
+        }
+      ]
+    },
+    {
+      "rule": "Rule_compare_telephony_IPTSP",
+      "steps": [
+        {
+          "intent": "compare_telephony_IPTSP"
+        },
+        {
+          "action": "utter_compare_telephony_IPTSP"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Existing Phone System Compatibility",
+      "steps": [
+        {
+          "intent": "existing_phone_system_compatibility"
+        },
+        {
+          "action": "utter_existing_phone_system_compatibility"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Signup Process",
+      "steps": [
+        {
+          "intent": "signup_process"
+        },
+        {
+          "action": "utter_signup_process"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for International Calling",
+      "steps": [
+        {
+          "intent": "international_calling_voip"
+        },
+        {
+          "action": "utter_international_calling_voip"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_iptps_setup_fee",
+      "steps": [
+        {
+          "intent": "ask_iptps_setup_fee"
+        },
+        {
+          "action": "utter_ask_iptps_setup_fee"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_corporate_internet_solutions",
+      "steps": [
+        {
+          "intent": "ask_corporate_internet_solutions"
+        },
+        {
+          "action": "utter_ask_corporate_internet_solutions"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_bandwidth_options",
+      "steps": [
+        {
+          "intent": "ask_bandwidth_options"
+        },
+        {
+          "action": "utter_ask_bandwidth_options"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_vpn_services",
+      "steps": [
+        {
+          "intent": "ask_vpn_services"
+        },
+        {
+          "action": "utter_ask_vpn_services"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_meaning_of_number_two",
+      "steps": [
+        {
+          "intent": "ask_meaning_of_number_two"
+        },
+        {
+          "action": "utter_ask_meaning_of_number_two"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_data_center_hosting",
+      "steps": [
+        {
+          "intent": "ask_data_center_hosting"
+        },
+        {
+          "action": "utter_ask_data_center_hosting"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_cloud_services",
+      "steps": [
+        {
+          "intent": "ask_cloud_services"
+        },
+        {
+          "action": "utter_ask_cloud_services"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_disaster_recovery",
+      "steps": [
+        {
+          "intent": "ask_disaster_recovery"
+        },
+        {
+          "action": "utter_ask_disaster_recovery"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for asking about VoIP services",
+      "steps": [
+        {
+          "intent": "ask_voip_services"
+        },
+        {
+          "action": "utter_ask_voip_services"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for asking if ADN Telecom is an IPTSP",
+      "steps": [
+        {
+          "intent": "ask_iptps_provider"
+        },
+        {
+          "action": "utter_ask_iptps_provider"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_cost_saving",
+      "steps": [
+        {
+          "intent": "ask_cost_saving"
+        },
+        {
+          "action": "utter_ask_cost_saving"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_technology",
+      "steps": [
+        {
+          "intent": "ask_technology"
+        },
+        {
+          "action": "utter_ask_technology"
+        }
+      ]
+    },
+    {
+      "rule": "Rule_Business_Telephony",
+      "steps": [
+        {
+          "intent": "ask_business_telephony"
+        },
+        {
+          "action": "utter_ask_business_telephony"
+        }
+      ]
+    },
+    {
+      "rule": "Rule_International_Calling",
+      "steps": [
+        {
+          "intent": "ask_international_calling"
+        },
+        {
+          "action": "utter_ask_international_calling"
+        }
+      ]
+    },
+    {
+      "rule": "Rule_SIP_Trunking",
+      "steps": [
+        {
+          "intent": "ask_sip_trunking"
+        },
+        {
+          "action": "utter_ask_sip_trunking"
+        }
+      ]
+    },
+    {
+      "rule": "Rule_Mobile_VoIP",
+      "steps": [
+        {
+          "intent": "ask_mobile_voip"
+        },
+        {
+          "action": "utter_ask_mobile_voip"
+        }
+      ]
+    },
+    {
+      "rule": "Respond to meaning of life question",
+      "steps": [
+        {
+          "intent": "ask_meaning_of_life"
+        },
+        {
+          "action": "utter_ask_meaning_of_life"
+        }
+      ]
+    },
+    {
+      "rule": "Respond to purpose question",
+      "steps": [
+        {
+          "intent": "ask_about_purpose"
+        },
+        {
+          "action": "utter_ask_about_purpose"
+        }
+      ]
+    },
+    {
+      "rule": "Respond to creation question",
+      "steps": [
+        {
+          "intent": "ask_about_creation"
+        },
+        {
+          "action": "utter_ask_about_creation"
+        }
+      ]
+    },
+    {
+      "rule": "Respond to capabilities question",
+      "steps": [
+        {
+          "intent": "ask_capabilities"
+        },
+        {
+          "action": "utter_ask_capabilities"
+        }
+      ]
+    },
+    {
+      "rule": "Respond to limitations question",
+      "steps": [
+        {
+          "intent": "ask_limitations"
+        },
+        {
+          "action": "utter_ask_limitations"
+        }
+      ]
+    },
+    {
+      "rule": "Directly asking about managed IT services",
+      "steps": [
+        {
+          "intent": "ask_managed_it_services"
+        },
+        {
+          "action": "utter_ask_managed_it_services"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about network monitoring",
+      "steps": [
+        {
+          "intent": "ask_network_monitoring"
+        },
+        {
+          "action": "utter_ask_network_monitoring"
+        }
+      ]
+    },
+    {
+      "rule": "rule for ADN Telecom overview",
+      "steps": [
+        {
+          "intent": "ask_adn_telecom_overview"
+        },
+        {
+          "action": "utter_ask_adn_telecom_overview"
+        }
+      ]
+    },
+    {
+      "rule": "rule for firewall security question",
+      "steps": [
+        {
+          "intent": "ask_firewall_security"
+        },
+        {
+          "action": "utter_ask_firewall_security"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_cloud_services",
+      "steps": [
+        {
+          "intent": "ask_cloud_services"
+        },
+        {
+          "action": "utter_ask_cloud_services"
+        }
+      ]
+    },
+    {
+      "rule": "Rule_ask_business_types",
+      "steps": [
+        {
+          "intent": "ask_business_types"
+        },
+        {
+          "action": "utter_ask_business_types"
+        }
+      ]
+    },
+    {
+      "rule": "define IPTSP",
+      "steps": [
+        {
+          "intent": "define_iptsp"
+        },
+        {
+          "action": "utter_define_iptsp"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about IPTSP services",
+      "steps": [
+        {
+          "intent": "ask_ipt_services"
+        },
+        {
+          "action": "utter_ask_ipt_services"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about IPTSP cost-effectiveness",
+      "steps": [
+        {
+          "intent": "ask_ipt_cost_effectiveness"
+        },
+        {
+          "action": "utter_ask_ipt_cost_effectiveness"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about IPTSP target users",
+      "steps": [
+        {
+          "intent": "ask_ipt_target_users"
+        },
+        {
+          "action": "utter_ask_ipt_target_users"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about IPTSP communication methods",
+      "steps": [
+        {
+          "intent": "ask_ipt_communication_methods"
+        },
+        {
+          "action": "utter_ask_ipt_communication_methods"
+        }
+      ]
+    },
+    {
+      "rule": "rule_meaning_of_two",
+      "steps": [
+        {
+          "intent": "ask_meaning_of_number_two"
+        },
+        {
+          "action": "utter_ask_meaning_of_number_two"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for cost-effectiveness",
+      "steps": [
+        {
+          "intent": "ask_cost_effectiveness"
+        },
+        {
+          "action": "utter_ask_cost_effectiveness"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for call quality",
+      "steps": [
+        {
+          "intent": "ask_call_quality"
+        },
+        {
+          "action": "utter_ask_call_quality"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_scalability",
+      "steps": [
+        {
+          "intent": "ask_scalability"
+        },
+        {
+          "action": "utter_ask_scalability"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_flexibility",
+      "steps": [
+        {
+          "intent": "ask_flexibility"
+        },
+        {
+          "action": "utter_ask_flexibility"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_multi_location",
+      "steps": [
+        {
+          "intent": "ask_multi_location"
+        },
+        {
+          "action": "utter_ask_multi_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_multiple_extensions",
+      "steps": [
+        {
+          "intent": "ask_multiple_extensions"
+        },
+        {
+          "action": "utter_ask_multiple_extensions"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for unified communications question",
+      "steps": [
+        {
+          "intent": "ask_unified_communications"
+        },
+        {
+          "action": "utter_ask_unified_communications"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_meaning_3",
+      "steps": [
+        {
+          "intent": "ask_meaning_3"
+        },
+        {
+          "action": "utter_ask_meaning_3"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_company_background",
+      "steps": [
+        {
+          "intent": "ask_company_background"
+        },
+        {
+          "action": "utter_ask_company_background"
+        }
+      ]
+    },
+    {
+      "rule": "ask_ipt_services_rule",
+      "steps": [
+        {
+          "intent": "ask_ipt_services"
+        },
+        {
+          "action": "utter_ask_ipt_services"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about SIP trunking",
+      "steps": [
+        {
+          "intent": "ask_sip_trunking"
+        },
+        {
+          "action": "utter_ask_sip_trunking"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about hosted PBX",
+      "steps": [
+        {
+          "intent": "ask_hosted_pbx"
+        },
+        {
+          "action": "utter_ask_hosted_pbx"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about VoIP gateway",
+      "steps": [
+        {
+          "intent": "ask_voip_gateway"
+        },
+        {
+          "action": "utter_ask_voip_gateway"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about call management",
+      "steps": [
+        {
+          "intent": "ask_call_management"
+        },
+        {
+          "action": "utter_ask_call_management"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for video conferencing inquiry",
+      "steps": [
+        {
+          "intent": "ask_video_conferencing"
+        },
+        {
+          "action": "utter_ask_video_conferencing"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking who uses iptp",
+      "steps": [
+        {
+          "intent": "ask_iptp_users"
+        },
+        {
+          "action": "utter_ask_iptp_users"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for asking company name",
+      "steps": [
+        {
+          "intent": "ask_company_name"
+        },
+        {
+          "action": "utter_ask_company_name"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for asking company industry",
+      "steps": [
+        {
+          "intent": "ask_company_industry"
+        },
+        {
+          "action": "utter_ask_company_industry"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_headquarters_location",
+      "steps": [
+        {
+          "intent": "ask_headquarters_location"
+        },
+        {
+          "action": "utter_ask_headquarters_location"
+        }
+      ]
+    },
+    {
+      "rule": "Directly ask founding year",
+      "steps": [
+        {
+          "intent": "ask_year_founded"
+        },
+        {
+          "action": "utter_ask_year_founded"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_website",
+      "steps": [
+        {
+          "intent": "ask_website"
+        },
+        {
+          "action": "utter_ask_website"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_services",
+      "steps": [
+        {
+          "intent": "ask_services"
+        },
+        {
+          "action": "utter_ask_services"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_location",
+      "steps": [
+        {
+          "intent": "ask_location"
+        },
+        {
+          "action": "utter_ask_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_services_offered",
+      "steps": [
+        {
+          "intent": "ask_services_offered"
+        },
+        {
+          "action": "utter_ask_services_offered"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for internet service inquiry",
+      "steps": [
+        {
+          "intent": "ask_internet_services"
+        },
+        {
+          "action": "utter_ask_internet_services"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for broadband services inquiry",
+      "steps": [
+        {
+          "intent": "ask_broadband_services"
+        },
+        {
+          "action": "utter_ask_broadband_services"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for fiber optic connection inquiry",
+      "steps": [
+        {
+          "intent": "ask_fiber_optic_connections"
+        },
+        {
+          "action": "utter_ask_fiber_optic_connections"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for number of divisions",
+      "steps": [
+        {
+          "intent": "ask_number_divisions"
+        },
+        {
+          "action": "utter_ask_number_divisions"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for number of districts",
+      "steps": [
+        {
+          "intent": "ask_number_districts"
+        },
+        {
+          "action": "utter_ask_number_districts"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for population",
+      "steps": [
+        {
+          "intent": "ask_population"
+        },
+        {
+          "action": "utter_ask_population"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for national fish",
+      "steps": [
+        {
+          "intent": "ask_national_fish"
+        },
+        {
+          "action": "utter_ask_national_fish"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for capital",
+      "steps": [
+        {
+          "intent": "ask_capital"
+        },
+        {
+          "action": "utter_ask_capital"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for official language",
+      "steps": [
+        {
+          "intent": "ask_official_language"
+        },
+        {
+          "action": "utter_ask_official_language"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for currency",
+      "steps": [
+        {
+          "intent": "ask_currency"
+        },
+        {
+          "action": "utter_ask_currency"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for national flower",
+      "steps": [
+        {
+          "intent": "ask_national_flower"
+        },
+        {
+          "action": "utter_ask_national_flower"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for national animal",
+      "steps": [
+        {
+          "intent": "ask_national_animal"
+        },
+        {
+          "action": "utter_ask_national_animal"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for national bird",
+      "steps": [
+        {
+          "intent": "ask_national_bird"
+        },
+        {
+          "action": "utter_ask_national_bird"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for asking major cities",
+      "steps": [
+        {
+          "intent": "ask_major_cities"
+        },
+        {
+          "action": "utter_ask_major_cities"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_religion_distribution",
+      "steps": [
+        {
+          "intent": "ask_religion_distribution"
+        },
+        {
+          "action": "utter_ask_religion_distribution"
+        }
+      ]
+    },
+    {
+      "rule": "ask_islamabad_info_rule",
+      "steps": [
+        {
+          "intent": "ask_islamabad_info"
+        },
+        {
+          "action": "utter_ask_islamabad_info"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for asking capital of Muzaffarabad",
+      "steps": [
+        {
+          "intent": "ask_capital"
+        },
+        {
+          "action": "utter_ask_capital"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for asking about Muzaffarabad's economy",
+      "steps": [
+        {
+          "intent": "ask_economy"
+        },
+        {
+          "action": "utter_ask_economy"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for capital",
+      "steps": [
+        {
+          "intent": "ask_capital"
+        },
+        {
+          "action": "utter_ask_capital"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for official language",
+      "steps": [
+        {
+          "intent": "ask_official_language"
+        },
+        {
+          "action": "utter_ask_official_language"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for government type",
+      "steps": [
+        {
+          "intent": "ask_government_type"
+        },
+        {
+          "action": "utter_ask_government_type"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for currency",
+      "steps": [
+        {
+          "intent": "ask_currency"
+        },
+        {
+          "action": "utter_ask_currency"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for calling code",
+      "steps": [
+        {
+          "intent": "ask_calling_code"
+        },
+        {
+          "action": "utter_ask_calling_code"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for internet TLD",
+      "steps": [
+        {
+          "intent": "ask_internet_tld"
+        },
+        {
+          "action": "utter_ask_internet_tld"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Independence Date",
+      "steps": [
+        {
+          "intent": "ask_independence_date"
+        },
+        {
+          "action": "utter_ask_independence_date"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_location",
+      "steps": [
+        {
+          "intent": "ask_location"
+        },
+        {
+          "action": "utter_ask_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_borders",
+      "steps": [
+        {
+          "intent": "ask_borders"
+        },
+        {
+          "action": "utter_ask_borders"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking country area",
+      "steps": [
+        {
+          "intent": "ask_area"
+        },
+        {
+          "action": "utter_ask_area"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_major_rivers",
+      "steps": [
+        {
+          "intent": "ask_major_rivers"
+        },
+        {
+          "action": "utter_ask_major_rivers"
+        }
+      ]
+    },
+    {
+      "rule": "rule_list_mountain_ranges",
+      "steps": [
+        {
+          "intent": "list_mountain_ranges"
+        },
+        {
+          "action": "utter_list_mountain_ranges"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for highest peak question",
+      "steps": [
+        {
+          "intent": "ask_highest_peak"
+        },
+        {
+          "action": "utter_ask_highest_peak"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_population_rank",
+      "steps": [
+        {
+          "intent": "ask_population_rank"
+        },
+        {
+          "action": "utter_ask_population_rank"
+        }
+      ]
+    },
+    {
+      "rule": "ask_population_rule",
+      "steps": [
+        {
+          "intent": "ask_population"
+        },
+        {
+          "action": "utter_ask_population"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for asking the fifth most populous country",
+      "steps": [
+        {
+          "intent": "ask_fifth_most_populous_country"
+        },
+        {
+          "action": "utter_ask_fifth_most_populous_country"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_democracy_introduction",
+      "steps": [
+        {
+          "intent": "ask_democracy_introduction"
+        },
+        {
+          "action": "utter_ask_democracy_introduction"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_democracy_suspension",
+      "steps": [
+        {
+          "intent": "ask_democracy_suspension"
+        },
+        {
+          "action": "utter_ask_democracy_suspension"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about the outcome of the Nepalese Civil War",
+      "steps": [
+        {
+          "intent": "ask_nepalese_civil_war_outcome"
+        },
+        {
+          "action": "utter_ask_nepalese_civil_war_outcome"
+        }
+      ]
+    },
+    {
+      "rule": "rule for asking about the end of Nepal's monarchy",
+      "steps": [
+        {
+          "intent": "ask_nepalese_monarchy_end"
+        },
+        {
+          "action": "utter_ask_nepalese_monarchy_end"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Nepal's political system",
+      "steps": [
+        {
+          "intent": "ask_nepali_political_system"
+        },
+        {
+          "action": "utter_ask_nepali_political_system"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for number of provinces",
+      "steps": [
+        {
+          "intent": "ask_number_of_provinces"
+        },
+        {
+          "action": "utter_ask_number_of_provinces"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for constitution adoption year",
+      "steps": [
+        {
+          "intent": "ask_nepali_constitution_adoption_year"
+        },
+        {
+          "action": "utter_ask_nepali_constitution_adoption_year"
+        }
+      ]
+    },
+    {
+      "rule": "Rule: UN admission year",
+      "steps": [
+        {
+          "intent": "ask_un_admission_year"
+        },
+        {
+          "action": "utter_ask_un_admission_year"
+        }
+      ]
+    },
+    {
+      "rule": "Rule: India treaty year",
+      "steps": [
+        {
+          "intent": "ask_india_treaty_year"
+        },
+        {
+          "action": "utter_ask_india_treaty_year"
+        }
+      ]
+    },
+    {
+      "rule": "Rule: China treaty year",
+      "steps": [
+        {
+          "intent": "ask_china_treaty_year"
+        },
+        {
+          "action": "utter_ask_china_treaty_year"
+        }
+      ]
+    },
+    {
+      "rule": "SAARC headquarters location",
+      "steps": [
+        {
+          "intent": "ask_saarc_headquarters"
+        },
+        {
+          "action": "utter_ask_saarc_headquarters"
+        }
+      ]
+    },
+    {
+      "rule": "Nepal's international affiliations",
+      "steps": [
+        {
+          "intent": "ask_nepal_alignments"
+        },
+        {
+          "action": "utter_ask_nepal_alignments"
+        }
+      ]
+    },
+    {
+      "rule": "Nepal's SAARC membership",
+      "steps": [
+        {
+          "intent": "ask_saarc_membership"
+        },
+        {
+          "action": "utter_ask_saarc_membership"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_location",
+      "steps": [
+        {
+          "intent": "ask_location"
+        },
+        {
+          "action": "utter_ask_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_neighboring_countries",
+      "steps": [
+        {
+          "intent": "ask_neighboring_countries"
+        },
+        {
+          "action": "utter_ask_neighboring_countries"
+        }
+      ]
+    },
+    {
+      "rule": "rule for geography enquiry",
+      "steps": [
+        {
+          "intent": "ask_nepali_geography"
+        },
+        {
+          "action": "utter_ask_nepali_geography"
+        }
+      ]
+    },
+    {
+      "rule": "rule for highest mountain enquiry",
+      "steps": [
+        {
+          "intent": "ask_highest_mountains_nepal"
+        },
+        {
+          "action": "utter_ask_highest_mountains_nepal"
+        }
+      ]
+    },
+    {
+      "rule": "rule for Mount Everest location",
+      "steps": [
+        {
+          "intent": "ask_mount_everest_location"
+        },
+        {
+          "action": "utter_ask_mount_everest_location"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_capital",
+      "steps": [
+        {
+          "intent": "ask_capital"
+        },
+        {
+          "action": "utter_ask_capital"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_largest_city",
+      "steps": [
+        {
+          "intent": "ask_largest_city"
+        },
+        {
+          "action": "utter_ask_largest_city"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_official_language",
+      "steps": [
+        {
+          "intent": "ask_official_language"
+        },
+        {
+          "action": "utter_ask_official_language"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_origin_name_nepal",
+      "steps": [
+        {
+          "intent": "ask_origin_name_nepal"
+        },
+        {
+          "action": "utter_ask_origin_name_nepal"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_buddha_birthplace",
+      "steps": [
+        {
+          "intent": "ask_buddha_birthplace"
+        },
+        {
+          "action": "utter_ask_buddha_birthplace"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_predominant_religion",
+      "steps": [
+        {
+          "intent": "ask_predominant_religion"
+        },
+        {
+          "action": "utter_ask_predominant_religion"
+        }
+      ]
+    },
+    {
+      "rule": "rule for Nepal Tibet relation",
+      "steps": [
+        {
+          "intent": "ask_nepali_tibet_relation"
+        },
+        {
+          "action": "utter_ask_nepali_tibet_relation"
+        }
+      ]
+    },
+    {
+      "rule": "rule for Kathmandu Valley culture",
+      "steps": [
+        {
+          "intent": "ask_kathmandu_valley_culture"
+        },
+        {
+          "action": "utter_ask_kathmandu_valley_culture"
+        }
+      ]
+    },
+    {
+      "rule": "rule for Newar Confederacy",
+      "steps": [
+        {
+          "intent": "ask_newar_confederacy"
+        },
+        {
+          "action": "utter_ask_newar_confederacy"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_silk_road_dominance",
+      "steps": [
+        {
+          "intent": "ask_silk_road_dominance"
+        },
+        {
+          "action": "utter_ask_silk_road_dominance"
+        }
+      ]
+    },
+    {
+      "rule": "direct question about art and architecture",
+      "steps": [
+        {
+          "intent": "ask_art_architecture"
+        },
+        {
+          "action": "utter_ask_art_architecture"
+        }
+      ]
+    },
+    {
+      "rule": "rule_nepali_unification",
+      "steps": [
+        {
+          "intent": "ask_nepali_unification"
+        },
+        {
+          "action": "utter_ask_nepali_unification"
+        }
+      ]
+    },
+    {
+      "rule": "rule_nepali_ruling_dynasty",
+      "steps": [
+        {
+          "intent": "ask_nepali_ruling_dynasty"
+        },
+        {
+          "action": "utter_ask_nepali_ruling_dynasty"
+        }
+      ]
+    },
+    {
+      "rule": "rule_british_alliance",
+      "steps": [
+        {
+          "intent": "ask_british_alliance"
+        },
+        {
+          "action": "utter_ask_british_alliance"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for colonization status inquiry",
+      "steps": [
+        {
+          "intent": "ask_colonization_status"
+        },
+        {
+          "action": "utter_ask_colonization_status"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for geopolitical role inquiry",
+      "steps": [
+        {
+          "intent": "ask_geopolitical_role"
+        },
+        {
+          "action": "utter_ask_geopolitical_role"
+        }
+      ]
+    },
+    {
+      "rule": "rule for Poland invasion question",
+      "steps": [
+        {
+          "intent": "ask_poland_invasion"
+        },
+        {
+          "action": "utter_ask_poland_invasion"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Holocaust involvement question",
+      "steps": [
+        {
+          "intent": "ask_holocaust_involvement"
+        },
+        {
+          "action": "utter_ask_holocaust_involvement"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Holocaust victims question",
+      "steps": [
+        {
+          "intent": "ask_holocaust_victims"
+        },
+        {
+          "action": "utter_ask_holocaust_victims"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for war involvement question",
+      "steps": [
+        {
+          "intent": "ask_war_involvement"
+        },
+        {
+          "action": "utter_ask_war_involvement"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_about_adn",
+      "steps": [
+        {
+          "intent": "ask_about_adn"
+        },
+        {
+          "action": "utter_ask_about_adn"
+        }
+      ]
+    },
+    {
+      "rule": "handle_adn_telecom_background",
+      "steps": [
+        {
+          "intent": "ask_adn_telecom_background"
+        },
+        {
+          "action": "utter_ask_adn_telecom_background"
+        }
+      ]
+    },
+    {
+      "rule": "handle_adn_telecom_services",
+      "steps": [
+        {
+          "intent": "ask_adn_telecom_services"
+        },
+        {
+          "action": "utter_ask_adn_telecom_services"
+        }
+      ]
+    },
+    {
+      "rule": "handle_internet_services",
+      "steps": [
+        {
+          "intent": "ask_internet_services"
+        },
+        {
+          "action": "utter_ask_internet_services"
+        }
+      ]
+    },
+    {
+      "rule": "handle_data_center_solutions",
+      "steps": [
+        {
+          "intent": "ask_data_center_solutions"
+        },
+        {
+          "action": "utter_ask_data_center_solutions"
+        }
+      ]
+    },
+    {
+      "rule": "handle_ip_telephony_services",
+      "steps": [
+        {
+          "intent": "ask_ip_telephony_services"
+        },
+        {
+          "action": "utter_ask_ip_telephony_services"
+        }
+      ]
+    },
+    {
+      "rule": "handle_managed_it_services",
+      "steps": [
+        {
+          "intent": "ask_managed_it_services"
+        },
+        {
+          "action": "utter_ask_managed_it_services"
+        }
+      ]
+    },
+    {
+      "rule": "rule_account_opening",
+      "steps": [
+        {
+          "intent": "ask_account_opening"
+        },
+        {
+          "action": "utter_ask_account_opening"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_rimons_hometown",
+      "steps": [
+        {
+          "intent": "ask_rimons_hometown"
+        },
+        {
+          "action": "utter_ask_rimons_hometown"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_about_tangail",
+      "steps": [
+        {
+          "intent": "ask_about_tangail"
+        },
+        {
+          "action": "utter_ask_about_tangail"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ask_putin_opinion",
+      "steps": [
+        {
+          "intent": "ask_putin_opinion"
+        },
+        {
+          "action": "utter_ask_putin_opinion"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ottoman_empire_duration",
+      "steps": [
+        {
+          "intent": "ask_ottoman_empire_duration"
+        },
+        {
+          "action": "utter_ask_ottoman_empire_duration"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ottoman_empire_territory",
+      "steps": [
+        {
+          "intent": "ask_ottoman_empire_territory"
+        },
+        {
+          "action": "utter_ask_ottoman_empire_territory"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ottoman_empire_founder",
+      "steps": [
+        {
+          "intent": "ask_ottoman_empire_founder"
+        },
+        {
+          "action": "utter_ask_ottoman_empire_founder"
+        }
+      ]
+    },
+    {
+      "rule": "rule_ottoman_empire_characteristics",
+      "steps": [
+        {
+          "intent": "ask_ottoman_empire_characteristics"
+        },
+        {
+          "action": "utter_ask_ottoman_empire_characteristics"
+        }
+      ]
+    }
+  ]
+}

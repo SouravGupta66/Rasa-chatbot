@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot Monitoring Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center p-6">
+
+  <h1 class="text-3xl font-bold mb-6">🤖 Chatbot Monitoring Dashboard</h1>
+
+  <!-- Status Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6 w-full max-w-6xl">
+
+    <div class="bg-white shadow-md rounded-2xl p-6 flex flex-col items-center">
+      <h2 class="text-xl font-semibold mb-2">Bot Status</h2>
+      <span id="bot-status" class="px-4 py-2 rounded-full text-white text-sm font-bold bg-green-500">
+        ✅ Ready
+      </span>
+    </div>
+
+    <div class="bg-white shadow-md rounded-2xl p-6 flex flex-col items-center">
+      <h2 class="text-xl font-semibold mb-2">Training Status</h2>
+      <span id="training-status" class="px-4 py-2 rounded-full text-white text-sm font-bold bg-yellow-500">
+        ⏳ Idle
+      </span>
+    </div>
+
+    <div class="bg-white shadow-md rounded-2xl p-6 flex flex-col items-center">
+      <h2 class="text-xl font-semibold mb-2">Error Logs</h2>
+      <span id="error-status" class="px-4 py-2 rounded-full text-white text-sm font-bold bg-red-500">
+        ❌ No Errors
+      </span>
+    </div>
+
+    <div class="bg-white shadow-md rounded-2xl p-6 flex flex-col items-center">
+      <h2 class="text-xl font-semibold mb-2">GPT Token Connection</h2>
+      <span id="token-status" class="px-4 py-2 rounded-full text-white text-sm font-bold bg-green-500">
+        🔑 Connected
+      </span>
+    </div>
+  </div>
+
+  <!-- Metrics -->
+  <div class="grid grid-cols-1 md:grid-cols-1 gap-6 w-full max-w-6xl mt-6">
+
+    <div class="bg-white shadow-md rounded-2xl p-6">
+      <h2 class="text-xl font-semibold mb-4">Messages Processed</h2>
+      <canvas id="messagesChart"></canvas>
+    </div>
+  </div>
+
+  <!-- Recent Activity -->
+  <div class="bg-white shadow-md rounded-2xl p-6 mt-6 w-full max-w-6xl">
+    <h2 class="text-xl font-semibold mb-4">Recent Activity</h2>
+    <ul id="activity-log" class="space-y-2 text-gray-700">
+      <li> Bot started successfully.</li>
+      <li> Training completed at 12:45 PM.</li>
+      <li> GPT token verified successfully.</li>
+      <li>⚠ Low confidence response detected at 1:15 PM.</li>
+    </ul>
+  </div>
+
+<script>
+
+         const API_BASE_URL = "http://10.10.122.56:8080";
+  // const API_BASE_URL = "http://163.47.144.69:8080";
+
+  async function fetchStatus() {
+    try {
+      const res = await fetch(`${API_BASE_URL}/status`); // backend API
+      const data = await res.json();
+      status=localStorage.getItem('bot_status');
+      console.log(data);
+      updateStatus("bot-status", data.bot);
+      updateStatus("training-status", data.training);
+      updateStatus("error-status", data.error);
+      updateStatus("token-status", data.token);
+
+    } catch (err) {
+      console.error("Error fetching status:", err);
+      updateStatus("bot-status", "offline");
+      updateStatus("token-status", "token-fail");
+    }
+  }
+
+  function updateStatus(elementId, state) {
+    const el = document.getElementById(elementId);
+    let text = "";
+    let classes = "px-4 py-2 rounded-full text-white text-sm font-bold ";
+
+    if(state === "ok") {
+      text = "✅ Ready"; classes += "bg-green-500";
+    } else if(state === "training") {
+      text = "⏳ Training"; classes += "bg-yellow-500";
+    } else if(state === "error") {
+      text = "❌ Error"; classes += "bg-red-500";
+    } else if(state === "no-error") {
+      text = "❌ No Errors"; classes += "bg-red-500";
+    } else if(state === "token-ok") {
+      text = "🔑 Connected"; classes += "bg-green-500";
+    } else if(state === "token-fail") {
+      text = "🔑 Token Error"; classes += "bg-red-500";
+    } else if(state === "idle") {
+      text = "⏳ Idle"; classes += "bg-yellow-500";
+    } else {
+      text = "⚪ Offline"; classes += "bg-gray-500";
+    }
+
+    el.innerText = text;
+    el.className = classes;
+  }
+
+  // Fetch every 5 seconds
+  setInterval(fetchStatus, 5000);
+  fetchStatus(); // run immediately on load
+</script>
+
+</body>
+</html>

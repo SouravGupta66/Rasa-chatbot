@@ -1,0 +1,41 @@
+# The config recipe.
+# https://rasa.com/docs/rasa/model-configuration/
+recipe: default.v1
+
+language: en
+
+pipeline:
+  # --- Tokenizer ---
+- name: WhitespaceTokenizer
+- name: CountVectorsFeaturizer
+- name: DIETClassifier
+  epochs: 100
+  batch_size: 64
+  model_confidence: softmax
+
+  # --- Fallback for low confidence ---
+- name: FallbackClassifier
+  threshold: 0.5
+  ambiguity_threshold: 0.1
+
+#--------- policies ----------
+
+policies:
+  - name: MemoizationPolicy
+  - name: TEDPolicy
+    epochs: 100
+    batch_size: 64
+    model_confidence: softmax
+  - name: RulePolicy
+
+assistant_id: 20250812-075854-woolen-footing
+
+
+# for bangla 
+# language: bn
+# pipeline:
+#   - name: WhitespaceTokenizer
+#   - name: CountVectorsFeaturizer
+#   - name: DIETClassifier
+#   - name: EntitySynonymMapper
+#   - name: ResponseSelector

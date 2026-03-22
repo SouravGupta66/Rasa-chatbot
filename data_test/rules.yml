@@ -1,0 +1,726 @@
+version: '3.1'
+rules:
+  - rule: respond to greet
+    steps:
+      - intent: greet
+      - action: utter_greet
+  - rule: respond to bye
+    steps:
+      - intent: bye
+      - action: utter_bye
+  - rule: rule_ask_boat_ride_location
+    steps:
+      - intent: ask_boat_ride_location
+      - action: utter_ask_boat_ride_location
+  - rule: rule_ask_boat_ride_type
+    steps:
+      - intent: ask_boat_ride_type
+      - action: utter_ask_boat_ride_type
+  - rule: rule_ask_boat_ride_river
+    steps:
+      - intent: ask_boat_ride_river
+      - action: utter_ask_boat_ride_river
+  - rule: rule_ask_boats
+    steps:
+      - intent: ask_boats
+      - action: utter_ask_boats
+  - rule: rule_ask_vendors
+    steps:
+      - intent: ask_vendors
+      - action: utter_ask_vendors
+  - rule: rule_ask_ferries
+    steps:
+      - intent: ask_ferries
+      - action: utter_ask_ferries
+  - rule: Direct video request
+    steps:
+      - intent: request_video
+      - action: utter_request_video
+  - rule: rule_ask_ahsan_manzil
+    steps:
+      - intent: ask_ahsan_manzil
+      - action: utter_ask_ahsan_manzil
+  - rule: Rule for Dhaka University places
+    steps:
+      - intent: ask_dhaka_university_places
+      - action: utter_ask_dhaka_university_places
+  - rule: Rule for Curzon Hall information
+    steps:
+      - intent: ask_curzon_hall
+      - action: utter_ask_curzon_hall
+  - rule: Rule for architectural style question
+    steps:
+      - intent: ask_architectural_style
+      - action: utter_ask_architectural_style
+  - rule: 'Rule: Building history'
+    steps:
+      - intent: ask_building_history
+      - action: utter_ask_building_history
+  - rule: 'Rule: Building use before 1911'
+    steps:
+      - intent: ask_building_use_before_1911
+      - action: utter_ask_building_use_before_1911
+  - rule: 'Rule: Building use after 1921'
+    steps:
+      - intent: ask_building_use_after_1921
+      - action: utter_ask_building_use_after_1921
+  - rule: rule for tourist attraction question
+    steps:
+      - intent: ask_tourist_attraction
+      - action: utter_ask_tourist_attraction
+  - rule: Direct to Sadarghat
+    steps:
+      - intent: ask_sadarghat_directions
+      - action: utter_ask_sadarghat_directions
+  - rule: rule_ask_port_location
+    steps:
+      - intent: ask_port_location
+      - action: utter_ask_port_location
+  - rule: rule_ask_port_size
+    steps:
+      - intent: ask_port_size
+      - action: utter_ask_port_size
+  - rule: rule_ask_market_type
+    steps:
+      - intent: ask_market_type
+      - action: utter_ask_market_type
+  - rule: rule_ask_market_location
+    steps:
+      - intent: ask_market_location
+      - action: utter_ask_market_location
+  - rule: rule_ask_market_size
+    steps:
+      - intent: ask_market_size
+      - action: utter_ask_market_size
+  - rule: rule_ask_shop_types
+    steps:
+      - intent: ask_shop_types
+      - action: utter_ask_shop_types
+  - rule: rule_ask_shop_location
+    steps:
+      - intent: ask_shop_location
+      - action: utter_ask_shop_location
+  - rule: rule_ask_smb_iptps
+    steps:
+      - intent: ask_smb_iptps
+      - action: utter_ask_smb_iptps
+  - rule: rule_ask_large_enterprise_iptps
+    steps:
+      - intent: ask_large_enterprise_iptps
+      - action: utter_ask_large_enterprise_iptps
+  - rule: rule_ask_callcenter_iptps
+    steps:
+      - intent: ask_callcenter_iptps
+      - action: utter_ask_callcenter_iptps
+  - rule: rule_ask_remoteworker_iptps
+    steps:
+      - intent: ask_remoteworker_iptps
+      - action: utter_ask_remoteworker_iptps
+  - rule: rule_ask_iptps_reliability
+    steps:
+      - intent: ask_iptps_reliability
+      - action: utter_ask_iptps_reliability
+  - rule: rule_ask_iptps_global_reach
+    steps:
+      - intent: ask_iptps_global_reach
+      - action: utter_ask_iptps_global_reach
+  - rule: rule_ask_iptps_customersupport
+    steps:
+      - intent: ask_iptps_customersupport
+      - action: utter_ask_iptps_customersupport
+  - rule: Security Measures Rule
+    steps:
+      - intent: ask_security_measures
+      - action: utter_ask_security_measures
+  - rule: Rule_compare_telephony_IPTSP
+    steps:
+      - intent: compare_telephony_IPTSP
+      - action: utter_compare_telephony_IPTSP
+  - rule: Rule for Existing Phone System Compatibility
+    steps:
+      - intent: existing_phone_system_compatibility
+      - action: utter_existing_phone_system_compatibility
+  - rule: Rule for Signup Process
+    steps:
+      - intent: signup_process
+      - action: utter_signup_process
+  - rule: Rule for International Calling
+    steps:
+      - intent: international_calling_voip
+      - action: utter_international_calling_voip
+  - rule: rule_ask_iptps_setup_fee
+    steps:
+      - intent: ask_iptps_setup_fee
+      - action: utter_ask_iptps_setup_fee
+  - rule: rule_ask_corporate_internet_solutions
+    steps:
+      - intent: ask_corporate_internet_solutions
+      - action: utter_ask_corporate_internet_solutions
+  - rule: rule_ask_bandwidth_options
+    steps:
+      - intent: ask_bandwidth_options
+      - action: utter_ask_bandwidth_options
+  - rule: rule_ask_vpn_services
+    steps:
+      - intent: ask_vpn_services
+      - action: utter_ask_vpn_services
+  - rule: rule_ask_meaning_of_number_two
+    steps:
+      - intent: ask_meaning_of_number_two
+      - action: utter_ask_meaning_of_number_two
+  - rule: rule_ask_data_center_hosting
+    steps:
+      - intent: ask_data_center_hosting
+      - action: utter_ask_data_center_hosting
+  - rule: rule_ask_cloud_services
+    steps:
+      - intent: ask_cloud_services
+      - action: utter_ask_cloud_services
+  - rule: rule_ask_disaster_recovery
+    steps:
+      - intent: ask_disaster_recovery
+      - action: utter_ask_disaster_recovery
+  - rule: Rule for asking about VoIP services
+    steps:
+      - intent: ask_voip_services
+      - action: utter_ask_voip_services
+  - rule: Rule for asking if ADN Telecom is an IPTSP
+    steps:
+      - intent: ask_iptps_provider
+      - action: utter_ask_iptps_provider
+  - rule: rule_ask_cost_saving
+    steps:
+      - intent: ask_cost_saving
+      - action: utter_ask_cost_saving
+  - rule: rule_ask_technology
+    steps:
+      - intent: ask_technology
+      - action: utter_ask_technology
+  - rule: Rule_Business_Telephony
+    steps:
+      - intent: ask_business_telephony
+      - action: utter_ask_business_telephony
+  - rule: Rule_International_Calling
+    steps:
+      - intent: ask_international_calling
+      - action: utter_ask_international_calling
+  - rule: Rule_SIP_Trunking
+    steps:
+      - intent: ask_sip_trunking
+      - action: utter_ask_sip_trunking
+  - rule: Rule_Mobile_VoIP
+    steps:
+      - intent: ask_mobile_voip
+      - action: utter_ask_mobile_voip
+  - rule: Respond to meaning of life question
+    steps:
+      - intent: ask_meaning_of_life
+      - action: utter_ask_meaning_of_life
+  - rule: Respond to purpose question
+    steps:
+      - intent: ask_about_purpose
+      - action: utter_ask_about_purpose
+  - rule: Respond to creation question
+    steps:
+      - intent: ask_about_creation
+      - action: utter_ask_about_creation
+  - rule: Respond to capabilities question
+    steps:
+      - intent: ask_capabilities
+      - action: utter_ask_capabilities
+  - rule: Respond to limitations question
+    steps:
+      - intent: ask_limitations
+      - action: utter_ask_limitations
+  - rule: Directly asking about managed IT services
+    steps:
+      - intent: ask_managed_it_services
+      - action: utter_ask_managed_it_services
+  - rule: rule for asking about network monitoring
+    steps:
+      - intent: ask_network_monitoring
+      - action: utter_ask_network_monitoring
+  - rule: rule for ADN Telecom overview
+    steps:
+      - intent: ask_adn_telecom_overview
+      - action: utter_ask_adn_telecom_overview
+  - rule: rule for firewall security question
+    steps:
+      - intent: ask_firewall_security
+      - action: utter_ask_firewall_security
+  - rule: rule_ask_cloud_services
+    steps:
+      - intent: ask_cloud_services
+      - action: utter_ask_cloud_services
+  - rule: Rule_ask_business_types
+    steps:
+      - intent: ask_business_types
+      - action: utter_ask_business_types
+  - rule: define IPTSP
+    steps:
+      - intent: define_iptsp
+      - action: utter_define_iptsp
+  - rule: rule for asking about IPTSP services
+    steps:
+      - intent: ask_ipt_services
+      - action: utter_ask_ipt_services
+  - rule: rule for asking about IPTSP cost-effectiveness
+    steps:
+      - intent: ask_ipt_cost_effectiveness
+      - action: utter_ask_ipt_cost_effectiveness
+  - rule: rule for asking about IPTSP target users
+    steps:
+      - intent: ask_ipt_target_users
+      - action: utter_ask_ipt_target_users
+  - rule: rule for asking about IPTSP communication methods
+    steps:
+      - intent: ask_ipt_communication_methods
+      - action: utter_ask_ipt_communication_methods
+  - rule: rule_meaning_of_two
+    steps:
+      - intent: ask_meaning_of_number_two
+      - action: utter_ask_meaning_of_number_two
+  - rule: Rule for cost-effectiveness
+    steps:
+      - intent: ask_cost_effectiveness
+      - action: utter_ask_cost_effectiveness
+  - rule: Rule for call quality
+    steps:
+      - intent: ask_call_quality
+      - action: utter_ask_call_quality
+  - rule: rule_ask_scalability
+    steps:
+      - intent: ask_scalability
+      - action: utter_ask_scalability
+  - rule: rule_ask_flexibility
+    steps:
+      - intent: ask_flexibility
+      - action: utter_ask_flexibility
+  - rule: rule_ask_multi_location
+    steps:
+      - intent: ask_multi_location
+      - action: utter_ask_multi_location
+  - rule: rule_ask_multiple_extensions
+    steps:
+      - intent: ask_multiple_extensions
+      - action: utter_ask_multiple_extensions
+  - rule: Rule for unified communications question
+    steps:
+      - intent: ask_unified_communications
+      - action: utter_ask_unified_communications
+  - rule: rule_ask_meaning_3
+    steps:
+      - intent: ask_meaning_3
+      - action: utter_ask_meaning_3
+  - rule: rule_ask_company_background
+    steps:
+      - intent: ask_company_background
+      - action: utter_ask_company_background
+  - rule: ask_ipt_services_rule
+    steps:
+      - intent: ask_ipt_services
+      - action: utter_ask_ipt_services
+  - rule: rule for asking about SIP trunking
+    steps:
+      - intent: ask_sip_trunking
+      - action: utter_ask_sip_trunking
+  - rule: rule for asking about hosted PBX
+    steps:
+      - intent: ask_hosted_pbx
+      - action: utter_ask_hosted_pbx
+  - rule: rule for asking about VoIP gateway
+    steps:
+      - intent: ask_voip_gateway
+      - action: utter_ask_voip_gateway
+  - rule: rule for asking about call management
+    steps:
+      - intent: ask_call_management
+      - action: utter_ask_call_management
+  - rule: Rule for video conferencing inquiry
+    steps:
+      - intent: ask_video_conferencing
+      - action: utter_ask_video_conferencing
+  - rule: rule for asking who uses iptp
+    steps:
+      - intent: ask_iptp_users
+      - action: utter_ask_iptp_users
+  - rule: Rule for asking company name
+    steps:
+      - intent: ask_company_name
+      - action: utter_ask_company_name
+  - rule: Rule for asking company industry
+    steps:
+      - intent: ask_company_industry
+      - action: utter_ask_company_industry
+  - rule: rule_ask_headquarters_location
+    steps:
+      - intent: ask_headquarters_location
+      - action: utter_ask_headquarters_location
+  - rule: Directly ask founding year
+    steps:
+      - intent: ask_year_founded
+      - action: utter_ask_year_founded
+  - rule: rule_ask_website
+    steps:
+      - intent: ask_website
+      - action: utter_ask_website
+  - rule: rule_ask_services
+    steps:
+      - intent: ask_services
+      - action: utter_ask_services
+  - rule: rule_ask_location
+    steps:
+      - intent: ask_location
+      - action: utter_ask_location
+  - rule: rule_services_offered
+    steps:
+      - intent: ask_services_offered
+      - action: utter_ask_services_offered
+  - rule: Rule for internet service inquiry
+    steps:
+      - intent: ask_internet_services
+      - action: utter_ask_internet_services
+  - rule: Rule for broadband services inquiry
+    steps:
+      - intent: ask_broadband_services
+      - action: utter_ask_broadband_services
+  - rule: Rule for fiber optic connection inquiry
+    steps:
+      - intent: ask_fiber_optic_connections
+      - action: utter_ask_fiber_optic_connections
+  - rule: Rule for number of divisions
+    steps:
+      - intent: ask_number_divisions
+      - action: utter_ask_number_divisions
+  - rule: Rule for number of districts
+    steps:
+      - intent: ask_number_districts
+      - action: utter_ask_number_districts
+  - rule: Rule for population
+    steps:
+      - intent: ask_population
+      - action: utter_ask_population
+  - rule: Rule for national fish
+    steps:
+      - intent: ask_national_fish
+      - action: utter_ask_national_fish
+  - rule: Rule for capital
+    steps:
+      - intent: ask_capital
+      - action: utter_ask_capital
+  - rule: Rule for official language
+    steps:
+      - intent: ask_official_language
+      - action: utter_ask_official_language
+  - rule: Rule for currency
+    steps:
+      - intent: ask_currency
+      - action: utter_ask_currency
+  - rule: Rule for national flower
+    steps:
+      - intent: ask_national_flower
+      - action: utter_ask_national_flower
+  - rule: Rule for national animal
+    steps:
+      - intent: ask_national_animal
+      - action: utter_ask_national_animal
+  - rule: Rule for national bird
+    steps:
+      - intent: ask_national_bird
+      - action: utter_ask_national_bird
+  - rule: Rule for asking major cities
+    steps:
+      - intent: ask_major_cities
+      - action: utter_ask_major_cities
+  - rule: rule_ask_religion_distribution
+    steps:
+      - intent: ask_religion_distribution
+      - action: utter_ask_religion_distribution
+  - rule: ask_islamabad_info_rule
+    steps:
+      - intent: ask_islamabad_info
+      - action: utter_ask_islamabad_info
+  - rule: Rule for asking capital of Muzaffarabad
+    steps:
+      - intent: ask_capital
+      - action: utter_ask_capital
+  - rule: Rule for asking about Muzaffarabad's economy
+    steps:
+      - intent: ask_economy
+      - action: utter_ask_economy
+  - rule: Rule for capital
+    steps:
+      - intent: ask_capital
+      - action: utter_ask_capital
+  - rule: Rule for official language
+    steps:
+      - intent: ask_official_language
+      - action: utter_ask_official_language
+  - rule: Rule for government type
+    steps:
+      - intent: ask_government_type
+      - action: utter_ask_government_type
+  - rule: Rule for currency
+    steps:
+      - intent: ask_currency
+      - action: utter_ask_currency
+  - rule: Rule for calling code
+    steps:
+      - intent: ask_calling_code
+      - action: utter_ask_calling_code
+  - rule: Rule for internet TLD
+    steps:
+      - intent: ask_internet_tld
+      - action: utter_ask_internet_tld
+  - rule: Rule for Independence Date
+    steps:
+      - intent: ask_independence_date
+      - action: utter_ask_independence_date
+  - rule: rule_ask_location
+    steps:
+      - intent: ask_location
+      - action: utter_ask_location
+  - rule: rule_ask_borders
+    steps:
+      - intent: ask_borders
+      - action: utter_ask_borders
+  - rule: rule for asking country area
+    steps:
+      - intent: ask_area
+      - action: utter_ask_area
+  - rule: rule_ask_major_rivers
+    steps:
+      - intent: ask_major_rivers
+      - action: utter_ask_major_rivers
+  - rule: rule_list_mountain_ranges
+    steps:
+      - intent: list_mountain_ranges
+      - action: utter_list_mountain_ranges
+  - rule: Rule for highest peak question
+    steps:
+      - intent: ask_highest_peak
+      - action: utter_ask_highest_peak
+  - rule: rule_ask_population_rank
+    steps:
+      - intent: ask_population_rank
+      - action: utter_ask_population_rank
+  - rule: ask_population_rule
+    steps:
+      - intent: ask_population
+      - action: utter_ask_population
+  - rule: Rule for asking the fifth most populous country
+    steps:
+      - intent: ask_fifth_most_populous_country
+      - action: utter_ask_fifth_most_populous_country
+  - rule: rule_ask_democracy_introduction
+    steps:
+      - intent: ask_democracy_introduction
+      - action: utter_ask_democracy_introduction
+  - rule: rule_ask_democracy_suspension
+    steps:
+      - intent: ask_democracy_suspension
+      - action: utter_ask_democracy_suspension
+  - rule: rule for asking about the outcome of the Nepalese Civil War
+    steps:
+      - intent: ask_nepalese_civil_war_outcome
+      - action: utter_ask_nepalese_civil_war_outcome
+  - rule: rule for asking about the end of Nepal's monarchy
+    steps:
+      - intent: ask_nepalese_monarchy_end
+      - action: utter_ask_nepalese_monarchy_end
+  - rule: Rule for Nepal's political system
+    steps:
+      - intent: ask_nepali_political_system
+      - action: utter_ask_nepali_political_system
+  - rule: Rule for number of provinces
+    steps:
+      - intent: ask_number_of_provinces
+      - action: utter_ask_number_of_provinces
+  - rule: Rule for constitution adoption year
+    steps:
+      - intent: ask_nepali_constitution_adoption_year
+      - action: utter_ask_nepali_constitution_adoption_year
+  - rule: 'Rule: UN admission year'
+    steps:
+      - intent: ask_un_admission_year
+      - action: utter_ask_un_admission_year
+  - rule: 'Rule: India treaty year'
+    steps:
+      - intent: ask_india_treaty_year
+      - action: utter_ask_india_treaty_year
+  - rule: 'Rule: China treaty year'
+    steps:
+      - intent: ask_china_treaty_year
+      - action: utter_ask_china_treaty_year
+  - rule: SAARC headquarters location
+    steps:
+      - intent: ask_saarc_headquarters
+      - action: utter_ask_saarc_headquarters
+  - rule: Nepal's international affiliations
+    steps:
+      - intent: ask_nepal_alignments
+      - action: utter_ask_nepal_alignments
+  - rule: Nepal's SAARC membership
+    steps:
+      - intent: ask_saarc_membership
+      - action: utter_ask_saarc_membership
+  - rule: rule_ask_location
+    steps:
+      - intent: ask_location
+      - action: utter_ask_location
+  - rule: rule_ask_neighboring_countries
+    steps:
+      - intent: ask_neighboring_countries
+      - action: utter_ask_neighboring_countries
+  - rule: rule for geography enquiry
+    steps:
+      - intent: ask_nepali_geography
+      - action: utter_ask_nepali_geography
+  - rule: rule for highest mountain enquiry
+    steps:
+      - intent: ask_highest_mountains_nepal
+      - action: utter_ask_highest_mountains_nepal
+  - rule: rule for Mount Everest location
+    steps:
+      - intent: ask_mount_everest_location
+      - action: utter_ask_mount_everest_location
+  - rule: rule_ask_capital
+    steps:
+      - intent: ask_capital
+      - action: utter_ask_capital
+  - rule: rule_ask_largest_city
+    steps:
+      - intent: ask_largest_city
+      - action: utter_ask_largest_city
+  - rule: rule_ask_official_language
+    steps:
+      - intent: ask_official_language
+      - action: utter_ask_official_language
+  - rule: rule_ask_origin_name_nepal
+    steps:
+      - intent: ask_origin_name_nepal
+      - action: utter_ask_origin_name_nepal
+  - rule: rule_ask_buddha_birthplace
+    steps:
+      - intent: ask_buddha_birthplace
+      - action: utter_ask_buddha_birthplace
+  - rule: rule_ask_predominant_religion
+    steps:
+      - intent: ask_predominant_religion
+      - action: utter_ask_predominant_religion
+  - rule: rule for Nepal Tibet relation
+    steps:
+      - intent: ask_nepali_tibet_relation
+      - action: utter_ask_nepali_tibet_relation
+  - rule: rule for Kathmandu Valley culture
+    steps:
+      - intent: ask_kathmandu_valley_culture
+      - action: utter_ask_kathmandu_valley_culture
+  - rule: rule for Newar Confederacy
+    steps:
+      - intent: ask_newar_confederacy
+      - action: utter_ask_newar_confederacy
+  - rule: rule_ask_silk_road_dominance
+    steps:
+      - intent: ask_silk_road_dominance
+      - action: utter_ask_silk_road_dominance
+  - rule: direct question about art and architecture
+    steps:
+      - intent: ask_art_architecture
+      - action: utter_ask_art_architecture
+  - rule: rule_nepali_unification
+    steps:
+      - intent: ask_nepali_unification
+      - action: utter_ask_nepali_unification
+  - rule: rule_nepali_ruling_dynasty
+    steps:
+      - intent: ask_nepali_ruling_dynasty
+      - action: utter_ask_nepali_ruling_dynasty
+  - rule: rule_british_alliance
+    steps:
+      - intent: ask_british_alliance
+      - action: utter_ask_british_alliance
+  - rule: Rule for colonization status inquiry
+    steps:
+      - intent: ask_colonization_status
+      - action: utter_ask_colonization_status
+  - rule: Rule for geopolitical role inquiry
+    steps:
+      - intent: ask_geopolitical_role
+      - action: utter_ask_geopolitical_role
+  - rule: rule for Poland invasion question
+    steps:
+      - intent: ask_poland_invasion
+      - action: utter_ask_poland_invasion
+  - rule: Rule for Holocaust involvement question
+    steps:
+      - intent: ask_holocaust_involvement
+      - action: utter_ask_holocaust_involvement
+  - rule: Rule for Holocaust victims question
+    steps:
+      - intent: ask_holocaust_victims
+      - action: utter_ask_holocaust_victims
+  - rule: Rule for war involvement question
+    steps:
+      - intent: ask_war_involvement
+      - action: utter_ask_war_involvement
+  - rule: rule_ask_about_adn
+    steps:
+      - intent: ask_about_adn
+      - action: utter_ask_about_adn
+  - rule: handle_adn_telecom_background
+    steps:
+      - intent: ask_adn_telecom_background
+      - action: utter_ask_adn_telecom_background
+  - rule: handle_adn_telecom_services
+    steps:
+      - intent: ask_adn_telecom_services
+      - action: utter_ask_adn_telecom_services
+  - rule: handle_internet_services
+    steps:
+      - intent: ask_internet_services
+      - action: utter_ask_internet_services
+  - rule: handle_data_center_solutions
+    steps:
+      - intent: ask_data_center_solutions
+      - action: utter_ask_data_center_solutions
+  - rule: handle_ip_telephony_services
+    steps:
+      - intent: ask_ip_telephony_services
+      - action: utter_ask_ip_telephony_services
+  - rule: handle_managed_it_services
+    steps:
+      - intent: ask_managed_it_services
+      - action: utter_ask_managed_it_services
+  - rule: rule_account_opening
+    steps:
+      - intent: ask_account_opening
+      - action: utter_ask_account_opening
+  - rule: rule_ask_rimons_hometown
+    steps:
+      - intent: ask_rimons_hometown
+      - action: utter_ask_rimons_hometown
+  - rule: rule_ask_about_tangail
+    steps:
+      - intent: ask_about_tangail
+      - action: utter_ask_about_tangail
+  - rule: rule_ask_putin_opinion
+    steps:
+      - intent: ask_putin_opinion
+      - action: utter_ask_putin_opinion
+  - rule: rule_ottoman_empire_duration
+    steps:
+      - intent: ask_ottoman_empire_duration
+      - action: utter_ask_ottoman_empire_duration
+  - rule: rule_ottoman_empire_territory
+    steps:
+      - intent: ask_ottoman_empire_territory
+      - action: utter_ask_ottoman_empire_territory
+  - rule: rule_ottoman_empire_founder
+    steps:
+      - intent: ask_ottoman_empire_founder
+      - action: utter_ask_ottoman_empire_founder
+  - rule: rule_ottoman_empire_characteristics
+    steps:
+      - intent: ask_ottoman_empire_characteristics
+      - action: utter_ask_ottoman_empire_characteristics

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Download Manager</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f7fa;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eaecef;
+        }
+        
+        .files-container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        
+        .file-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            border-bottom: 1px solid #eaecef;
+            transition: background-color 0.2s;
+        }
+        
+        .file-container:last-child {
+            border-bottom: none;
+        }
+        
+        .file-container:hover {
+            background-color: #f8f9fa;
+        }
+        
+        .file-info {
+            flex-grow: 1;
+        }
+        
+        .file-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .file-meta {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+        
+        .download-btn {
+            background: #10b981;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            white-space: nowrap;
+        }
+        
+        .download-btn:hover {
+            background: #0d9f6e;
+        }
+        
+        .add-file-form {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        input[type="text"], input[type="file"] {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+        
+        .submit-btn {
+            background: #4361ee;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        
+        .submit-btn:hover {
+            background: #3a56d4;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <h1>File Download Manager</h1>
+    
+    <div class="files-container" id="files-container">
+        <!-- Sample files - these would come from your database -->
+        <div class="file-container">
+            <div class="file-info">
+                <div class="file-name">Project Proposal.pdf</div>
+                <div class="file-meta">Uploaded: 2023-05-15 | Size: 2.4 MB</div>
+            </div>
+            <a href="/download/project-proposal.pdf" class="download-btn">
+                <i class="fas fa-download"></i> Download
+            </a>
+        </div>
+        
+        <div class="file-container">
+            <div class="file-info">
+                <div class="file-name">User Manual.docx</div>
+                <div class="file-meta">Uploaded: 2023-06-02 | Size: 1.8 MB</div>
+            </div>
+            <a href="/download/user-manual.docx" class="download-btn">
+                <i class="fas fa-download"></i> Download
+            </a>
+        </div>
+        
+        <div class="file-container">
+            <div class="file-info">
+                <div class="file-name">Presentation.pptx</div>
+                <div class="file-meta">Uploaded: 2023-06-10 | Size: 5.2 MB</div>
+            </div>
+            <a href="/download/presentation.pptx" class="download-btn">
+                <i class="fas fa-download"></i> Download
+            </a>
+        </div>
+    </div>
+
+    
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Function to render files from data
+    function renderFiles(files) {
+        const container = document.getElementById('files-container');
+        container.innerHTML = '';
+        
+        files.forEach(file => {
+            const fileElement = document.createElement('div');
+            fileElement.className = 'file-container';
+            fileElement.innerHTML = `
+                <div class="file-info">
+                    <div class="file-name">${file.name}</div>
+                    <div class="file-meta">Uploaded: ${file.uploaded} | Size: ${file.size}</div>
+                </div>
+                <a href="${file.url}" class="download-btn">
+                    <i class="fas fa-download"></i> Download
+                </a>
+            `;
+            container.appendChild(fileElement);
+        });
+    }
+
+    // Load files from backend API
+          // const API_BASE_URL = "http://163.47.144.69:8080";
+        const API_BASE_URL = "http://127.0.0.1:8080";
+    async function loadFiles() {
+        try {
+            const response = await fetch(`${API_BASE_URL}/api/files`);
+            
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            
+            const files = await response.json();
+            renderFiles(files);
+            
+            // Log each file (optional)
+            files.forEach(file => {
+                console.log(`Loaded file: ${file.name}`);
+            });
+            
+        } catch (error) {
+            console.error('Error loading files:', error);
+            // Fallback to sample data if API fails (for development)
+            const sampleFiles = [
+                {
+                    id: 1,
+                    name: "Project Proposal.pdf",
+                    url: "/download/project-proposal.pdf",
+                    uploaded: "2023-05-15",
+                    size: "2.4 MB"
+                }
+            ];
+            renderFiles(sampleFiles);
+            alert("Couldn't connect to server. Using sample data.");
+        }
+    }
+    // Initial load
+    loadFiles();
+});
+    </script>
+</body>
+</html>
+
+

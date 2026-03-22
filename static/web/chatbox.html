@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetBot - AI Assistant</title>
+  <!-- Add Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>NetBot</h1>
+      <div class="subtitle">Your AI Networking Assistant</div>
+    </div>
+
+    <div class="chat-container">
+      <div class="chat-box" id="chat-box">
+        <!-- Messages will appear here -->
+      </div>
+
+      <div class="attachment-preview" id="attachment-preview"></div>
+
+      <form id="chat-form" class="input-area">
+        <div class="input-group">
+          <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off">
+          
+          <div class="action-buttons">
+            <button type="button" class="btn btn-accent" id="image-button" title="Add image">
+              <i class="fas fa-image"></i>
+              <input type="file" id="image-input" class="hidden-input" accept="image/*" multiple>
+            </button>
+            
+            <button type="button" class="btn" id="file-button" title="Add file">
+              <i class="fas fa-paperclip"></i>
+              <input type="file" id="file-input" class="hidden-input" multiple>
+            </button>
+          </div>
+        </div>
+        
+        <button type="button" class="btn btn-success" id="thumbs-up-btn" title="Send thumbs up">
+          <i class="fas fa-thumbs-up"></i>
+        </button>
+        
+        <button type="submit" class="btn btn-primary" id="send-button" title="Send message">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

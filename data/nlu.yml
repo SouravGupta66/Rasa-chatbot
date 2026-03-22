@@ -1,0 +1,1418 @@
+version: '3.1'
+nlu:
+  - intent: greet
+    examples: |-
+      - hello
+      - hi
+      - hey
+      - good morning
+      - good evening
+  - intent: bye
+    examples: |-
+      - bye
+      - goodbye
+      - see you later
+      - take care
+      - catch you later
+  - intent: ask_boat_ride_location
+    examples: |-
+      - Where can I go for a boat ride?
+      - Where is the boat ride?
+      - Location of the boat ride please.
+      - Where's the boat ride in Dhaka?
+      - Can you tell me the location of the boat ride?
+      - I'd like to know where the boat ride is.
+      - New example phrase
+  - intent: ask_boat_ride_type
+    examples: |-
+      - What kind of boat is used for the ride?
+      - What type of boat can I expect?
+      - Is it a motorboat or a rowboat?
+      - What kind of boat is available for the ride?
+      - Tell me about the boat used.
+  - intent: ask_boat_ride_river
+    examples: |-
+      - Which river is the boat ride on?
+      - What river does the boat ride go on?
+      - On which river is the boat ride located?
+      - Tell me the name of the river.
+      - Where is the Buriganga river located?
+  - intent: ask_boats
+    examples: |-
+      - How many boats are there?
+      - Are there many boats?
+      - Tell me about the boats.
+      - What kind of boats are on the river?
+      - Describe the boats on the river.
+      - What can you tell me about the boats?
+  - intent: ask_vendors
+    examples: |-
+      - What about vendors?
+      - Are there vendors?
+      - Tell me about the vendors.
+      - What do the vendors sell?
+      - Do vendors sell things from their boats?
+      - What are the vendors doing?
+  - intent: ask_ferries
+    examples: |-
+      - What ferries are there?
+      - Are there ferries?
+      - Tell me about the ferries.
+      - What kind of ferries are on the river?
+      - What do the ferries carry?
+      - Describe the ferries.
+  - intent: request_video
+    examples: |-
+      - Can I see a video of the river port?
+      - Show me the video of the river port.
+      - I'd like to watch the video.
+      - Where's the video?
+      - Play the video.
+      - Is there a video I can watch?
+      - Could you provide a video?
+  - intent: ask_ahsan_manzil
+    examples: |-
+      - Tell me about Ahsan Manzil
+      - What is Ahsan Manzil?
+      - What's the Pink Palace?
+      - Give me information on Ahsan Manzil.
+      - I want to know about the Pink Palace
+      - Tell me more about the Pink Palace.
+  - intent: ask_dhaka_university_places
+    examples: |-
+      - What places are in Dhaka University?
+      - What can I visit at Dhaka University?
+      - Tell me about the areas within Dhaka University.
+      - List the places to see in Dhaka University.
+      - What are the attractions inside Dhaka University?
+      - Show me the spots to visit at Dhaka University.
+  - intent: ask_curzon_hall
+    examples: |-
+      - Tell me about Curzon Hall.
+      - What's special about Curzon Hall?
+      - Describe Curzon Hall.
+      - What is Curzon Hall known for?
+      - Give me information on Curzon Hall.
+      - What's the architectural style of Curzon Hall?
+  - intent: ask_architectural_style
+    examples: |-
+      - What is the architectural style?
+      - What style of architecture is it?
+      - Can you describe the architecture?
+      - What architectural features are present?
+      - Tell me about its design.
+      - What's the building's style?
+  - intent: ask_building_history
+    examples: |-
+      - What's the history of this building?
+      - Tell me about the building's past.
+      - Could you share the building's history?
+      - What happened to the building before?
+      - Can you tell me about the building's background?
+      - I'd like to know the history of this building.
+      - What's interesting about this building's past?
+  - intent: ask_building_use_before_1911
+    examples: |-
+      - What was the building used for before 1911?
+      - What happened in the building before 1911?
+      - Who used this building before 1911?
+      - Can you tell me about the building's use before 1911?
+      - What was here before 1911?
+  - intent: ask_building_use_after_1921
+    examples: |-
+      - What's the building used for now?
+      - What is the building's current purpose?
+      - How is the building used today?
+      - What's the building used for after 1921?
+      - What does the university use this building for?
+  - intent: ask_tourist_attraction
+    examples: |-
+      - Is this place a tourist attraction?
+      - Is it a popular tourist spot?
+      - Is this place for tourists?
+      - Do tourists visit here?
+      - Is this a tourist destination?
+      - Is it considered a tourist place?
+  - intent: ask_sadarghat_directions
+    examples: |-
+      - How do I get to Sadarghat River Station?
+      - What's the way to Sadarghat?
+      - Give me directions to Sadarghat River Station.
+      - Can you guide me to Sadarghat?
+      - I need directions to Sadarghat River Station.
+      - How can I reach Sadarghat?
+      - Direct me to Sadarghat River Station, please.
+  - intent: ask_port_location
+    examples: |-
+      - Where is the main river port in Dhaka?
+      - What's the location of the main river port?
+      - Can you tell me where the river port is located?
+      - Location of Dhaka's main river port?
+      - Where is it situated?
+      - I need the address of the main river port in Dhaka.
+  - intent: ask_port_size
+    examples: |-
+      - How large is this river port?
+      - What's the size of the Dhaka river port?
+      - How big is the river station?
+      - What are the dimensions of the port?
+      - Is it a large port?
+      - Can you describe its size?
+  - intent: ask_market_type
+    examples: |-
+      - What kind of market is this?
+      - What type of market is this place?
+      - Can you describe the market?
+      - What do they sell at the market?
+      - What is sold in this market?
+      - What kind of things are sold here?
+  - intent: ask_market_location
+    examples: |-
+      - Where is this market located?
+      - Where is the market?
+      - What is the location of the market?
+      - In which part of Bangladesh is it?
+      - What part of Bangladesh is the market in?
+      - Can you tell me the location of this market?
+  - intent: ask_market_size
+    examples: |-
+      - How big is this market?
+      - How large is the market?
+      - What's the size of the market?
+      - Is it a big market?
+      - Describe the scale of the market.
+      - Can you tell me about the market's size?
+  - intent: ask_shop_types
+    examples: |-
+      - What kinds of shops are there?
+      - What types of stores can I find?
+      - What shops are available?
+      - Tell me about the shops.
+      - Are there any retail stores?
+      - What kind of retail is there?
+  - intent: ask_shop_location
+    examples: |-
+      - Where are the shops located?
+      - Where can I find the shops?
+      - What's the location of the shops?
+      - On which side of the road are they?
+      - Where are the retail stores?
+      - Can you tell me the shop's address?
+  - intent: ask_smb_iptps
+    examples: |-
+      - Is IPTSP good for small businesses?
+      - What are the benefits of IPTSP for SMBs?
+      - How can IPTSP help small to medium-sized businesses?
+      - Is IPTSP a cost-effective solution for my small business?
+      - Does IPTSP scale well for SMBs?
+      - What communication systems are best for SMBs?
+  - intent: ask_large_enterprise_iptps
+    examples: |-
+      - How does IPTSP benefit large enterprises?
+      - What are the advantages of IPTSP for large organizations?
+      - Is IPTSP suitable for centralized communication control?
+      - What kind of communication systems do large enterprises use?
+      - How scalable is IPTSP for large organizations?
+      - What's the best communication solution for large organizations?
+  - intent: ask_callcenter_iptps
+    examples: |-
+      - Is IPTSP good for call centers?
+      - How does IPTSP help businesses with high call volumes?
+      - What are the benefits of IPTSP for a call center?
+      - What communication systems are best for call centers?
+      - Does IPTSP offer flexibility for call centers?
+      - Is IPTSP scalable for high call volume businesses?
+  - intent: ask_remoteworker_iptps
+    examples: |-
+      - Can IPTSP help businesses with remote workers?
+      - Is IPTSP suitable for employees working remotely?
+      - How does IPTSP support remote workforces?
+      - What communication solutions are best for remote workers?
+      - Does IPTSP allow communication from anywhere?
+      - What are the benefits of IPTSP for remote teams?
+  - intent: ask_iptps_reliability
+    examples: |-
+      - How reliable is ADN Telecom's IPTSP?
+      - What is the uptime of ADN Telecom's IPTSP service?
+      - What is the quality of ADN Telecom's IPTSP service?
+      - Is ADN Telecom's IPTSP infrastructure robust?
+      - Can I rely on ADN Telecom's IPTSP for my business?
+      - What is the service level agreement for ADN Telecom's IPTSP?
+  - intent: ask_iptps_global_reach
+    examples: |-
+      - Does ADN Telecom's IPTSP offer international calling?
+      - What are the international calling rates with ADN Telecom's IPTSP?
+      - Can I use ADN Telecom's IPTSP for international business communication?
+      - Does ADN Telecom provide global communication services?
+      - Is ADN Telecom's IPTSP suitable for businesses with international operations?
+  - intent: ask_iptps_customersupport
+    examples: |-
+      - What is ADN Telecom's customer support like for IPTSP?
+      - What are ADN Telecom's IPTSP customer support hours?
+      - How can I contact ADN Telecom's IPTSP support?
+      - Does ADN Telecom offer 24/7 support for IPTSP?
+      - What kind of assistance is available for ADN Telecom's IPTSP?
+  - intent: ask_security_measures
+    examples: |-
+      - What security measures do you have?
+      - How do you protect customer data?
+      - What security is in place?
+      - How secure is your system?
+      - Is my data safe?
+      - What about security?
+      - Do you use encryption?
+  - intent: compare_telephony_IPTSP
+    examples: |-
+      - What's the difference between traditional telephony and IPTSP?
+      - How does traditional telephony differ from IPTSP?
+      - Explain the difference between traditional phone systems and IPTSP.
+      - Compare traditional telephony and IPTSP for me.
+      - What are the key distinctions between traditional telephony and IPTSP?
+      - Can you tell me how traditional telephony and IPTSP are different?
+  - intent: existing_phone_system_compatibility
+    examples: |-
+      - Can I use my current phone system with ADN's IPTSP services?
+      - Is my existing phone system compatible with ADN's IPTSP?
+      - Will my phone system work with ADN's IPTSP services?
+      - Does ADN's IPTSP integrate with my existing phone system?
+      - Can I integrate my phone system with ADN's IPTSP?
+      - How do I integrate my existing phone system with ADN's IPTSP?
+  - intent: signup_process
+    examples: |-
+      - How can I sign up for ADN's IPTSP services?
+      - What's the signup process for ADN's IPTSP?
+      - How do I subscribe to ADN's IPTSP services?
+      - How do I become an ADN IPTSP customer?
+      - What are the steps to sign up for ADN's IPTSP?
+  - intent: international_calling_voip
+    examples: |-
+      - Does ADN Telecom offer international calling through VoIP?
+      - Can I make international calls using ADN's VoIP?
+      - Does ADN provide international VoIP calling?
+      - Does ADN's VoIP support international calls?
+      - Does ADN offer international calling with their VoIP service?
+  - intent: ask_iptps_setup_fee
+    examples: |-
+      - Is there any setup fee for IPTSP services?
+      - What's the setup cost for IPTSP?
+      - Do I have to pay anything to set up IPTSP?
+      - Is there a setup charge for IPTSP services?
+      - How much does it cost to set up IPTSP?
+      - What are the setup fees for IPTSP?
+  - intent: ask_corporate_internet_solutions
+    examples: |-
+      - What corporate internet solutions do you offer?
+      - Tell me about your internet solutions for businesses.
+      - I need internet solutions for my company, what are my options?
+      - What kind of business internet packages do you have?
+      - Do you provide internet services for corporations?
+      - Explain your corporate internet plans.
+  - intent: ask_bandwidth_options
+    examples: |-
+      - What bandwidth options are available?
+      - What speeds do you offer for business internet?
+      - Do you offer dedicated bandwidth?
+      - Can I get a dedicated internet connection?
+      - What's your bandwidth range for businesses?
+      - I need high bandwidth, what can you provide?
+  - intent: ask_vpn_services
+    examples: |-
+      - Do you offer VPN services?
+      - What VPN options do you have?
+      - I need a secure connection, do you provide VPNs?
+      - Tell me about your virtual private network services.
+      - What are your VPN packages?
+      - Do you offer business VPNs?
+  - intent: ask_meaning_of_number_two
+    examples: |-
+      - What does number 2 mean?
+      - Explain the significance of the number 2.
+      - Tell me about the number two.
+      - What's special about the number 2?
+      - Can you tell me something about the number 2?
+      - What is the meaning of 2?
+      - What does 2 represent?
+  - intent: ask_data_center_hosting
+    examples: |-
+      - Do you offer data center hosting?
+      - What data center hosting options do you have?
+      - I need data center hosting, what are my choices?
+      - Tell me about your data center hosting services.
+      - Do you provide data center hosting solutions?
+      - I'm interested in your data center hosting.
+  - intent: ask_cloud_services
+    examples: |-
+      - What cloud services do you offer?
+      - Do you provide cloud services?
+      - Tell me about your cloud offerings.
+      - I need cloud services, what do you provide?
+      - What are your cloud service options?
+      - I'm interested in your cloud services.
+  - intent: ask_disaster_recovery
+    examples: |-
+      - What disaster recovery solutions do you offer?
+      - Do you provide disaster recovery services?
+      - How do you help with disaster recovery?
+      - Tell me about your disaster recovery solutions.
+      - I need disaster recovery, what are my options?
+      - What's your disaster recovery plan?
+  - intent: ask_voip_services
+    examples: |-
+      - What VoIP services do you offer?
+      - Tell me about your VoIP options.
+      - I need information on your Voice over IP services.
+      - Do you provide VoIP for businesses?
+      - What are your business VoIP services?
+      - Explain your Voice over IP solutions.
+  - intent: ask_iptps_provider
+    examples: |-
+      - Are you an IPTSP?
+      - What does IPTSP stand for?
+      - Is ADN Telecom an IP Telephony Service Provider?
+      - I'm looking for an IPTSP. Are you one?
+      - Tell me more about your IPTSP department.
+  - intent: ask_cost_saving
+    examples: |-
+      - How much can I save using this service?
+      - What are the cost savings?
+      - Is this cheaper than traditional phone lines?
+      - How does the cost compare to regular phone lines?
+      - What's the price advantage?
+      - Explain the cost benefits.
+  - intent: ask_technology
+    examples: |-
+      - What technology is used for this service?
+      - How does internet phone calling work?
+      - What's the underlying technology?
+      - Explain the technical aspects.
+      - What's the technical basis of this?
+      - How does this phone service use the internet?
+  - intent: ask_business_telephony
+    examples: |-
+      - What business telephony solutions do you offer?
+      - Tell me about your business phone systems.
+      - I need information on hosted PBX.
+      - Do you provide call management systems?
+      - What are your options for virtual numbers?
+      - Explain your business communication solutions.
+  - intent: ask_international_calling
+    examples: |-
+      - How can I make international calls cost-effectively?
+      - What international calling plans do you have?
+      - I need affordable international calls.
+      - Do you offer competitive rates for international calls?
+      - Tell me about your global calling options.
+      - Explain your international calling plans.
+  - intent: ask_sip_trunking
+    examples: |-
+      - What is SIP trunking?
+      - Do you offer SIP trunking services?
+      - Tell me about your SIP trunking solutions.
+      - I need scalable and flexible phone systems.
+      - How can SIP trunking benefit my growing business?
+      - Explain your SIP trunking options.
+  - intent: ask_mobile_voip
+    examples: |-
+      - Do you have VoIP services for mobile phones?
+      - Can I use your VoIP on my mobile?
+      - Tell me about your mobile VoIP solutions.
+      - I need a seamless communication experience on my mobile.
+      - What mobile VoIP options do you provide?
+      - Explain your mobile VoIP services.
+  - intent: ask_meaning_of_life
+    examples: |-
+      - What is the meaning of life?
+      - Why are we here?
+      - What's the point of everything?
+      - What is life all about?
+      - Tell me about the meaning of life.
+      - Explain the meaning of life.
+  - intent: ask_about_purpose
+    examples: |-
+      - What is your purpose?
+      - What do you do?
+      - What's your job?
+      - Why were you created?
+      - What are you for?
+      - What is your role?
+  - intent: ask_about_creation
+    examples: |-
+      - Who created you?
+      - How were you made?
+      - Where did you come from?
+      - What is your origin?
+      - Who built you?
+      - Tell me about your creation.
+  - intent: ask_capabilities
+    examples: |-
+      - What can you do?
+      - What are your abilities?
+      - What are your capabilities?
+      - What are you capable of?
+      - What is your potential?
+      - How powerful are you?
+  - intent: ask_limitations
+    examples: |-
+      - What are your limitations?
+      - What can't you do?
+      - What are your weaknesses?
+      - What are you not capable of?
+      - What are your shortcomings?
+      - What are your restrictions?
+  - intent: ask_managed_it_services
+    examples: |-
+      - What are managed IT services?
+      - Tell me about managed IT services.
+      - Can you explain managed IT services?
+      - What do managed IT services entail?
+      - I'd like to know more about managed IT services.
+      - What is included in managed IT services?
+  - intent: ask_network_monitoring
+    examples: |-
+      - What is network monitoring?
+      - Tell me about network monitoring.
+      - Explain network monitoring.
+      - What does network monitoring do?
+      - How does network monitoring work?
+      - Can you describe network monitoring?
+      - What is the purpose of network monitoring?
+  - intent: ask_adn_telecom_overview
+    examples: |-
+      - Tell me about ADN Telecom.
+      - What is ADN Telecom?
+      - Give me an overview of ADN Telecom.
+      - Can you provide information on ADN Telecom?
+      - I'd like to know about ADN Telecom.
+      - What do you know about ADN Telecom?
+      - Tell me something about ADN Telecom.
+  - intent: ask_firewall_security
+    examples: |-
+      - What firewall and security services do you offer?
+      - Tell me about your firewall security.
+      - What security measures do you have in place?
+      - How do you protect business networks?
+      - Explain your advanced firewall and security services.
+      - Can you describe your security services?
+      - What's your approach to network security?
+  - intent: ask_business_types
+    examples: |-
+      - What types of businesses can use this?
+      - Which businesses are supported?
+      - For what kind of businesses is this app?
+      - Who is this application for?
+      - What size businesses can use this?
+      - Is this for large or small businesses?
+  - intent: define_iptsp
+    examples: |-
+      - What is IPTSP?
+      - What does IPTSP stand for?
+      - Could you define IPTSP?
+      - Explain IPTSP to me.
+      - Tell me about IPTSP.
+      - What's IPTSP?
+      - Can you tell me the meaning of IPTSP?
+  - intent: ask_ipt_services
+    examples: |-
+      - What services does ADN Telecom's IPTSP offer?
+      - Tell me about ADN Telecom's IPTSP services.
+      - What is included in ADN Telecom's IPTSP?
+      - Can you explain ADN Telecom's IPTSP service?
+      - What are the features of ADN Telecom's IPTSP?
+      - I'm interested in ADN Telecom's IPTSP, what does it provide?
+  - intent: ask_ipt_cost_effectiveness
+    examples: |-
+      - Is ADN Telecom's IPTSP cost-effective?
+      - How cost-effective is ADN Telecom's IPTSP?
+      - What are the cost savings of using ADN Telecom's IPTSP?
+      - Does ADN Telecom's IPTSP offer affordable solutions?
+      - Is IPTSP from ADN Telecom a budget-friendly option?
+  - intent: ask_ipt_target_users
+    examples: |-
+      - Who is ADN Telecom's IPTSP service for?
+      - What kind of users benefit from ADN Telecom's IPTSP?
+      - Which types of customers use ADN Telecom's IPTSP?
+      - Is ADN Telecom's IPTSP suitable for businesses?
+      - Does ADN Telecom's IPTSP cater to individuals as well?
+  - intent: ask_ipt_communication_methods
+    examples: |-
+      - What communication methods does ADN Telecom's IPTSP use?
+      - How does ADN Telecom's IPTSP facilitate communication?
+      - What types of communication are possible with ADN Telecom's IPTSP?
+      - Does ADN Telecom's IPTSP support video calls?
+      - Does ADN Telecom's IPTSP offer voice communication?
+  - intent: ask_cost_effectiveness
+    examples: |-
+      - How cost-effective is ADN's IPTSP?
+      - Does ADN's IPTSP reduce calling costs?
+      - Is ADN's IPTSP cheaper than traditional calls?
+      - How much can I save with ADN's IPTSP?
+      - What are the cost benefits of ADN's IPTSP?
+      - Explain the cost savings of ADN's IPTSP.
+  - intent: ask_call_quality
+    examples: |-
+      - What's the call quality like with ADN's IPTSP?
+      - How clear are the calls with ADN's IPTSP?
+      - Is the voice quality good on ADN's IPTSP?
+      - Describe the quality of calls using ADN's IPTSP.
+      - Is ADN's IPTSP better than traditional phones in terms of call quality?
+      - Does ADN's IPTSP provide high-quality calls?
+  - intent: ask_scalability
+    examples: |-
+      - Are IPTSP services scalable?
+      - Can IPTSP services handle growth?
+      - Do IPTSP services scale well?
+      - How scalable are IPTSP services?
+      - What is the scalability of IPTSP services?
+      - Can I scale my IPTSP service as my business grows?
+  - intent: ask_flexibility
+    examples: |-
+      - Are IPTSP services flexible?
+      - How flexible are IPTSP services?
+      - What is the flexibility of IPTSP services?
+      - Can I customize my IPTSP service?
+      - Do IPTSP services offer customization options?
+      - Are IPTSP services adaptable to changing needs?
+  - intent: ask_multi_location
+    examples: |-
+      - Can IPTSP services support multiple locations?
+      - Do IPTSP services work across multiple sites?
+      - Are IPTSP services suitable for multi-location businesses?
+      - Is IPTSP suitable for businesses with multiple offices?
+      - Can I use IPTSP in different locations?
+      - How does IPTSP handle multi-location businesses?
+  - intent: ask_multiple_extensions
+    examples: |-
+      - Can IPTSP handle multiple phone extensions?
+      - Do IPTSP services support many extensions?
+      - How many extensions can IPTSP support?
+      - Is IPTSP good for businesses needing lots of extensions?
+      - What is the maximum number of extensions supported by IPTSP?
+      - Can I add more extensions to my IPTSP service?
+  - intent: ask_unified_communications
+    examples: |-
+      - What is unified communications?
+      - Tell me about unified communications.
+      - Explain unified communications.
+      - What are the benefits of unified communications?
+      - What does unified communications mean?
+      - Can you describe unified communications?
+      - What is ADN Telecom's unified communications offering?
+  - intent: ask_meaning_3
+    examples: |-
+      - What does number 3 mean?
+      - Can you explain the significance of 3?
+      - Tell me about the number 3.
+      - What's special about the number 3?
+      - Explain the number 3.
+      - The meaning of 3?
+  - intent: ask_company_background
+    examples: |-
+      - Tell me about the company background.
+      - What's the company's history?
+      - Can you give me some background information on the company?
+      - I'd like to know more about the company's background.
+      - What is the company's background?
+      - Give me some information on the company's history.
+      - Tell me about the company's past.
+  - intent: ask_hosted_pbx
+    examples: |-
+      - What is a hosted PBX?
+      - Tell me about hosted PBX systems.
+      - Explain hosted PBX.
+      - What are the advantages of hosted PBX?
+      - How does a hosted PBX work?
+      - What is a cloud-based business phone system?
+  - intent: ask_voip_gateway
+    examples: |-
+      - What is a VoIP gateway?
+      - Tell me about VoIP gateways.
+      - Explain VoIP gateways.
+      - What are the benefits of using a VoIP gateway?
+      - How does a VoIP gateway work?
+      - What is a VoIP gateway used for?
+  - intent: ask_call_management
+    examples: |-
+      - What call management solutions do you offer?
+      - Tell me about your call management features.
+      - What features are included in your call management?
+      - What is included in your call management solutions?
+      - Do you offer call forwarding?
+      - Do you have voicemail?
+  - intent: ask_video_conferencing
+    examples: |-
+      - What video conferencing solutions do you offer?
+      - Tell me about your video conferencing options.
+      - Do you have high-definition video conferencing?
+      - I need information on your video conferencing services.
+      - What are your video conferencing capabilities?
+      - Explain your video conferencing integration with IPTSP.
+  - intent: ask_iptp_users
+    examples: |-
+      - Who uses IPTSP?
+      - Who are the users of IPTSP?
+      - Tell me about the users of IPTSP.
+      - What kind of people use IPTSP?
+      - Who is IPTSP for?
+      - Explain the target audience for IPTSP.
+      - Can you describe the user base of IPTSP?
+  - intent: ask_company_name
+    examples: |-
+      - What's the company name?
+      - Tell me the company's name.
+      - What is the name of the company?
+      - Could you tell me the company name?
+      - Company name please.
+      - I need the company name.
+  - intent: ask_company_industry
+    examples: |-
+      - What industry is this company in?
+      - What industry does the company operate in?
+      - What's their industry?
+      - Tell me the company's industry.
+      - Could you tell me the industry?
+      - In what industry does ADN Telecom operate?
+  - intent: ask_headquarters_location
+    examples: |-
+      - Where is your headquarters located?
+      - What's the address of your headquarters?
+      - Could you tell me the location of your headquarters?
+      - Where are you based?
+      - What's your headquarters?
+      - I'd like to know where your head office is.
+      - Location of your HQ?
+  - intent: ask_year_founded
+    examples: |-
+      - When was this company founded?
+      - What year was the company founded?
+      - What's the founding year?
+      - When did the company start?
+      - In what year did this company begin operations?
+      - Can you tell me the year of establishment?
+      - What is the company's founding date?
+  - intent: ask_website
+    examples: |-
+      - What's your website?
+      - Can I get your website address?
+      - Where can I find your website?
+      - What is the URL for ADN Telecom?
+      - Could you provide a link to your website?
+      - I need your website URL.
+  - intent: ask_services
+    examples: |-
+      - What services do you offer?
+      - What kind of services does ADN Telecom provide?
+      - Can you list your services?
+      - Tell me about your services.
+      - What are your telecommunication services?
+      - I'd like to know more about what you offer.
+  - intent: ask_location
+    examples: |-
+      - Where is ADN Telecom located?
+      - What's your company's location?
+      - What region do you operate in?
+      - Where are you based?
+      - In which areas do you provide services?
+      - What's your coverage area?
+  - intent: ask_services_offered
+    examples: |-
+      - What services does your company offer?
+      - What kind of telecommunication solutions do you provide?
+      - Can you tell me about your services?
+      - I'd like to know more about what you offer.
+      - What are your offerings?
+      - What solutions do you provide?
+  - intent: ask_internet_services
+    examples: |-
+      - What internet services do you offer?
+      - Tell me about your internet packages.
+      - I'm interested in your internet plans.
+      - What internet options are available?
+      - Do you provide internet service?
+      - Can I get internet through ADN Telecom?
+  - intent: ask_broadband_services
+    examples: |-
+      - What broadband services do you offer?
+      - Tell me about your broadband options.
+      - Do you provide broadband internet?
+      - I need information on your broadband plans.
+      - What kind of broadband do you have?
+      - I'm interested in your broadband packages.
+  - intent: ask_fiber_optic_connections
+    examples: |-
+      - Do you use fiber optic cables?
+      - Is your internet fiber optic?
+      - What type of connection do you use?
+      - Tell me about your fiber optic network.
+      - I want a fiber optic connection, do you offer that?
+      - Do you have fiber optic broadband?
+  - intent: ask_number_divisions
+    examples: |-
+      - How many divisions are there in Bangladesh?
+      - What's the number of divisions in Bangladesh?
+      - Tell me the number of divisions Bangladesh has.
+      - Can you tell me about the divisions of Bangladesh?
+      - Number of divisions?
+      - Bangladesh divisions?
+  - intent: ask_number_districts
+    examples: |-
+      - How many districts are there in Bangladesh?
+      - What is the number of districts in Bangladesh?
+      - Tell me the total number of districts in Bangladesh.
+      - Can you provide the number of districts in Bangladesh?
+      - Number of districts?
+      - Bangladesh districts?
+  - intent: ask_population
+    examples: |-
+      - What is the population of Bangladesh?
+      - How many people live in Bangladesh?
+      - Tell me the population of Bangladesh in 2022.
+      - What's Bangladesh's population?
+      - Bangladesh population?
+  - intent: ask_national_fish
+    examples: |-
+      - What is the national fish of Bangladesh?
+      - What fish represents Bangladesh?
+      - Tell me about Bangladesh's national fish.
+      - Which fish is the national fish of Bangladesh?
+      - National fish of Bangladesh?
+  - intent: ask_capital
+    examples: |-
+      - What is the capital of Bangladesh?
+      - Where is the capital of Bangladesh located?
+      - Tell me the capital city of Bangladesh.
+      - What's the capital of Bangladesh?
+      - Capital of Bangladesh?
+  - intent: ask_official_language
+    examples: |-
+      - What is the official language of Bangladesh?
+      - What language is spoken in Bangladesh?
+      - Tell me the official language of Bangladesh.
+      - Which language is official in Bangladesh?
+      - Official language of Bangladesh?
+  - intent: ask_currency
+    examples: |-
+      - What is the currency of Bangladesh?
+      - What currency is used in Bangladesh?
+      - Tell me the currency of Bangladesh.
+      - What's the currency in Bangladesh?
+      - Currency of Bangladesh?
+  - intent: ask_national_flower
+    examples: |-
+      - What is the national flower of Bangladesh?
+      - What flower represents Bangladesh?
+      - Tell me about Bangladesh's national flower.
+      - Which flower is the national flower of Bangladesh?
+      - National flower of Bangladesh?
+  - intent: ask_national_animal
+    examples: |-
+      - What is the national animal of Bangladesh?
+      - What animal represents Bangladesh?
+      - Tell me Bangladesh's national animal.
+      - Which animal is the national animal of Bangladesh?
+      - National animal of Bangladesh?
+  - intent: ask_national_bird
+    examples: |-
+      - What is the national bird of Bangladesh?
+      - What bird represents Bangladesh?
+      - Tell me about Bangladesh's national bird.
+      - Which bird is the national bird of Bangladesh?
+      - National bird of Bangladesh?
+  - intent: ask_major_cities
+    examples: |-
+      - What are the major cities in Pakistan?
+      - List the major cities of Pakistan.
+      - Tell me the major cities.
+      - Name some major cities in Pakistan.
+      - Which cities are considered major in Pakistan?
+      - Major cities of Pakistan please.
+      - I need a list of major Pakistani cities.
+  - intent: ask_religion_distribution
+    examples: |-
+      - What is the religious distribution in the country?
+      - What are the main religions practiced here?
+      - Can you tell me about the religious demographics?
+      - What percentage of the population is Muslim?
+      - What religions are represented in the country?
+      - Give me information on religious makeup.
+      - How is the population divided religiously?
+  - intent: ask_islamabad_info
+    examples: |-
+      - Tell me about Islamabad
+      - What's Islamabad?
+      - Give me some information on Islamabad
+      - Islamabad Capital Territory?
+      - Details about Islamabad Capital Territory
+  - intent: ask_economy
+    examples: |-
+      - What about the economy of Muzaffarabad?
+      - How is the economy of Muzaffarabad?
+      - Tell me about Muzaffarabad's economy.
+      - Can you give me some information on the economy of Muzaffarabad?
+      - What's the economic situation in Muzaffarabad?
+      - Describe the economy of Muzaffarabad.
+  - intent: ask_government_type
+    examples: |-
+      - What type of government does Pakistan have?
+      - What is Pakistan's government system?
+      - How is Pakistan governed?
+      - What's Pakistan's political system?
+      - Tell me about Pakistan's government.
+  - intent: ask_calling_code
+    examples: |-
+      - What is Pakistan's calling code?
+      - What's the country code for Pakistan?
+      - How do I call someone in Pakistan?
+      - Calling code for Pakistan?
+      - Pakistan calling code?
+  - intent: ask_internet_tld
+    examples: |-
+      - What is Pakistan's internet TLD?
+      - What is the top-level domain for Pakistan?
+      - What's Pakistan's country code for websites?
+      - Internet TLD of Pakistan?
+      - Pakistan's internet domain?
+  - intent: ask_independence_date
+    examples: |-
+      - When did Bangladesh gain independence?
+      - What's Bangladesh's independence day?
+      - When was Bangladesh independent?
+      - What date did Bangladesh become independent?
+      - Can I know the independence day of Bangladesh?
+      - Tell me the independence date of Bangladesh.
+  - intent: ask_borders
+    examples: |-
+      - Which countries border South Asia?
+      - What are the neighboring countries of South Asia?
+      - What countries does South Asia share borders with?
+      - Who are South Asia's neighbors?
+      - Tell me about South Asia's borders.
+      - What are the boundaries of South Asia?
+  - intent: ask_area
+    examples: |-
+      - What is the area of the country?
+      - How large is this country?
+      - What's the country's size?
+      - Could you tell me the area of the country?
+      - What is the country's land area?
+      - How much area does the country cover?
+      - Can you provide the country's area?
+  - intent: ask_major_rivers
+    examples: |-
+      - What are the major rivers?
+      - Tell me about the major rivers.
+      - List the major rivers of the region.
+      - Which rivers are considered major rivers?
+      - Can you name some major rivers?
+      - Major rivers please.
+      - What are the main rivers?
+  - intent: list_mountain_ranges
+    examples: |-
+      - What are the mountain ranges?
+      - List the mountain ranges.
+      - Tell me about mountain ranges.
+      - Can you name some mountain ranges?
+      - Which mountain ranges are there?
+      - What mountain ranges do you know?
+  - intent: ask_highest_peak
+    examples: |-
+      - What is the highest peak?
+      - Tell me the highest peak.
+      - What's the name of the highest peak?
+      - Which peak is the highest?
+      - Can you tell me the highest mountain?
+      - What's the highest mountain in the area?
+      - I want to know the highest peak.
+  - intent: ask_population_rank
+    examples: |-
+      - What is the population rank of this country?
+      - How does the population rank globally?
+      - What's the world rank for population?
+      - Where does this country rank in terms of population?
+      - Can you tell me the global population ranking?
+      - What's its population ranking worldwide?
+  - intent: ask_fifth_most_populous_country
+    examples: |-
+      - What is the fifth most populous country?
+      - Tell me the fifth most populous country in the world.
+      - Which country is fifth in population?
+      - Can you name the fifth largest country by population?
+      - I need to know the fifth most populated country.
+      - What country ranks fifth in terms of population?
+  - intent: ask_democracy_introduction
+    examples: |-
+      - When was parliamentary democracy introduced in Nepal?
+      - What year did Nepal introduce parliamentary democracy?
+      - When did Nepal start having a parliamentary system?
+      - Can you tell me about the introduction of parliamentary democracy in Nepal?
+      - What's the history of parliamentary democracy in Nepal?
+      - When was parliamentary democracy established in Nepal?
+  - intent: ask_democracy_suspension
+    examples: |-
+      - When was parliamentary democracy suspended in Nepal?
+      - Has parliamentary democracy in Nepal ever been suspended?
+      - Were there any times when Nepal's parliamentary democracy was stopped?
+      - When did the Nepalese monarchs suspend democracy?
+      - What years did Nepal's parliamentary democracy get suspended?
+      - How many times was parliamentary democracy suspended in Nepal?
+  - intent: ask_nepalese_civil_war_outcome
+    examples: |-
+      - What was the result of the Nepalese Civil War?
+      - What happened after the Nepalese Civil War?
+      - What was the outcome of the conflict in Nepal?
+      - How did the Nepalese Civil War end?
+      - What changes did the Nepalese Civil War bring?
+      - Can you tell me about the resolution of the Nepalese Civil War?
+  - intent: ask_nepalese_monarchy_end
+    examples: |-
+      - When did Nepal's monarchy end?
+      - How did Nepal become a republic?
+      - Was Nepal always a republic?
+      - What year did Nepal abolish its Hindu monarchy?
+      - What ended the world's last Hindu monarchy?
+      - Tell me about the end of Nepal's Hindu monarchy.
+  - intent: ask_nepali_political_system
+    examples: |-
+      - What is Nepal's form of government?
+      - How is Nepal governed?
+      - What type of republic is Nepal?
+      - Tell me about Nepal's political system.
+      - Describe Nepal's government structure.
+      - What kind of government does Nepal have?
+  - intent: ask_number_of_provinces
+    examples: |-
+      - How many provinces are there in Nepal?
+      - Into how many provinces is Nepal divided?
+      - What's the number of provinces in Nepal?
+      - Can you tell me the number of provinces in Nepal?
+      - Nepal has how many provinces?
+  - intent: ask_nepali_constitution_adoption_year
+    examples: |-
+      - When was the Nepali constitution adopted?
+      - In what year was Nepal's constitution adopted?
+      - What year did Nepal adopt its constitution?
+      - What's the year of adoption of the Nepali constitution?
+      - When was the Nepal constitution implemented?
+  - intent: ask_un_admission_year
+    examples: |-
+      - When did Nepal join the UN?
+      - What year did Nepal become a UN member?
+      - Nepal's UN admission year?
+      - In what year was Nepal admitted to the United Nations?
+      - When was Nepal admitted to the UN?
+      - Can you tell me the year Nepal joined the UN?
+  - intent: ask_india_treaty_year
+    examples: |-
+      - When did Nepal and India sign a friendship treaty?
+      - What year was the Nepal-India friendship treaty signed?
+      - Year of Nepal-India treaty?
+      - In what year did Nepal sign a treaty with India?
+      - When did the friendship treaty between Nepal and India happen?
+  - intent: ask_china_treaty_year
+    examples: |-
+      - When did Nepal and China sign a friendship treaty?
+      - What year was the Nepal-China friendship treaty signed?
+      - Year of Nepal-China treaty?
+      - In what year did Nepal sign a treaty with China?
+      - When did the friendship treaty between Nepal and China happen?
+      - When was the treaty signed between Nepal and China?
+  - intent: ask_saarc_headquarters
+    examples: |-
+      - Where is the SAARC headquarters located?
+      - What country hosts the SAARC secretariat?
+      - In which nation is the permanent secretariat of SAARC?
+      - Could you tell me the location of the SAARC secretariat?
+      - Where is SAARC's permanent secretariat?
+      - Which country houses SAARC's headquarters?
+  - intent: ask_nepal_alignments
+    examples: |-
+      - What international movements is Nepal a part of?
+      - Which organizations is Nepal a member of?
+      - What groups is Nepal affiliated with?
+      - Can you list Nepal's international affiliations?
+      - What are Nepal's memberships in international bodies?
+      - Name some organizations Nepal belongs to.
+  - intent: ask_saarc_membership
+    examples: |-
+      - Is Nepal a member of SAARC?
+      - Does Nepal belong to SAARC?
+      - Is Nepal in SAARC?
+      - Was Nepal a founding member of SAARC?
+      - What's Nepal's status in SAARC?
+      - What role does Nepal play in SAARC?
+  - intent: ask_neighboring_countries
+    examples: |-
+      - Which countries border Nepal?
+      - What countries are next to Nepal?
+      - Who are Nepal's neighbors?
+      - Name the countries that share a border with Nepal.
+      - What countries surround Nepal?
+      - Nepal's bordering nations?
+  - intent: ask_nepali_geography
+    examples: |-
+      - What is the geography of Nepal like?
+      - Describe the geography of Nepal.
+      - Tell me about Nepal's terrain.
+      - What kind of landforms are in Nepal?
+      - What is Nepal's landscape like?
+      - Can you explain Nepal's diverse geography?
+      - Nepal's geographical features?
+  - intent: ask_highest_mountains_nepal
+    examples: |-
+      - Which mountains are in Nepal?
+      - What are the highest mountains in Nepal?
+      - Does Nepal have any tall mountains?
+      - Name some mountains located in Nepal.
+      - Tell me about the mountains of Nepal.
+      - Are there any famous mountains in Nepal?
+  - intent: ask_mount_everest_location
+    examples: |-
+      - Where is Mount Everest located?
+      - Is Mount Everest in Nepal?
+      - What country is Mount Everest in?
+      - In which country can I find Mount Everest?
+      - Where is Mount Everest situated?
+      - Mount Everest location?
+  - intent: ask_largest_city
+    examples: |-
+      - What's the largest city in Nepal?
+      - Which city is the biggest in Nepal?
+      - Name the largest city of Nepal.
+      - Nepal's largest city?
+      - Largest city in Nepal please.
+      - Tell me about the largest city in Nepal.
+  - intent: ask_origin_name_nepal
+    examples: |-
+      - Where does the name Nepal come from?
+      - What is the history of the name Nepal?
+      - Tell me about the origin of the name 'Nepal'.
+      - When was the name Nepal first recorded?
+      - The name Nepal's origin?
+      - History of Nepal's name?
+  - intent: ask_buddha_birthplace
+    examples: |-
+      - Where was Buddha born?
+      - Where is Buddha's birthplace?
+      - In which country was Gautama Buddha born?
+      - Buddha's birthplace location?
+      - Tell me about Buddha's birthplace.
+      - Where was Gautama Buddha born in Nepal?
+  - intent: ask_predominant_religion
+    examples: |-
+      - What is the main religion in Nepal?
+      - What religion is predominantly practiced in Nepal?
+      - Predominant religion of Nepal?
+      - Tell me the major religion in Nepal.
+      - Which religion is most common in Nepal?
+      - What's the most popular religion in Nepal?
+  - intent: ask_nepali_tibet_relation
+    examples: |-
+      - What is the relationship between Nepal and Tibet?
+      - How did Tibet influence Nepal?
+      - Tell me about the cultural ties between northern Nepal and Tibet.
+      - Was Nepal influenced by Tibetan culture?
+      - Describe the historical connection between northern Nepal and Tibet.
+      - What cultural aspects of Tibet are found in northern Nepal?
+  - intent: ask_kathmandu_valley_culture
+    examples: |-
+      - What is the cultural background of Kathmandu Valley?
+      - Who inhabited Kathmandu Valley historically?
+      - Tell me about the culture of the Kathmandu Valley.
+      - What is the significance of Kathmandu Valley?
+      - Describe the historical inhabitants of Kathmandu Valley.
+      - Which culture influenced Kathmandu Valley?
+  - intent: ask_newar_confederacy
+    examples: |-
+      - Tell me about the Newar confederacy.
+      - Who were the Newars?
+      - What was Nepal Mandala?
+      - Describe the Nepal Mandala.
+      - What is the significance of the Newar confederacy in Nepal's history?
+      - What do you know about the prosperous Newar confederacy?
+  - intent: ask_silk_road_dominance
+    examples: |-
+      - Who dominated the Himalayan branch of the ancient Silk Road?
+      - Tell me about the traders who controlled the Himalayan Silk Road.
+      - Who were the main players on the Himalayan Silk Road?
+      - What groups controlled trade on the Himalayan branch of the Silk Road?
+      - Can you tell me about the dominance in the Himalayan part of the Silk Road?
+      - Explain the dominance on the Himalayan section of the ancient Silk Road.
+  - intent: ask_art_architecture
+    examples: |-
+      - What's the traditional art and architecture of the cosmopolitan region?
+      - Tell me about the art and architecture in the cosmopolitan area.
+      - Describe the traditional art and architecture of the cosmopolitan region.
+      - What kind of art and architecture developed in the cosmopolitan region?
+      - Can you tell me about the unique art and architecture of this region?
+      - What are some notable features of the cosmopolitan region's traditional art and architecture?
+  - intent: ask_nepali_unification
+    examples: |-
+      - When was Nepal unified?
+      - How did Nepal become unified?
+      - What century did Nepal unify?
+      - Tell me about the unification of Nepal.
+      - Explain Nepal's unification.
+      - When was Nepal unified by the Gorkha Kingdom?
+      - What kingdom unified Nepal?
+  - intent: ask_nepali_ruling_dynasty
+    examples: |-
+      - Who ruled Nepal after unification?
+      - Which dynasty ruled Nepal?
+      - What dynasty established the Kingdom of Nepal?
+      - Tell me about the ruling dynasty of Nepal.
+      - Who were the Shahs?
+      - What is the name of the ruling dynasty in Nepal?
+      - What's the history of Nepal's ruling dynasty?
+  - intent: ask_british_alliance
+    examples: |-
+      - Did Nepal ally with Britain?
+      - What was Nepal's relationship with the British Empire?
+      - Which dynasty formed an alliance with the British?
+      - Tell me about Nepal's alliance with Britain.
+      - When did Nepal ally with the British Empire?
+      - What dynasty allied Nepal with Britain?
+      - Explain the relationship between Nepal and the British Empire.
+  - intent: ask_colonization_status
+    examples: |-
+      - Was the country ever colonized?
+      - Did any country colonize this nation?
+      - What's the country's history of colonization?
+      - Has this country been a colony before?
+      - Tell me about the colonization of this country.
+      - Was this country ever under colonial rule?
+  - intent: ask_geopolitical_role
+    examples: |-
+      - What was the country's role in history?
+      - What was the country's geopolitical position?
+      - How did the country relate to its neighbors?
+      - Describe the country's historical relationships with China and India.
+      - What was the country's relationship with Imperial China and British India?
+      - Explain the country's buffer state status.
+  - intent: ask_poland_invasion
+    examples: |-
+      - When did Germany invade Poland?
+      - What year did the invasion of Poland start World War II?
+      - What was the date of the German invasion of Poland?
+      - When did Poland get invaded?
+      - When did World War 2 begin?
+      - What started World War II?
+      - What event triggered WWII?
+  - intent: ask_holocaust_involvement
+    examples: |-
+      - What was his role in the Holocaust?
+      - How involved was he in the Holocaust?
+      - What part did he play in the Holocaust?
+      - His connection to the Holocaust?
+      - Explain his involvement in the Holocaust.
+      - To what extent was he involved in the Holocaust?
+  - intent: ask_holocaust_victims
+    examples: |-
+      - How many people were killed in the Holocaust?
+      - What was the death toll of the Holocaust?
+      - Who were the victims of the Holocaust?
+      - How many Jews died in the Holocaust?
+      - What groups were targeted in the Holocaust?
+      - How many victims were there during the Holocaust?
+  - intent: ask_war_involvement
+    examples: |-
+      - What was his role in the war?
+      - How involved was he in military operations?
+      - Describe his military involvement during the war.
+      - What military operations was he part of?
+      - His participation in the war effort?
+      - What was his role in the war?
+  - intent: ask_about_adn
+    examples: |-
+      - Tell me about ADN
+      - What is ADN?
+      - What do you know about ADN?
+      - Who is ADN?
+      - Info on ADN
+      - ADN?
+      - Tell me about ADN company
+      - What is ADN company?
+      - About ADN please
+      - About ADN Telecom
+      - Details on ADN
+      - ADN details
+      - Explain ADN
+      - What's ADN?
+  - intent: ask_adn_telecom_background
+    examples: |-
+      - Tell me about ADN Telecom.
+      - What is ADN Telecom?
+      - Give me some background on ADN Telecom.
+      - What's the history of ADN Telecom?
+      - Tell me about ADN Telecom's history.
+      - ADN Telecom's background?
+      - Can you tell me about ADN Telecom company?
+      - What do you know about ADN Telecom?
+      - Give me information on ADN Telecom.
+      - What industry is ADN Telecom in?
+      - Where is ADN Telecom located?
+      - When was ADN Telecom founded?
+  - intent: ask_adn_telecom_services
+    examples: |-
+      - What services does ADN Telecom offer?
+      - What does ADN Telecom do?
+      - What are ADN Telecom's services?
+      - What kind of services does ADN Telecom provide?
+      - Tell me about ADN Telecom's services.
+      - List ADN Telecom services.
+      - What services are offered by ADN Telecom?
+      - Explain ADN Telecom's services.
+      - Can you list the services provided by ADN Telecom?
+      - What are the different services offered by ADN Telecom?
+      - Services provided by ADN Telecom?
+  - intent: ask_data_center_solutions
+    examples: |-
+      - What data center solutions do you offer?
+      - Tell me about your data center services.
+      - Do you provide data center hosting?
+      - What cloud services do you provide?
+      - What about disaster recovery solutions?
+      - Data center solutions?
+      - I need cloud services, what do you offer?
+      - What are your data center options?
+      - Do you have a data center?
+      - Explain your data center solutions.
+      - Your data center hosting?
+  - intent: ask_ip_telephony_services
+    examples: |-
+      - What is IPTSP?
+      - Explain IP Telephony Services.
+      - Tell me about your VoIP services.
+      - What are your business communication solutions?
+      - What international calling plans do you offer?
+      - Do you offer SIP trunking?
+      - What about mobile VoIP solutions?
+      - IPTSP services?
+      - Explain your IPTSP department.
+      - Your VoIP services?
+      - Tell me about your IP Telephony services.
+  - intent: ask_account_opening
+    examples: |-
+      - Can I open an account here?
+      - Is it possible to open a new account?
+      - I want to open an account.
+      - Open account?
+      - Account opening?
+      - Can I get an account?
+      - How to open an account?
+      - New account please.
+      - I'd like to open an account.
+      - Open new account
+      - CAn i open an accout?
+      - i want to open a new accout here
+      - is there account opening facility?
+  - intent: ask_rimons_hometown
+    examples: |-
+      - Where is Rimon from?
+      - What's Rimon's hometown?
+      - Where does Rimon live?
+      - Rimon's hometown?
+      - From where is Rimon?
+      - Rimon er ghor khao?
+      - Rimon kothay thake?
+      - Khao Rimon's hometown?
+      - Rimons hometown ki?
+      - Where's Rimon's hometown?
+      - Tell me about Rimon's hometown.
+      - Can you tell me where Rimon is from?
+      - Where did Rimon grow up?
+  - intent: ask_about_tangail
+    examples: |-
+      - Tell me about Tangail
+      - What is Tangail famous for?
+      - Give me some information on Tangail
+      - Tell me something about Tangail city
+      - Tangail er jonno kothin?
+      - Tangail niye kotha bolben?
+      - tangail city
+      - About Tangail
+      - what is tangail?
+      - Details about Tangail please
+      - Tangail information
+      - Tell me more about Tangail
+      - I want to know about Tangail
+      - Anything on Tangail?
+      - কিছু জানতে চাই টাঙ্গাইল সম্পর্কে
+  - intent: ask_putin_opinion
+    examples: |-
+      - What do you think about Putin?
+      - Tell me about Putin.
+      - What's your opinion on Putin?
+      - How do you feel about Putin?
+      - Your thoughts on Putin?
+      - What is your take on Putin?
+      - putin?
+      - putin is a good man?
+      - wat do u think about putin?
+      - Tell me about putin please
+      - Your view on Vladimir Putin?
+      - What about Putin?
+      - what do you think of Putin's actions?
+      - Is Putin a good man?
+  - intent: ask_ottoman_empire_duration
+    examples: |-
+      - How long did the Ottoman Empire last?
+      - What was the lifespan of the Ottoman Empire?
+      - For how many years did the Ottoman Empire exist?
+      - How long was the Ottoman Empire around?
+      - What's the duration of the Ottoman Empire?
+      - How many years did the Ottoman Empire rule?
+      - Tell me about the time period of the Ottoman Empire
+      - The ottoman empire's time period?
+      - How long did the Ottoman Empire reign?
+      - how long did the ottoman empire last for?
+      - what is the time span of the ottoman empire?
+  - intent: ask_ottoman_empire_territory
+    examples: |-
+      - Where was the Ottoman Empire located?
+      - What areas did the Ottoman Empire control?
+      - What territory did the Ottoman Empire cover?
+      - Which regions were part of the Ottoman Empire?
+      - Where did the Ottoman Empire span?
+      - What was the geographical extent of the Ottoman Empire?
+      - Can you tell me about the ottoman empire's location?
+      - Where did the Ottoman Empire exist?
+      - ottoman empire location?
+      - what land did the ottoman empire control?
+      - the ottoman empire's regions?
+  - intent: ask_ottoman_empire_founder
+    examples: |-
+      - Who founded the Ottoman Empire?
+      - Who started the Ottoman Empire?
+      - Who was the founder of the Ottoman Empire?
+      - Who began the Ottoman Empire?
+      - Tell me about the founder of the Ottoman Empire
+      - Who is the founder of the ottoman empire?
+      - Who established the Ottoman Empire?
+      - Who was the first leader of the Ottoman Empire?
+      - The founder of the Ottoman empire?
+      - Who started the ottoman empire?
+  - intent: ask_ottoman_empire_characteristics
+    examples: |-
+      - What was the Ottoman Empire like?
+      - Describe the Ottoman Empire.
+      - Tell me about the Ottoman Empire.
+      - Give me information on the Ottoman Empire.
+      - What are the characteristics of the Ottoman Empire?
+      - What kind of empire was the Ottoman Empire?
+      - Describe the Ottoman Empire's characteristics.
+      - Can you tell me about the ottoman empire?
+      - Tell me the characteristics of the ottoman empire
+      - What was special about the Ottoman Empire?
+  - intent: bup_dept_count
+    examples: |-
+      - How many departments are there in BUP?
+      - What's the number of departments at BUP?
+      - Number of departments in BUP?
+      - How many dept are in BUP?
+      - BUP er koyti department ache?
+      - Kotiti department ase BUP e?
+      - BUP e koyta department?
+      - bup e koita department?
+      - How many department in BUP?
+      - Tell me the number of departments at BUP
+      - Can you tell me the number of departments in BUP?
+      - Department er sankhya ki BUP e?

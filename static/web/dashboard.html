@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetBot - AI Assistant Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #4361ee;
+      --primary-light: #e0e7ff;
+      --secondary: #3f37c9;
+      --dark: #1f2937;
+      --light: #f9fafb;
+      --gray: #e5e7eb;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background-color: #f3f4f6;
+      color: var(--dark);
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      margin-bottom: 1.5rem;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--gray);
+    }
+
+    .card-header h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--dark);
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .stat-card {
+      background: white;
+      border-radius: 8px;
+      padding: 1.25rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .stat-card h4 {
+      font-size: 0.875rem;
+      color: #6b7280;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+    }
+
+    .stat-card p {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+
+    .stat-card .icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+    }
+
+    .stat-card .icon.users {
+      background-color: rgba(16, 185, 129, 0.1);
+      color: var(--success);
+    }
+
+    .stat-card .icon.messages {
+      background-color: rgba(99, 102, 241, 0.1);
+      color: var(--primary);
+    }
+
+    .stat-card .icon.questions {
+      background-color: rgba(245, 158, 11, 0.1);
+      color: var(--warning);
+    }
+
+    .stat-card .icon.errors {
+      background-color: rgba(239, 68, 68, 0.1);
+      color: var(--danger);
+    }
+
+    .activity-log {
+      margin-top: 1.5rem;
+    }
+
+    .activity-item {
+      display: flex;
+      align-items: center;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--gray);
+    }
+
+    .activity-item:last-child {
+      border-bottom: none;
+    }
+
+    .activity-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: var(--primary-light);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 1rem;
+      flex-shrink: 0;
+    }
+
+    .activity-content {
+      flex-grow: 1;
+    }
+
+    .activity-time {
+      font-size: 0.75rem;
+      color: #6b7280;
+      margin-top: 0.25rem;
+    }
+
+    @media (max-width: 768px) {
+      .dashboard-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      body {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="card-header">
+      <h3>Overview</h3>
+      <div class="card-actions">
+        <button id="refresh-btn" class="refresh-btn">
+          <i class="fas fa-sync-alt"></i> Refresh
+        </button>
+      </div>
+    </div>
+    <div class="dashboard-grid">
+      <div class="stat-card">
+        <div class="icon users">
+          <i class="fas fa-users"></i>
+        </div>
+        <h4>Active Users</h4>
+        <p id="active-users">1,245</p>
+      </div>
+      <div class="stat-card">
+        <div class="icon messages">
+          <i class="fas fa-comments"></i>
+        </div>
+        <h4>Messages Today</h4>
+        <p id="messages-today">342</p>
+      </div>
+      <div class="stat-card">
+        <div class="icon questions">
+          <i class="fas fa-question"></i>
+        </div>
+        <h4>New Questions</h4>
+        <p id="new-questions">28</p>
+      </div>
+      <div class="stat-card">
+        <div class="icon errors">
+          <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <h4>Errors</h4>
+        <p id="error-count">3</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h3>Recent Activity</h3>
+    </div>
+    <div class="activity-log" id="activity-log">
+      <div class="activity-item">
+        <div class="activity-icon">
+          <i class="fas fa-robot"></i>
+        </div>
+        <div class="activity-content">
+          <p>Bot performance is stable with 98.7% accuracy rate</p>
+          <div class="activity-time">Just now</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-icon">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <div class="activity-content">
+          <p>System update completed successfully</p>
+          <div class="activity-time">15 minutes ago</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-icon">
+          <i class="fas fa-exclamation-circle"></i>
+        </div>
+        <div class="activity-content">
+          <p>Resolved 2 error cases in conversation flow</p>
+          <div class="activity-time">1 hour ago</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+
+            // const API_BASE_URL = "http://163.47.144.69:8080";
+                  const API_BASE_URL = "http://127.0.0.1:8080";
+      // DOM Elements
+      const refreshBtn = document.getElementById('refresh-btn');
+      const activeUsersEl = document.getElementById('active-users');
+      const messagesTodayEl = document.getElementById('messages-today');
+      const newQuestionsEl = document.getElementById('new-questions');
+      const errorCountEl = document.getElementById('error-count');
+      const activityLogEl = document.getElementById('activity-log');
+
+      // Sample data (in a real app, this would come from an API)
+      const dashboardData = {
+        activeUsers: 1245,
+        messagesToday: 342,
+        newQuestions: 28,
+        errorCount: 3,
+        activities: [
+          {
+            icon: 'robot',
+            message: 'Bot performance is stable with 98.7% accuracy rate',
+            time: 'Just now'
+          },
+          {
+            icon: 'bolt',
+            message: 'System update completed successfully',
+            time: '15 minutes ago'
+          },
+          {
+            icon: 'exclamation-circle',
+            message: 'Resolved 2 error cases in conversation flow',
+            time: '1 hour ago'
+          }
+        ]
+      };
+
+      // Format numbers with commas
+      function formatNumber(num) {
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+      }
+
+      // Update dashboard stats
+      function updateStats() {
+        activeUsersEl.textContent = formatNumber(dashboardData.activeUsers);
+        messagesTodayEl.textContent = formatNumber(dashboardData.messagesToday);
+        newQuestionsEl.textContent = formatNumber(dashboardData.newQuestions);
+        errorCountEl.textContent = formatNumber(dashboardData.errorCount);
+      }
+
+      // Render activity log
+      function renderActivities() {
+        activityLogEl.innerHTML = dashboardData.activities.map(activity => `
+          <div class="activity-item">
+            <div class="activity-icon">
+              <i class="fas fa-${activity.icon}"></i>
+            </div>
+            <div class="activity-content">
+              <p>${activity.message}</p>
+              <div class="activity-time">${activity.time}</div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Simulate data refresh
+      function refreshData() {
+        refreshBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Refreshing...';
+        
+        // Simulate API call delay
+        setTimeout(() => {
+          // In a real app, you would fetch new data here
+          dashboardData.activeUsers += Math.floor(Math.random() * 10) - 3;
+          dashboardData.messagesToday += Math.floor(Math.random() * 20);
+          dashboardData.newQuestions += Math.floor(Math.random() * 5);
+          dashboardData.errorCount = Math.max(0, dashboardData.errorCount + Math.floor(Math.random() * 3) - 1);
+          
+          // Add new activity
+          dashboardData.activities.unshift({
+            icon: 'sync',
+            message: 'Dashboard data refreshed',
+            time: 'Just now'
+          });
+          
+          // Keep only last 5 activities
+          if (dashboardData.activities.length > 5) {
+            dashboardData.activities.pop();
+          }
+          
+          updateStats();
+          renderActivities();
+          refreshBtn.innerHTML = '<i class="fas fa-sync-alt"></i> Refresh';
+          
+          // Show notification
+          showNotification('Data refreshed successfully');
+        }, 1500);
+      }
+
+      // Show notification
+      function showNotification(message) {
+        const notification = document.createElement('div');
+        notification.className = 'notification';
+        notification.innerHTML = `
+          <div class="notification-content">
+            <i class="fas fa-check-circle"></i>
+            <span>${message}</span>
+          </div>
+        `;
+        
+        document.body.appendChild(notification);
+        
+        setTimeout(() => {
+          notification.classList.add('show');
+        }, 10);
+        
+        setTimeout(() => {
+          notification.classList.remove('show');
+          setTimeout(() => {
+            notification.remove();
+          }, 300);
+        }, 3000);
+      }
+
+      // Add notification styles dynamically
+      const notificationStyles = document.createElement('style');
+      notificationStyles.textContent = `
+        .notification {
+          position: fixed;
+          bottom: 20px;
+          right: 20px;
+          background: var(--success);
+          color: white;
+          padding: 12px 20px;
+          border-radius: 8px;
+          box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+          transform: translateY(100px);
+          opacity: 0;
+          transition: all 0.3s ease;
+          z-index: 1000;
+        }
+        
+        .notification.show {
+          transform: translateY(0);
+          opacity: 1;
+        }
+        
+        .notification-content {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+        }
+        
+        .notification i {
+          font-size: 1.2rem;
+        }
+      `;
+      document.head.appendChild(notificationStyles);
+
+      // Event listeners
+      refreshBtn.addEventListener('click', refreshData);
+
+      // Initial render
+      updateStats();
+      renderActivities();
+    });
+  </script>
+</body>
+</html>

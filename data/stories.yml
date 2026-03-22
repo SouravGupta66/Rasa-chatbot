@@ -1,0 +1,708 @@
+version: '3.1'
+stories:
+  - story: greet user
+    steps:
+      - intent: greet
+      - action: utter_greet
+  - story: say goodbye
+    steps:
+      - intent: bye
+      - action: utter_bye
+  - story: story_ask_boat_ride_location
+    steps:
+      - intent: ask_boat_ride_location
+      - action: utter_ask_boat_ride_location
+  - story: story_ask_boat_ride_type
+    steps:
+      - intent: ask_boat_ride_type
+      - action: utter_ask_boat_ride_type
+  - story: story_ask_boat_ride_river
+    steps:
+      - intent: ask_boat_ride_river
+      - action: utter_ask_boat_ride_river
+  - story: story_ask_boats
+    steps:
+      - intent: ask_boats
+      - action: utter_ask_boats
+  - story: story_ask_vendors
+    steps:
+      - intent: ask_vendors
+      - action: utter_ask_vendors
+  - story: story_ask_ferries
+    steps:
+      - intent: ask_ferries
+      - action: utter_ask_ferries
+  - story: User requests and views the river port video
+    steps:
+      - intent: request_video
+      - action: utter_request_video
+  - story: story_ask_ahsan_manzil
+    steps:
+      - intent: ask_ahsan_manzil
+      - action: utter_ask_ahsan_manzil
+  - story: Visiting Dhaka University
+    steps:
+      - intent: ask_dhaka_university_places
+      - action: utter_ask_dhaka_university_places
+  - story: Learning about Curzon Hall
+    steps:
+      - intent: ask_curzon_hall
+      - action: utter_ask_curzon_hall
+  - story: User asks about architectural style
+    steps:
+      - intent: ask_architectural_style
+      - action: utter_ask_architectural_style
+  - story: Ask building history
+    steps:
+      - intent: ask_building_history
+      - action: utter_ask_building_history
+  - story: Ask building use before 1911
+    steps:
+      - intent: ask_building_use_before_1911
+      - action: utter_ask_building_use_before_1911
+  - story: Ask building use after 1921
+    steps:
+      - intent: ask_building_use_after_1921
+      - action: utter_ask_building_use_after_1921
+  - story: user asks if it's a tourist attraction
+    steps:
+      - intent: ask_tourist_attraction
+      - action: utter_ask_tourist_attraction
+  - story: Get directions to Sadarghat
+    steps:
+      - intent: ask_sadarghat_directions
+      - action: utter_ask_sadarghat_directions
+  - story: Ask about port location
+    steps:
+      - intent: ask_port_location
+      - action: utter_ask_port_location
+  - story: Ask about port size
+    steps:
+      - intent: ask_port_size
+      - action: utter_ask_port_size
+  - story: story_ask_market_type
+    steps:
+      - intent: ask_market_type
+      - action: utter_ask_market_type
+  - story: story_ask_market_location
+    steps:
+      - intent: ask_market_location
+      - action: utter_ask_market_location
+  - story: story_ask_market_size
+    steps:
+      - intent: ask_market_size
+      - action: utter_ask_market_size
+  - story: Find out shop types
+    steps:
+      - intent: ask_shop_types
+      - action: utter_ask_shop_types
+  - story: Find out shop location
+    steps:
+      - intent: ask_shop_location
+      - action: utter_ask_shop_location
+  - story: SMB IPTSP inquiry
+    steps:
+      - intent: ask_smb_iptps
+      - action: utter_ask_smb_iptps
+  - story: Large Enterprise IPTSP inquiry
+    steps:
+      - intent: ask_large_enterprise_iptps
+      - action: utter_ask_large_enterprise_iptps
+  - story: Call Center IPTSP inquiry
+    steps:
+      - intent: ask_callcenter_iptps
+      - action: utter_ask_callcenter_iptps
+  - story: Remote Worker IPTSP inquiry
+    steps:
+      - intent: ask_remoteworker_iptps
+      - action: utter_ask_remoteworker_iptps
+  - story: IPTSP Reliability inquiry
+    steps:
+      - intent: ask_iptps_reliability
+      - action: utter_ask_iptps_reliability
+  - story: IPTSP Global Reach inquiry
+    steps:
+      - intent: ask_iptps_global_reach
+      - action: utter_ask_iptps_global_reach
+  - story: IPTSP Customer Support inquiry
+    steps:
+      - intent: ask_iptps_customersupport
+      - action: utter_ask_iptps_customersupport
+  - story: Security Measures Inquiry
+    steps:
+      - intent: ask_security_measures
+      - action: utter_ask_security_measures
+  - story: Compare Telephony and IPTSP
+    steps:
+      - intent: compare_telephony_IPTSP
+      - action: utter_compare_telephony_IPTSP
+  - story: Existing System Compatibility Story
+    steps:
+      - intent: existing_phone_system_compatibility
+      - action: utter_existing_phone_system_compatibility
+  - story: Signup Process Story
+    steps:
+      - intent: signup_process
+      - action: utter_signup_process
+  - story: International Calling Story
+    steps:
+      - intent: international_calling_voip
+      - action: utter_international_calling_voip
+  - story: user_asks_about_iptps_setup_fee
+    steps:
+      - intent: ask_iptps_setup_fee
+      - action: utter_ask_iptps_setup_fee
+  - story: User asks about corporate internet solutions
+    steps:
+      - intent: ask_corporate_internet_solutions
+      - action: utter_ask_corporate_internet_solutions
+  - story: User inquires about bandwidth
+    steps:
+      - intent: ask_bandwidth_options
+      - action: utter_ask_bandwidth_options
+  - story: User asks about VPN services
+    steps:
+      - intent: ask_vpn_services
+      - action: utter_ask_vpn_services
+  - story: story_ask_meaning_of_number_two
+    steps:
+      - intent: ask_meaning_of_number_two
+      - action: utter_ask_meaning_of_number_two
+  - story: Ask about data center hosting
+    steps:
+      - intent: ask_data_center_hosting
+      - action: utter_ask_data_center_hosting
+  - story: Ask about cloud services
+    steps:
+      - intent: ask_cloud_services
+      - action: utter_ask_cloud_services
+  - story: Ask about disaster recovery
+    steps:
+      - intent: ask_disaster_recovery
+      - action: utter_ask_disaster_recovery
+  - story: User asks about VoIP services
+    steps:
+      - intent: ask_voip_services
+      - action: utter_ask_voip_services
+  - story: User inquires if ADN Telecom is an IPTSP
+    steps:
+      - intent: ask_iptps_provider
+      - action: utter_ask_iptps_provider
+  - story: story_ask_cost_saving
+    steps:
+      - intent: ask_cost_saving
+      - action: utter_ask_cost_saving
+  - story: story_ask_technology
+    steps:
+      - intent: ask_technology
+      - action: utter_ask_technology
+  - story: Business Telephony Inquiry
+    steps:
+      - intent: ask_business_telephony
+      - action: utter_ask_business_telephony
+  - story: International Calling Inquiry
+    steps:
+      - intent: ask_international_calling
+      - action: utter_ask_international_calling
+  - story: SIP Trunking Inquiry
+    steps:
+      - intent: ask_sip_trunking
+      - action: utter_ask_sip_trunking
+  - story: Mobile VoIP Inquiry
+    steps:
+      - intent: ask_mobile_voip
+      - action: utter_ask_mobile_voip
+  - story: Meaning of life inquiry
+    steps:
+      - intent: ask_meaning_of_life
+      - action: utter_ask_meaning_of_life
+  - story: Purpose inquiry
+    steps:
+      - intent: ask_about_purpose
+      - action: utter_ask_about_purpose
+  - story: Creation inquiry
+    steps:
+      - intent: ask_about_creation
+      - action: utter_ask_about_creation
+  - story: Capabilities inquiry
+    steps:
+      - intent: ask_capabilities
+      - action: utter_ask_capabilities
+  - story: Limitations inquiry
+    steps:
+      - intent: ask_limitations
+      - action: utter_ask_limitations
+  - story: User asks about managed IT services
+    steps:
+      - intent: ask_managed_it_services
+      - action: utter_ask_managed_it_services
+  - story: User asks about network monitoring
+    steps:
+      - intent: ask_network_monitoring
+      - action: utter_ask_network_monitoring
+  - story: user asks for ADN Telecom overview
+    steps:
+      - intent: ask_adn_telecom_overview
+      - action: utter_ask_adn_telecom_overview
+  - story: user asks about firewall security
+    steps:
+      - intent: ask_firewall_security
+      - action: utter_ask_firewall_security
+  - story: user_asks_about_cloud_services
+    steps:
+      - intent: ask_cloud_services
+      - action: utter_ask_cloud_services
+  - story: Story_ask_business_types
+    steps:
+      - intent: ask_business_types
+      - action: utter_ask_business_types
+  - story: user asks for IPTSP definition
+    steps:
+      - intent: define_iptsp
+      - action: utter_define_iptsp
+  - story: user asks about IPTSP services
+    steps:
+      - intent: ask_ipt_services
+      - action: utter_ask_ipt_services
+  - story: user inquires about IPTSP cost-effectiveness
+    steps:
+      - intent: ask_ipt_cost_effectiveness
+      - action: utter_ask_ipt_cost_effectiveness
+  - story: user wants to know who uses IPTSP
+    steps:
+      - intent: ask_ipt_target_users
+      - action: utter_ask_ipt_target_users
+  - story: user asks about communication methods of IPTSP
+    steps:
+      - intent: ask_ipt_communication_methods
+      - action: utter_ask_ipt_communication_methods
+  - story: user_asks_about_number_two
+    steps:
+      - intent: ask_meaning_of_number_two
+      - action: utter_ask_meaning_of_number_two
+  - story: Cost effective calling
+    steps:
+      - intent: ask_cost_effectiveness
+      - action: utter_ask_cost_effectiveness
+  - story: High quality calls
+    steps:
+      - intent: ask_call_quality
+      - action: utter_ask_call_quality
+  - story: Scale and flexibility inquiry
+    steps:
+      - intent: ask_scalability
+      - action: utter_ask_scalability
+      - intent: ask_flexibility
+      - action: utter_ask_flexibility
+  - story: Multi-location and extension needs
+    steps:
+      - intent: ask_multi_location
+      - action: utter_ask_multi_location
+      - intent: ask_multiple_extensions
+      - action: utter_ask_multiple_extensions
+  - story: User asks about unified communications
+    steps:
+      - intent: ask_unified_communications
+      - action: utter_ask_unified_communications
+  - story: story_ask_meaning_3
+    steps:
+      - intent: ask_meaning_3
+      - action: utter_ask_meaning_3
+  - story: Learn about company background
+    steps:
+      - intent: ask_company_background
+      - action: utter_ask_company_background
+  - story: ask_ipt_services_story
+    steps:
+      - intent: ask_ipt_services
+      - action: utter_ask_ipt_services
+  - story: user asks about SIP trunking
+    steps:
+      - intent: ask_sip_trunking
+      - action: utter_ask_sip_trunking
+  - story: user asks about hosted PBX
+    steps:
+      - intent: ask_hosted_pbx
+      - action: utter_ask_hosted_pbx
+  - story: user asks about VoIP gateway
+    steps:
+      - intent: ask_voip_gateway
+      - action: utter_ask_voip_gateway
+  - story: user asks about call management
+    steps:
+      - intent: ask_call_management
+      - action: utter_ask_call_management
+  - story: User asks about video conferencing
+    steps:
+      - intent: ask_video_conferencing
+      - action: utter_ask_video_conferencing
+  - story: user asks who uses iptp
+    steps:
+      - intent: ask_iptp_users
+      - action: utter_ask_iptp_users
+  - story: Ask company name and get response
+    steps:
+      - intent: ask_company_name
+      - action: utter_ask_company_name
+  - story: Ask company industry and get response
+    steps:
+      - intent: ask_company_industry
+      - action: utter_ask_company_industry
+  - story: ask_headquarters_location_story
+    steps:
+      - intent: ask_headquarters_location
+      - action: utter_ask_headquarters_location
+  - story: Find founding year
+    steps:
+      - intent: ask_year_founded
+      - action: utter_ask_year_founded
+  - story: ask_website_story
+    steps:
+      - intent: ask_website
+      - action: utter_ask_website
+  - story: ask_services_story
+    steps:
+      - intent: ask_services
+      - action: utter_ask_services
+  - story: ask_location_story
+    steps:
+      - intent: ask_location
+      - action: utter_ask_location
+  - story: user_asks_about_services
+    steps:
+      - intent: ask_services_offered
+      - action: utter_ask_services_offered
+  - story: User asks about internet services
+    steps:
+      - intent: ask_internet_services
+      - action: utter_ask_internet_services
+  - story: User asks about broadband services
+    steps:
+      - intent: ask_broadband_services
+      - action: utter_ask_broadband_services
+  - story: User asks about fiber optic connections
+    steps:
+      - intent: ask_fiber_optic_connections
+      - action: utter_ask_fiber_optic_connections
+  - story: Ask about number of divisions
+    steps:
+      - intent: ask_number_divisions
+      - action: utter_ask_number_divisions
+  - story: Ask about number of districts
+    steps:
+      - intent: ask_number_districts
+      - action: utter_ask_number_districts
+  - story: Ask about population
+    steps:
+      - intent: ask_population
+      - action: utter_ask_population
+  - story: Ask about national fish
+    steps:
+      - intent: ask_national_fish
+      - action: utter_ask_national_fish
+  - story: Ask about capital
+    steps:
+      - intent: ask_capital
+      - action: utter_ask_capital
+  - story: Ask about official language
+    steps:
+      - intent: ask_official_language
+      - action: utter_ask_official_language
+  - story: Ask about currency
+    steps:
+      - intent: ask_currency
+      - action: utter_ask_currency
+  - story: Ask about national flower
+    steps:
+      - intent: ask_national_flower
+      - action: utter_ask_national_flower
+  - story: Ask about national animal
+    steps:
+      - intent: ask_national_animal
+      - action: utter_ask_national_animal
+  - story: Ask about national bird
+    steps:
+      - intent: ask_national_bird
+      - action: utter_ask_national_bird
+  - story: Ask major cities story
+    steps:
+      - intent: ask_major_cities
+      - action: utter_ask_major_cities
+  - story: story_ask_religion_distribution
+    steps:
+      - intent: ask_religion_distribution
+      - action: utter_ask_religion_distribution
+  - story: ask_islamabad_info_story
+    steps:
+      - intent: ask_islamabad_info
+      - action: utter_ask_islamabad_info
+  - story: Ask capital of Muzaffarabad
+    steps:
+      - intent: ask_capital
+      - action: utter_ask_capital
+  - story: Ask about Muzaffarabad's economy
+    steps:
+      - intent: ask_economy
+      - action: utter_ask_economy
+  - story: Ask about capital
+    steps:
+      - intent: ask_capital
+      - action: utter_ask_capital
+  - story: Ask about official language
+    steps:
+      - intent: ask_official_language
+      - action: utter_ask_official_language
+  - story: Ask about government type
+    steps:
+      - intent: ask_government_type
+      - action: utter_ask_government_type
+  - story: Ask about currency
+    steps:
+      - intent: ask_currency
+      - action: utter_ask_currency
+  - story: Ask about calling code
+    steps:
+      - intent: ask_calling_code
+      - action: utter_ask_calling_code
+  - story: Ask about internet TLD
+    steps:
+      - intent: ask_internet_tld
+      - action: utter_ask_internet_tld
+  - story: Getting Independence Date
+    steps:
+      - intent: ask_independence_date
+      - action: utter_ask_independence_date
+  - story: Ask location of South Asia
+    steps:
+      - intent: ask_location
+      - action: utter_ask_location
+  - story: Ask about South Asia's borders
+    steps:
+      - intent: ask_borders
+      - action: utter_ask_borders
+  - story: user asks about country area
+    steps:
+      - intent: ask_area
+      - action: utter_ask_area
+  - story: ask_major_rivers_story
+    steps:
+      - intent: ask_major_rivers
+      - action: utter_ask_major_rivers
+  - story: List mountain ranges story
+    steps:
+      - intent: list_mountain_ranges
+      - action: utter_list_mountain_ranges
+  - story: Ask and answer the highest peak
+    steps:
+      - intent: ask_highest_peak
+      - action: utter_ask_highest_peak
+  - story: story_ask_population_rank
+    steps:
+      - intent: ask_population_rank
+      - action: utter_ask_population_rank
+  - story: ask_population_story
+    steps:
+      - intent: ask_population
+      - action: utter_ask_population
+  - story: Story of asking for the fifth most populous country
+    steps:
+      - intent: ask_fifth_most_populous_country
+      - action: utter_ask_fifth_most_populous_country
+  - story: story_ask_democracy_introduction
+    steps:
+      - intent: ask_democracy_introduction
+      - action: utter_ask_democracy_introduction
+  - story: story_ask_democracy_suspension
+    steps:
+      - intent: ask_democracy_suspension
+      - action: utter_ask_democracy_suspension
+  - story: user asks about the outcome of the Nepalese Civil War
+    steps:
+      - intent: ask_nepalese_civil_war_outcome
+      - action: utter_ask_nepalese_civil_war_outcome
+  - story: user asks about the end of Nepal's monarchy
+    steps:
+      - intent: ask_nepalese_monarchy_end
+      - action: utter_ask_nepalese_monarchy_end
+  - story: Nepal political system inquiry
+    steps:
+      - intent: ask_nepali_political_system
+      - action: utter_ask_nepali_political_system
+  - story: Number of provinces inquiry
+    steps:
+      - intent: ask_number_of_provinces
+      - action: utter_ask_number_of_provinces
+  - story: Constitution adoption year inquiry
+    steps:
+      - intent: ask_nepali_constitution_adoption_year
+      - action: utter_ask_nepali_constitution_adoption_year
+  - story: Ask UN admission year
+    steps:
+      - intent: ask_un_admission_year
+      - action: utter_ask_un_admission_year
+  - story: Ask India treaty year
+    steps:
+      - intent: ask_india_treaty_year
+      - action: utter_ask_india_treaty_year
+  - story: Ask China treaty year
+    steps:
+      - intent: ask_china_treaty_year
+      - action: utter_ask_china_treaty_year
+  - story: Ask about SAARC headquarters location
+    steps:
+      - intent: ask_saarc_headquarters
+      - action: utter_ask_saarc_headquarters
+  - story: Inquire about Nepal's international affiliations
+    steps:
+      - intent: ask_nepal_alignments
+      - action: utter_ask_nepal_alignments
+  - story: Check Nepal's SAARC membership
+    steps:
+      - intent: ask_saarc_membership
+      - action: utter_ask_saarc_membership
+  - story: story_ask_location
+    steps:
+      - intent: ask_location
+      - action: utter_ask_location
+  - story: story_ask_neighboring_countries
+    steps:
+      - intent: ask_neighboring_countries
+      - action: utter_ask_neighboring_countries
+  - story: user asks about Nepali geography
+    steps:
+      - intent: ask_nepali_geography
+      - action: utter_ask_nepali_geography
+  - story: user asks about highest mountains in Nepal
+    steps:
+      - intent: ask_highest_mountains_nepal
+      - action: utter_ask_highest_mountains_nepal
+  - story: user asks about Mount Everest's location
+    steps:
+      - intent: ask_mount_everest_location
+      - action: utter_ask_mount_everest_location
+  - story: story_ask_capital
+    steps:
+      - intent: ask_capital
+      - action: utter_ask_capital
+  - story: story_ask_largest_city
+    steps:
+      - intent: ask_largest_city
+      - action: utter_ask_largest_city
+  - story: story_ask_official_language
+    steps:
+      - intent: ask_official_language
+      - action: utter_ask_official_language
+  - story: story_ask_origin_name_nepal
+    steps:
+      - intent: ask_origin_name_nepal
+      - action: utter_ask_origin_name_nepal
+  - story: story_ask_buddha_birthplace
+    steps:
+      - intent: ask_buddha_birthplace
+      - action: utter_ask_buddha_birthplace
+  - story: story_ask_predominant_religion
+    steps:
+      - intent: ask_predominant_religion
+      - action: utter_ask_predominant_religion
+  - story: user asks about Nepal Tibet relation
+    steps:
+      - intent: ask_nepali_tibet_relation
+      - action: utter_ask_nepali_tibet_relation
+  - story: user asks about Kathmandu Valley's culture
+    steps:
+      - intent: ask_kathmandu_valley_culture
+      - action: utter_ask_kathmandu_valley_culture
+  - story: user asks about Newar Confederacy
+    steps:
+      - intent: ask_newar_confederacy
+      - action: utter_ask_newar_confederacy
+  - story: story_ask_silk_road_dominance
+    steps:
+      - intent: ask_silk_road_dominance
+      - action: utter_ask_silk_road_dominance
+  - story: user asks about art and architecture
+    steps:
+      - intent: ask_art_architecture
+      - action: utter_ask_art_architecture
+  - story: Nepal unification and ruling dynasty
+    steps:
+      - intent: ask_nepali_unification
+      - action: utter_ask_nepali_unification
+      - intent: ask_nepali_ruling_dynasty
+      - action: utter_ask_nepali_ruling_dynasty
+  - story: British alliance
+    steps:
+      - intent: ask_british_alliance
+      - action: utter_ask_british_alliance
+  - story: User asks about colonization and geopolitical role
+    steps:
+      - intent: ask_colonization_status
+      - action: utter_ask_colonization_status
+      - intent: ask_geopolitical_role
+      - action: utter_ask_geopolitical_role
+  - story: user asks about Poland invasion
+    steps:
+      - intent: ask_poland_invasion
+      - action: utter_ask_poland_invasion
+  - story: User asks about Holocaust involvement
+    steps:
+      - intent: ask_holocaust_involvement
+      - action: utter_ask_holocaust_involvement
+  - story: User asks about Holocaust victims
+    steps:
+      - intent: ask_holocaust_victims
+      - action: utter_ask_holocaust_victims
+  - story: User asks about war involvement
+    steps:
+      - intent: ask_war_involvement
+      - action: utter_ask_war_involvement
+  - story: Learn about ADN
+    steps:
+      - intent: ask_about_adn
+      - action: utter_ask_about_adn
+  - story: Learn about ADN Telecom
+    steps:
+      - intent: ask_adn_telecom_background
+      - action: utter_ask_adn_telecom_background
+      - intent: ask_adn_telecom_services
+      - action: utter_ask_adn_telecom_services
+  - story: Inquire about Internet and Data Center
+    steps:
+      - intent: ask_internet_services
+      - action: utter_ask_internet_services
+      - intent: ask_data_center_solutions
+      - action: utter_ask_data_center_solutions
+  - story: Explore IP Telephony and Managed IT
+    steps:
+      - intent: ask_ip_telephony_services
+      - action: utter_ask_ip_telephony_services
+      - intent: ask_managed_it_services
+      - action: utter_ask_managed_it_services
+  - story: Open account story
+    steps:
+      - intent: ask_account_opening
+      - action: utter_ask_account_opening
+  - story: ask_rimons_hometown_story
+    steps:
+      - intent: ask_rimons_hometown
+      - action: utter_ask_rimons_hometown
+  - story: Learn about Tangail
+    steps:
+      - intent: ask_about_tangail
+      - action: utter_ask_about_tangail
+  - story: story_ask_putin_opinion
+    steps:
+      - intent: ask_putin_opinion
+      - action: utter_ask_putin_opinion
+  - story: story_about_ottoman_empire
+    steps:
+      - intent: ask_ottoman_empire_duration
+      - action: utter_ask_ottoman_empire_duration
+      - intent: ask_ottoman_empire_territory
+      - action: utter_ask_ottoman_empire_territory
+      - intent: ask_ottoman_empire_founder
+      - action: utter_ask_ottoman_empire_founder
+  - story: story_bup_dept_count
+    steps:
+      - intent: bup_dept_count
+      - action: utter_bup_dept_count

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Knowledge Base Editor</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f7fa;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eaecef;
+        }
+        
+        .controls {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        
+        .btn {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.2s;
+            margin-left: 5px;
+        }
+        
+        .btn-save {
+            background: #10b981;
+            color: white;
+        }
+        
+        .btn-save:hover {
+            background: #0d9f6e;
+        }
+        
+        .btn-edit {
+            background: #3b82f6;
+            color: white;
+        }
+        
+        .btn-edit:hover {
+            background: #2563eb;
+        }
+        
+        .btn-cancel {
+            background: #ef4444;
+            color: white;
+        }
+        
+        .btn-cancel:hover {
+            background: #dc2626;
+        }
+        
+        .intent-container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+            overflow: hidden;
+        }
+        
+        .intent-header {
+            background: #4361ee;
+            color: white;
+            padding: 15px 20px;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .intent-number {
+            background: white;
+            color: #4361ee;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            margin-right: 10px;
+        }
+        
+        .intent-name {
+            font-size: 1.2rem;
+            flex-grow: 1;
+        }
+        
+        .intent-actions {
+            display: flex;
+        }
+        
+        .intent-examples {
+            padding: 15px 20px;
+            border-bottom: 1px solid #eaecef;
+        }
+        
+        .example-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #4361ee;
+            display: flex;
+            align-items: center;
+        }
+        
+        .example-title i {
+            margin-right: 8px;
+        }
+        
+        .example-list {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .example-list li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            border-bottom: 1px dashed #eaecef;
+        }
+        
+        .example-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .example-list li:before {
+            content: "•";
+            color: #4361ee;
+            position: absolute;
+            left: 10px;
+        }
+        
+        .response {
+            padding: 15px 20px;
+            background: #f8f9fa;
+            position: relative;
+        }
+        
+        .response-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #10b981;
+            display: flex;
+            align-items: center;
+        }
+        
+        .response-title i {
+            margin-right: 8px;
+        }
+        
+        .response-text {
+            padding-left: 20px;
+        }
+        
+        textarea, input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            margin-bottom: 5px;
+            resize: vertical;
+        }
+        
+        .edit-mode .display-text {
+            display: none;
+        }
+        
+        .edit-mode .edit-text {
+            display: block;
+        }
+        
+        .display-text {
+            display: block;
+        }
+        
+        .edit-text {
+            display: none;
+        }
+        
+        .add-example {
+            color: #4361ee;
+            cursor: pointer;
+            font-size: 0.9rem;
+            margin-top: 5px;
+            display: inline-block;
+        }
+        
+        .add-example i {
+            margin-right: 5px;
+        }
+        
+        .save-section {
+            text-align: right;
+            padding: 10px 20px;
+            background: #f8f9fa;
+            border-top: 1px solid #eaecef;
+            display: none;
+        }
+        
+        .edit-mode .save-section {
+            display: block;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <h1>Chatbot Knowledge Base Editor</h1>
+    
+    <div class="controls">
+        <button id="edit-all" class="btn btn-edit">
+            <i class="fas fa-edit"></i> Edit All
+        </button>
+        <button id="save-all" class="btn btn-save" style="display: none;">
+            <i class="fas fa-save"></i> Save All Changes
+        </button>
+        <button id="send-to-train" class="btn btn-save">
+            <i class="fas fa-save"></i> Send For Trainning
+        </button>
+    </div>
+    
+    <!-- Intent 1 -->
+     <div class="intents-container" id="intents-container"> 
+        <div class="intent-container" data-intent-id="1">
+            <div class="intent-header">
+                <span class="intent-number">1</span>
+                <div class="intent-name display-text">account_access</div>
+                <input type="text" class="intent-name edit-text" value="account_access">
+                <div class="intent-actions">
+                    <button class="btn btn-edit edit-intent">
+                        <i class="fas fa-edit"></i> Edit
+                    </button>
+                </div>
+            </div>
+            <div class="intent-examples">
+                <div class="example-title">
+                    <i class="fas fa-question-circle"></i> User Question
+                </div>
+                <ul class="example-list">
+                    <li>
+                        <span class="display-text">How do I login to my account?</span>
+                        <textarea class="edit-text">How do I login to my account?</textarea>
+                    </li>
+                    <li>
+                        <span class="display-text">I can't access my account</span>
+                        <textarea class="edit-text">I can't access my account</textarea>
+                    </li>
+                    <li>
+                        <span class="display-text">What's my username?</span>
+                        <textarea class="edit-text">What's my username?</textarea>
+                    </li>
+                    <li>
+                        <span class="display-text">Help me log in</span>
+                        <textarea class="edit-text">Help me log in</textarea>
+                    </li>
+                </ul>
+                <span class="add-example">
+                    <i class="fas fa-plus"></i> Add another example
+                </span>
+            </div>
+            <div class="response">
+                <div class="response-title">
+                    <i class="fas fa-comment-dots"></i> Bot Response
+                </div>
+                <div class="response-text">
+                    <span class="display-text">You can login using your email and password. If you've forgotten your password, click 'Forgot Password' on the login page to reset it.</span>
+                    <textarea class="edit-text">You can login using your email and password. If you've forgotten your password, click 'Forgot Password' on the login page to reset it.</textarea>
+                </div>
+            </div>
+            <div class="save-section">
+                <button class="btn btn-save save-intent">
+                    <i class="fas fa-save"></i> Save Changes
+                </button>
+                <button class="btn btn-cancel cancel-intent">
+                    <i class="fas fa-times"></i> Cancel
+                </button>
+            </div>
+        </div>
+    
+    </div>
+    
+    <script>
+document.addEventListener('DOMContentLoaded', function () {
+    const API_BASE_URL = "http://localhost:8080"; // replace with your backend
+          // const API_BASE_URL = "http://163.47.144.69:8080";
+
+    window.addEventListener('load', function () {
+        loadIntents();
+    });
+
+    const container = document.getElementById("intents-container");
+    const sendToTrain = document.getElementById('send-to-train');
+    const editAllBtn = document.getElementById('edit-all');
+    const saveAllBtn = document.getElementById('save-all');
+
+    // ---------------- Load Intents ----------------
+    async function loadIntents() {
+        try {
+            const responseNlu = await fetch(`${API_BASE_URL}/nlu`);
+            const responseDomain = await fetch(`${API_BASE_URL}/domain`);
+
+            if (!responseNlu.ok) throw new Error("Failed to fetch NLU data");
+
+            const dataNlu = await responseNlu.json();
+            const dataDomain = await responseDomain.json();
+
+            container.innerHTML = ""; // clear previous
+
+            dataNlu.forEach((intentData, index) => {
+                const intentDiv = document.createElement("div");
+                intentDiv.classList.add("intent-container");
+                intentDiv.dataset.intentId = index + 1;
+
+                const intentName = intentData.name || `Intent ${index + 1}`;
+                const responseTitle = 'utter_' + intentName;
+                let rasaResponse = "";
+
+                Object.keys(dataDomain).forEach(response => {
+                    if (response === responseTitle) {
+                        rasaResponse = dataDomain[response][0].text;
+                    }
+                });
+
+                const examples = Array.isArray(intentData.examples) ? intentData.examples : [];
+                intentDiv.innerHTML = `
+                    <div class="intent-header">
+                      <span class="intent-number">${index + 1}</span>
+                      <div class="intent-name display-text">${intentName}</div>
+                      <input type="text" class="intent-name edit-text" value="${intentName}">
+                      <div class="intent-actions">
+                        <button class="btn btn-edit edit-intent">
+                          <i class="fas fa-edit"></i> Edit
+                        </button>
+                      </div>
+                    </div>
+                    <div class="intent-examples">
+                      <div class="example-title">
+                        <i class="fas fa-question-circle"></i> User Question
+                      </div>
+                      <ul class="example-list">
+                        ${examples.map(example => `
+                          <li>
+                            <span class="display-text">${example}</span>
+                            <textarea class="edit-text">${example}</textarea>
+                          </li>
+                        `).join("")}
+                      </ul>
+                      <span class="add-example">
+                        <i class="fas fa-plus"></i> Add another example
+                      </span>
+                    </div>
+                    <div class="response">
+                      <div class="response-title">
+                        <i class="fas fa-comment-dots"></i> Bot Response
+                      </div>
+                      <div class="response-text">
+                        <span class="display-text">${rasaResponse}</span>
+                        <textarea class="edit-text">${rasaResponse}</textarea>
+                      </div>
+                    </div>
+                    <div class="save-section">
+                      <button class="btn btn-save save-intent">
+                        <i class="fas fa-save"></i> Save Changes
+                      </button>
+                      <button class="btn btn-cancel cancel-intent">
+                        <i class="fas fa-times"></i> Cancel
+                      </button>
+                    </div>
+                `;
+                container.appendChild(intentDiv);
+            });
+        } catch (err) {
+            console.error("Error loading intents:", err);
+        }
+    }
+
+    // ---------------- Collect Intents ----------------
+    function collectIntentsAndResponses() {
+        const intents = [];
+        const responses = {};
+
+        document.querySelectorAll(".intent-container").forEach(intentDiv => {
+            const intentName = intentDiv.querySelector(".intent-name.edit-text").value.trim();
+
+            // collect examples
+            const examples = [];
+            intentDiv.querySelectorAll(".example-list li textarea").forEach(textarea => {
+                const ex = textarea.value.trim();
+                if (ex) examples.push(ex);
+            });
+
+            intents.push({ name: intentName, examples });
+
+            const responseText = intentDiv.querySelector(".response .edit-text").value.trim();
+            if (responseText) {
+                responses[`utter_${intentName}`] = [{ text: responseText }];
+            }
+        });
+
+        return { intents, responses };
+    }
+
+    // ---------------- Save to Backend ----------------
+    async function saveIntentsAndResponses() {
+        const { intents, responses } = collectIntentsAndResponses();
+        console.log(intents, responses);
+
+        try {
+            const response = await fetch(`${API_BASE_URL}/save`, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ intents, responses })
+            });
+
+            if (!response.ok) throw new Error("Failed to save data");
+
+            const result = await response.json();
+            console.log("Save success:", result.message);
+            alert("Data saved successfully!");
+        } catch (err) {
+            console.error("Error saving data:", err);
+            alert("Failed to save data");
+        }
+    }
+
+    // ---------------- Event Delegation ----------------
+    container.addEventListener('click', function (e) {
+        const target = e.target.closest('button, span');
+        if (!target) return;
+
+        const intentContainer = target.closest('.intent-container');
+
+        if (target.classList.contains('edit-intent')) {
+            intentContainer.classList.add('edit-mode');
+            target.style.display = 'none';
+        }
+
+        if (target.classList.contains('save-intent')) {
+            saveIntentChanges(intentContainer);
+            intentContainer.classList.remove('edit-mode');
+            intentContainer.querySelector('.edit-intent').style.display = 'inline-block';
+        }
+
+        if (target.classList.contains('cancel-intent')) {
+            intentContainer.classList.remove('edit-mode');
+            intentContainer.querySelector('.edit-intent').style.display = 'inline-block';
+        }
+
+        if (target.classList.contains('add-example')) {
+            const exampleList = intentContainer.querySelector('.example-list');
+            const newItem = document.createElement('li');
+            newItem.innerHTML = `
+                <span class="display-text">New example phrase</span>
+                <textarea class="edit-text">New example phrase</textarea>
+            `;
+            exampleList.appendChild(newItem);
+        }
+    });
+
+    // ---------------- Save Single Intent ----------------
+    function saveIntentChanges(container) {
+        const intentName = container.querySelector('.intent-name.edit-text').value;
+        container.querySelector('.intent-name.display-text').textContent = intentName;
+
+        const exampleTextareas = container.querySelectorAll('.example-list .edit-text');
+        const exampleDisplays = container.querySelectorAll('.example-list .display-text');
+        exampleTextareas.forEach((textarea, index) => {
+            exampleDisplays[index].textContent = textarea.value;
+        });
+
+        const responseTextarea = container.querySelector('.response-text .edit-text');
+        const responseDisplay = container.querySelector('.response-text .display-text');
+        responseDisplay.textContent = responseTextarea.value;
+
+        console.log(`Saved changes for intent: ${intentName}`);
+    }
+
+    // ---------------- Edit All / Save All ----------------
+    editAllBtn.addEventListener('click', function () {
+        document.querySelectorAll('.intent-container').forEach(container => {
+            container.classList.add('edit-mode');
+            container.querySelector('.edit-intent').style.display = 'none';
+        });
+        editAllBtn.style.display = 'none';
+        saveAllBtn.style.display = 'inline-block';
+    });
+
+    saveAllBtn.addEventListener('click', function () {
+        document.querySelectorAll('.intent-container').forEach(container => {
+            saveIntentChanges(container);
+            container.classList.remove('edit-mode');
+            container.querySelector('.edit-intent').style.display = 'inline-block';
+        });
+
+        editAllBtn.style.display = 'inline-block';
+        saveAllBtn.style.display = 'none';
+        alert('All changes have been saved successfully!');
+    });
+
+    // ---------------- Train Button ----------------
+    sendToTrain.addEventListener('click', saveIntentsAndResponses);
+
+    // ---------------- Load on Start ----------------
+    loadIntents();
+});
+
+    </script>
+</body>
+</html>

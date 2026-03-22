@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bot Admin Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* CSS Reset & Variables */
+    :root {
+      --primary: #4361ee;
+      --dark: #1f2937;
+      --light: #f9fafb;
+      --sidebar-width: 280px;
+      --top-nav-height: 60px;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+    
+    /* Layout Structure */
+    .app-container {
+      display: flex;
+      min-height: 100vh;
+    }
+    
+    /* Sidebar Styles */
+    .sidebar {
+      width: var(--sidebar-width);
+      background: white;
+      height: 100vh;
+      position: fixed;
+      box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+      z-index: 100;
+      transition: transform 0.3s ease;
+    }
+    
+    .sidebar-header {
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    
+    .sidebar-menu {
+      list-style: none;
+      padding: 1rem 0;
+    }
+    
+    .sidebar-menu li a {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.75rem 1.5rem;
+      margin: 0.25rem 1rem;
+      color: var(--dark);
+      text-decoration: none;
+      border-radius: 0.5rem;
+      transition: all 0.2s;
+    }
+    
+    .sidebar-menu li a:hover, 
+    .sidebar-menu li a.active {
+      background: var(--primary);
+      color: white;
+    }
+    
+    /* Main Content Area */
+    .main-content {
+      flex: 1;
+      margin-left: var(--sidebar-width);
+      transition: margin 0.3s ease;
+    }
+    
+    /* Top Navigation */
+    .top-nav {
+      background: white;
+      height: var(--top-nav-height);
+      padding: 0 1.5rem;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    
+    .sidebar-toggle {
+      background: none;
+      border: none;
+      font-size: 1.25rem;
+      cursor: pointer;
+      margin-right: 1rem;
+      color: var(--dark);
+      display: none;
+    }
+    
+    /* Iframe Container for External Pages */
+    .page-container {
+      width: 100%;
+      height: calc(100vh - var(--top-nav-height));
+      border: none;
+    }
+    
+    /* Responsive Behavior */
+    @media (min-width: 993px) {
+      /* Always show sidebar on large screens */
+      .sidebar {
+        transform: translateX(0) !important;
+      }
+      .main-content {
+        margin-left: var(--sidebar-width) !important;
+      }
+    }
+    
+    @media (max-width: 992px) {
+      /* Hide sidebar by default on smaller screens */
+      .sidebar {
+        transform: translateX(-100%);
+      }
+      .sidebar.active {
+        transform: translateX(0);
+      }
+      .main-content {
+        margin-left: 0;
+      }
+      .sidebar-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <img src="https://ui-avatars.com/api/?name=Bot+Admin&background=4361ee&color=fff" alt="Logo" width="40">
+        <h2>Bot Admin</h2>
+      </div>
+      <ul class="sidebar-menu">
+        <li><a href="dashboard.html" class="active" data-target="dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+        <li><a href="chatbox.html" data-target="chatbox"><i class="fas fa-comments"></i> Chatbox</a></li>
+        <li><a href="status.html" data-target="status"><i class="fas fa-chart-line"></i> Status</a></li>
+        <li><a href="learnfromtext.html" data-target="add new knowledge"><i class="fas fa-plus"></i> Give new document or text to learn</a></li>        
+        <li><a href="addquestionandanswer.html" data-target="add new knowledge"><i class="fas fa-plus"></i> Add New Q&A</a></li>        
+        <li><a href="knowledge.html" data-target="knowledge"><i class="fas fa-brain"></i> Knowledge Base</a></li>
+        <li><a href="learneddocument.html" data-target="learned document"><i class="fas fa-book"></i> Learned Document</a></li>        
+        <li><a href="chatbot_reg_form.html" class="active" data-target="chatbot registration"><i class="fas fa-user-plus"></i> Chatbot Registration</a></li>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="main-content">
+      <!-- Top Navigation Bar -->
+      <nav class="top-nav">
+        <button class="sidebar-toggle" id="sidebar-toggle"><i class="fas fa-bars"></i></button>
+        <h1 id="page-title">Dashboard</h1>
+      </nav>
+      
+      <!-- Dynamic Content Container -->
+      <iframe id="content-frame" class="page-container" src="dashboard.html" frameborder="0"></iframe>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const sidebar = document.getElementById('sidebar');
+      const sidebarToggle = document.getElementById('sidebar-toggle');
+      const contentFrame = document.getElementById('content-frame');
+      const menuLinks = document.querySelectorAll('.sidebar-menu a');
+      const pageTitle = document.getElementById('page-title');
+      
+      // Check screen size on load
+      function checkScreenSize() {
+        if (window.innerWidth >= 993) {
+          // Large screen - always show sidebar
+          sidebar.classList.remove('active');
+          sidebarToggle.style.display = 'none';
+        } else {
+          // Small screen - show toggle button
+          sidebarToggle.style.display = 'block';
+        }
+      }
+      
+      // Toggle sidebar on mobile
+      sidebarToggle.addEventListener('click', () => {
+        sidebar.classList.toggle('active');
+        // Update icon
+        const icon = sidebar.classList.contains('active') ? 'times' : 'bars';
+        sidebarToggle.innerHTML = `<i class="fas fa-${icon}"></i>`;
+      });
+      
+      // Handle menu clicks
+      menuLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          
+          // Remove active class from all links
+          menuLinks.forEach(item => item.classList.remove('active'));
+          
+          // Add active class to clicked link
+          this.classList.add('active');
+          
+          // Update page title
+          pageTitle.textContent = this.textContent.trim();
+          
+          // Load the page in the iframe
+          contentFrame.src = this.href;
+          
+          // Close sidebar on mobile after selection
+          if (window.innerWidth < 993) {
+            sidebar.classList.remove('active');
+            sidebarToggle.innerHTML = '<i class="fas fa-bars"></i>';
+          }
+        });
+      });
+      
+      // Update iframe height when content loads
+      contentFrame.addEventListener('load', function() {
+        try {
+          const body = this.contentWindow.document.body;
+          const html = this.contentWindow.document.documentElement;
+          const height = Math.max(
+            body.scrollHeight,
+            body.offsetHeight,
+            html.clientHeight,
+            html.scrollHeight,
+            html.offsetHeight
+          );
+          this.style.height = height + 'px';
+        } catch (e) {
+          console.log("Error adjusting iframe height:", e);
+        }
+      });
+      
+      // Handle window resize
+      window.addEventListener('resize', function() {
+        checkScreenSize();
+      });
+      
+      // Initial check
+      checkScreenSize();
+    });
+  </script>
+</body>
+</html>

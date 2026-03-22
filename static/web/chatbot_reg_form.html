@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>3‑Step Form</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      background-color: #f8fafc;
+      color: #334155;
+      line-height: 1.6;
+      padding: 20px;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05), 0 5px 10px rgba(0, 0, 0, 0.05);
+      width: 100%;
+      max-width: 900px;
+      overflow: hidden;
+    }
+    
+    .header {
+      background-color: #4361ee;
+      padding: 28px 28px 16px;
+      color: white;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    
+    .title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 6px;
+    }
+    
+    .subtitle {
+      color: #64748b;
+      font-size: 14px;
+    }
+    
+    .stepper {
+      display: flex;
+      align-items: center;
+      padding: 24px 28px;
+    }
+    
+    .stepper .node {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 14px;
+      background-color: #e2e8f0;
+      color: #64748b;
+      z-index: 2;
+      position: relative;
+    }
+    
+    .stepper .node.active {
+      background-color: #4361ee;
+      color: white;
+    }
+    
+    .stepper .node.completed {
+      background-color: #4361ee;
+      color: white;
+    }
+    
+    .stepper .bar {
+      flex: 1;
+      height: 4px;
+      background-color: #e2e8f0;
+      position: relative;
+    }
+    
+    .stepper .bar.filled {
+      background-color: #4361ee;
+    }
+    
+    form {
+      padding: 0 28px 28px;
+    }
+    
+    .step {
+      display: none;
+    }
+    
+    .step.active {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    h3 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1e293b;
+      margin-bottom: 12px;
+    }
+    
+    textarea {
+      width: 100%;
+      padding: 16px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 1.5;
+      resize: vertical;
+      min-height: 200px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      background-color: #f8fafc;
+    }
+    
+    textarea:focus {
+      outline: none;
+      border-color: #4361ee;
+      box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.15);
+    }
+    
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 24px;
+    }
+    
+    button {
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: none;
+    }
+    
+    .btn-secondary {
+      background-color: #f1f5f9;
+      color: #64748b;
+    }
+    
+    .btn-secondary:hover:not([disabled]) {
+      background-color: #e2e8f0;
+    }
+    
+    .btn-primary {
+      background-color: #4361ee;
+      color: white;
+    }
+    
+    .btn-primary:hover:not([disabled]) {
+      background-color: #3a56d4;
+    }
+    
+    button[disabled] {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    
+    .footer {
+      padding: 16px 28px;
+      background-color: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      color: #64748b;
+    }
+    
+    @media (max-width: 600px) {
+      .card {
+        border-radius: 0;
+      }
+      
+      .header, .stepper, form, .footer {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="region" aria-labelledby="formTitle">
+    <div class="header">
+      <h1 id="formTitle">Professional 3‑Step Bot creation form</h1>
+      <p>Complete each step to get perfect bot</p>
+    </div>
+    
+    <div class="stepper" aria-hidden="true">
+      <div class="node active" id="n1">1</div>
+      <div class="bar" id="bar1"><div class="bar-fill"></div></div>
+      <div class="node" id="n2">2</div>
+      <div class="bar" id="bar2"><div class="bar-fill"></div></div>
+      <div class="node" id="n3">3</div>
+    </div>
+
+    <form id="multiForm">
+      <div class="step active" data-step="0">
+        <h3>Functional Requirements Of Chatbot</h3>
+        <textarea rows="10" placeholder="Describe the functional requirements for your chatbot..."></textarea>
+      </div>
+      
+      <div class="step" data-step="1">
+        <h3>Overview of Your Company</h3>
+        <textarea rows="10" placeholder="Provide an overview of your company..."></textarea>
+      </div>
+      
+      <div class="step" data-step="2">
+        <h3>Most Frequently Asked Questions and Answers</h3>
+        <textarea rows="10" placeholder="List frequently asked questions and their answers..."></textarea>
+      </div>
+
+      <div class="controls" aria-live="polite">
+        <div class="left">
+          <button type="button" class="btn-secondary" id="prevBtn">Back</button>
+        </div>
+        <div class="right">
+          <button type="button" class="btn-primary" id="nextBtn">Next</button>
+          <button type="submit" class="btn-primary" id="submitBtn" style="display: none;">Submit</button>
+        </div>
+      </div>
+    </form>
+
+    <div class="footer">
+      <span id="stepText">Step 1 of 3</span>
+      <span>All information is secure</span>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      const steps = document.querySelectorAll('.step');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const submitBtn = document.getElementById('submitBtn');
+      const stepText = document.getElementById('stepText');
+      const nodes = [
+        document.getElementById('n1'),
+        document.getElementById('n2'), 
+        document.getElementById('n3')
+      ];
+      const bars = [
+        document.getElementById('bar1'),
+        document.getElementById('bar2')
+      ];
+      
+      let currentStep = 0;
+
+      function updateStepper(step) {
+        // Update nodes
+        nodes.forEach((node, index) => {
+          if (index < step) {
+            node.classList.add('completed');
+            node.classList.remove('active');
+          } else if (index === step) {
+            node.classList.add('active');
+            node.classList.remove('completed');
+          } else {
+            node.classList.remove('active', 'completed');
+          }
+        });
+        
+        // Update progress bars
+        bars.forEach((bar, index) => {
+          if (index < step) {
+            bar.classList.add('filled');
+          } else {
+            bar.classList.remove('filled');
+          }
+        });
+      }
+
+      function showStep(step) {
+        // Hide all steps
+        steps.forEach(s => s.classList.remove('active'));
+        
+        // Show current step
+        steps[step].classList.add('active');
+        
+        // Update buttons
+        prevBtn.disabled = step === 0;
+        nextBtn.style.display = step === steps.length - 1 ? 'none' : 'block';
+        submitBtn.style.display = step === steps.length - 1 ? 'block' : 'none';
+        
+        // Update step text
+        stepText.textContent = `Step ${step + 1} of ${steps.length}`;
+        
+        // Update stepper visualization
+        updateStepper(step);
+      }
+
+      // Event listeners
+      prevBtn.addEventListener('click', () => {
+        if (currentStep > 0) {
+          currentStep--;
+          showStep(currentStep);
+        }
+      });
+      
+      nextBtn.addEventListener('click', () => {
+        if (currentStep < steps.length - 1) {
+          currentStep++;
+          showStep(currentStep);
+        }
+      });
+
+      document.getElementById('multiForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Form submitted successfully!');
+        // Here you would typically process the form data
+      });
+
+      // Initialize the form
+      showStep(currentStep);
+    })();
+  </script>
+</body>
+</html>

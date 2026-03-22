@@ -1,0 +1,660 @@
+version: '3.1'
+intents:
+  - greet
+  - bye
+  - ask_boat_ride_location
+  - ask_boat_ride_type
+  - ask_boat_ride_river
+  - ask_boats
+  - ask_vendors
+  - ask_ferries
+  - request_video
+  - ask_ahsan_manzil
+  - ask_dhaka_university_places
+  - ask_curzon_hall
+  - ask_architectural_style
+  - ask_building_history
+  - ask_building_use_before_1911
+  - ask_building_use_after_1921
+  - ask_tourist_attraction
+  - ask_sadarghat_directions
+  - ask_port_location
+  - ask_port_size
+  - ask_market_type
+  - ask_market_location
+  - ask_market_size
+  - ask_shop_types
+  - ask_shop_location
+  - ask_smb_iptps
+  - ask_large_enterprise_iptps
+  - ask_callcenter_iptps
+  - ask_remoteworker_iptps
+  - ask_iptps_reliability
+  - ask_iptps_global_reach
+  - ask_iptps_customersupport
+  - ask_security_measures
+  - compare_telephony_IPTSP
+  - existing_phone_system_compatibility
+  - signup_process
+  - international_calling_voip
+  - ask_iptps_setup_fee
+  - ask_corporate_internet_solutions
+  - ask_bandwidth_options
+  - ask_vpn_services
+  - ask_meaning_of_number_two
+  - ask_data_center_hosting
+  - ask_cloud_services
+  - ask_disaster_recovery
+  - ask_voip_services
+  - ask_iptps_provider
+  - ask_cost_saving
+  - ask_technology
+  - ask_business_telephony
+  - ask_international_calling
+  - ask_sip_trunking
+  - ask_mobile_voip
+  - ask_meaning_of_life
+  - ask_about_purpose
+  - ask_about_creation
+  - ask_capabilities
+  - ask_limitations
+  - ask_managed_it_services
+  - ask_network_monitoring
+  - ask_adn_telecom_overview
+  - ask_firewall_security
+  - ask_business_types
+  - define_iptsp
+  - ask_ipt_services
+  - ask_ipt_cost_effectiveness
+  - ask_ipt_target_users
+  - ask_ipt_communication_methods
+  - ask_cost_effectiveness
+  - ask_call_quality
+  - ask_scalability
+  - ask_flexibility
+  - ask_multi_location
+  - ask_multiple_extensions
+  - ask_unified_communications
+  - ask_meaning_3
+  - ask_company_background
+  - ask_hosted_pbx
+  - ask_voip_gateway
+  - ask_call_management
+  - ask_video_conferencing
+  - ask_iptp_users
+  - ask_company_name
+  - ask_company_industry
+  - ask_headquarters_location
+  - ask_year_founded
+  - ask_website
+  - ask_services
+  - ask_location
+  - ask_services_offered
+  - ask_internet_services
+  - ask_broadband_services
+  - ask_fiber_optic_connections
+  - ask_number_divisions
+  - ask_number_districts
+  - ask_population
+  - ask_national_fish
+  - ask_capital
+  - ask_official_language
+  - ask_currency
+  - ask_national_flower
+  - ask_national_animal
+  - ask_national_bird
+  - ask_major_cities
+  - ask_religion_distribution
+  - ask_islamabad_info
+  - ask_economy
+  - ask_government_type
+  - ask_calling_code
+  - ask_internet_tld
+  - ask_independence_date
+  - ask_borders
+  - ask_area
+  - ask_major_rivers
+  - list_mountain_ranges
+  - ask_highest_peak
+  - ask_population_rank
+  - ask_fifth_most_populous_country
+  - ask_democracy_introduction
+  - ask_democracy_suspension
+  - ask_nepalese_civil_war_outcome
+  - ask_nepalese_monarchy_end
+  - ask_nepali_political_system
+  - ask_number_of_provinces
+  - ask_nepali_constitution_adoption_year
+  - ask_un_admission_year
+  - ask_india_treaty_year
+  - ask_china_treaty_year
+  - ask_saarc_headquarters
+  - ask_nepal_alignments
+  - ask_saarc_membership
+  - ask_neighboring_countries
+  - ask_nepali_geography
+  - ask_highest_mountains_nepal
+  - ask_mount_everest_location
+  - ask_largest_city
+  - ask_origin_name_nepal
+  - ask_buddha_birthplace
+  - ask_predominant_religion
+  - ask_nepali_tibet_relation
+  - ask_kathmandu_valley_culture
+  - ask_newar_confederacy
+  - ask_silk_road_dominance
+  - ask_art_architecture
+  - ask_nepali_unification
+  - ask_nepali_ruling_dynasty
+  - ask_british_alliance
+  - ask_colonization_status
+  - ask_geopolitical_role
+  - ask_poland_invasion
+  - ask_holocaust_involvement
+  - ask_holocaust_victims
+  - ask_war_involvement
+  - ask_about_adn
+  - ask_adn_telecom_background
+  - ask_adn_telecom_services
+  - ask_data_center_solutions
+  - ask_ip_telephony_services
+  - ask_account_opening
+  - ask_rimons_hometown
+  - ask_about_tangail
+  - ask_putin_opinion
+  - ask_ottoman_empire_duration
+  - ask_ottoman_empire_territory
+  - ask_ottoman_empire_founder
+  - ask_ottoman_empire_characteristics
+  - bup_dept_count
+responses:
+  utter_greet:
+    - text: Hello! How can I help you today? my name is rimon.
+  utter_bye:
+    - text: Goodbye! Have a great day!
+  utter_ask_boat_ride_location:
+    - text: The boat ride is at Sadarghat in Dhaka.
+  utter_ask_boat_ride_type:
+    - text: The boat ride is on a rowboat.
+  utter_ask_boat_ride_river:
+    - text: The boat ride is on the Buriganga river.
+  utter_ask_boats:
+    - text: Hundreds of rowboats cross the river.
+  utter_ask_vendors:
+    - text: Small vendors sell goods from their boats.
+  utter_ask_ferries:
+    - text: Passenger and cargo ferries pass by.
+  utter_request_video:
+    - text: 'Here''s the link to the video: [Click here to view the video of this
+        river port.]'
+  utter_ask_ahsan_manzil:
+    - text: Ahsan Manzil, also known as the Pink Palace, is a popular tourist destination.
+  utter_ask_dhaka_university_places:
+    - text: Dhaka University includes Curzon Hall, TSC, Central Shahid Minar, and
+        areas within the university perimeter.
+  utter_ask_curzon_hall:
+    - text: Curzon Hall is known for its beautiful blend of European and Mughal architectural
+        styles. It's considered one of the best structural designs in Dhaka.
+  utter_ask_architectural_style:
+    - text: It features Mughal architectural forms, including arches and domes.
+  utter_ask_building_history:
+    - text: The building was used by Dhaka College until 1911.  After Dhaka University
+        was established in 1921, the university took over and continues to use it
+        for education.
+  utter_ask_building_use_before_1911:
+    - text: Until 1911, the building was used by Dhaka College.
+  utter_ask_building_use_after_1921:
+    - text: Since 1921, Dhaka University has used the building for educational purposes.
+  utter_ask_tourist_attraction:
+    - text: Yes, it is now a tourist place in the country.
+  utter_ask_sadarghat_directions:
+    - text: Continue driving to Sadarghat River Station.
+  utter_ask_port_location:
+    - text: The main river port in Dhaka is one of the largest river stations in South
+        Asia.
+  utter_ask_port_size:
+    - text: It's one of the largest river stations in South Asia.
+  utter_ask_market_type:
+    - text: It's a large daily market for fruits, vegetables, and miscellaneous items.
+  utter_ask_market_location:
+    - text: It's located in different parts of Bangladesh.
+  utter_ask_market_size:
+    - text: It has become a large daily market.
+  utter_ask_shop_types:
+    - text: There are numerous retail and wholesale shops.
+  utter_ask_shop_location:
+    - text: Shops are located on both sides of the road.
+  utter_ask_smb_iptps:
+    - text: IPTSP is a cost-effective and scalable communication solution ideal for
+        Small to Medium-Sized Businesses (SMBs).
+  utter_ask_large_enterprise_iptps:
+    - text: Large enterprises often choose IPTSP for its scalability and centralized
+        control over communication systems.
+  utter_ask_callcenter_iptps:
+    - text: IPTSP systems offer flexibility, making them beneficial for businesses
+        with high call volumes, such as call centers.
+  utter_ask_remoteworker_iptps:
+    - text: IPTSP, with its VoIP solutions, enables communication from anywhere, making
+        it perfect for businesses with remote workforces.
+  utter_ask_iptps_reliability:
+    - text: ADN Telecom's IPTSP services are built on a robust infrastructure, ensuring
+        high uptime and quality service.
+  utter_ask_iptps_global_reach:
+    - text: ADN Telecom provides international calling services with competitive rates.
+  utter_ask_iptps_customersupport:
+    - text: ADN Telecom offers 24/7 customer support for its IPTSP services.
+  utter_ask_security_measures:
+    - text: We employ advanced security measures, including encryption and firewalls,
+        to protect customer communications from potential threats.
+  utter_compare_telephony_IPTSP:
+    - text: Traditional telephony uses copper or fiber-optic lines for voice communication,
+        while IPTSP (Internet Protocol Telephony Service Provider) uses the internet.  IPTSP
+        often offers advantages in cost-effectiveness and flexibility.
+  utter_existing_phone_system_compatibility:
+    - text: Yes, ADN Telecom offers solutions like SIP trunking and VoIP gateways
+        to integrate your existing phone system with their IPTSP services.
+  utter_signup_process:
+    - text: You can sign up for ADN's IPTSP services by visiting their website and
+        contacting their sales team, or by calling their customer service hotline.
+  utter_international_calling_voip:
+    - text: Yes, ADN Telecom provides international calling services through its VoIP
+        network, offering competitive rates and high-quality service.
+  utter_ask_iptps_setup_fee:
+    - text: The provided text doesn't specify whether there's a setup fee for IPTSP
+        services.  More information is needed to answer your question.
+  utter_ask_corporate_internet_solutions:
+    - text: We offer tailored internet solutions for businesses, including dedicated
+        bandwidth and VPN services to meet your specific needs. Please tell me more
+        about your requirements.
+  utter_ask_bandwidth_options:
+    - text: We offer dedicated bandwidth options to ensure reliable and high-speed
+        internet connectivity for your business.  We can tailor bandwidth to your
+        specific needs. Please contact us to discuss your bandwidth requirements.
+  utter_ask_vpn_services:
+    - text: Yes, we provide VPN services for businesses to secure your network and
+        data.  We offer various VPN solutions depending on your security needs and
+        company size. Please contact us to discuss your VPN requirements.
+  utter_ask_meaning_of_number_two:
+    - text: The number 2 is the second natural number, following 1. It's often associated
+        with duality, balance, and partnerships.  In many cultures, it symbolizes
+        concepts such as good and evil, male and female, and light and dark.
+  utter_ask_data_center_hosting:
+    - text: Yes, ADN Telecom provides data center hosting services for businesses
+        requiring secure and reliable storage.  Please contact us for more details
+        on available options and pricing.
+  utter_ask_cloud_services:
+    - text: ADN Telecom offers a range of cloud services to businesses.  We can provide
+        more specific information about our cloud services if you tell us about your
+        needs.
+  utter_ask_disaster_recovery:
+    - text: Yes, ADN Telecom offers disaster recovery solutions designed to ensure
+        business continuity.  Contact us to discuss your specific requirements and
+        how we can help.
+  utter_ask_voip_services:
+    - text: ADN Telecom offers Voice over IP (VoIP) services for businesses through
+        our IPTSP (IP Telephony Service Provider) department.  Please contact us for
+        more details on specific plans and pricing.
+  utter_ask_iptps_provider:
+    - text: Yes, ADN Telecom's IPTSP (IP Telephony Service Provider) department offers
+        VoIP services for businesses.  We provide Voice over IP solutions tailored
+        for business needs.
+  utter_ask_cost_saving:
+    - text: This service allows you to make phone calls over the internet at a fraction
+        of the cost of traditional phone lines.  You'll experience significant cost
+        savings compared to standard landlines.
+  utter_ask_technology:
+    - text: This service uses Voice over Internet Protocol (VoIP) technology to make
+        phone calls over the internet.
+  utter_ask_business_telephony:
+    - text: We provide full-scale business telephony solutions, including hosted PBX,
+        virtual numbers, and call management systems to streamline your communications.
+  utter_ask_international_calling:
+    - text: We offer competitive international calling plans that allow you to make
+        cost-effective calls worldwide using our VoIP network.  Contact us for details
+        on specific rates and plans.
+  utter_ask_sip_trunking:
+    - text: Yes, we offer SIP (Session Initiation Protocol) trunking services.  This
+        provides scalability and flexibility for growing companies. Contact us to
+        discuss your needs and get a tailored quote.
+  utter_ask_mobile_voip:
+    - text: Yes, ADN’s VoIP services extend to mobile phones, offering businesses
+        a seamless communication experience.  We can help you integrate this into
+        your existing mobile infrastructure.
+  utter_ask_meaning_of_life:
+    - text: I am a chatbot, I don't have opinions or beliefs about the meaning of
+        life.  The meaning of life is a question that has been pondered by philosophers
+        and individuals for centuries. There's no single, universally accepted answer.
+  utter_ask_about_purpose:
+    - text: My purpose is to assist users by providing information and completing
+        tasks as instructed. I am here to help you.
+  utter_ask_about_creation:
+    - text: I was created by a team of engineers and developers. I am a large language
+        model.
+  utter_ask_capabilities:
+    - text: I can process information, generate text, translate languages, and answer
+        questions. My capabilities are constantly being improved.
+  utter_ask_limitations:
+    - text: I am still under development and have limitations.  I may sometimes generate
+        incorrect information, and I don't have personal experiences or emotions.
+        I cannot access real-time information or browse the internet.
+  utter_ask_managed_it_services:
+    - text: Our managed IT services include real-time network monitoring to ensure
+        business continuity, advanced firewall and security services, and a range
+        of cloud solutions including storage and applications, all designed to support
+        businesses of all sizes.
+  utter_ask_network_monitoring:
+    - text: Network monitoring provides real-time monitoring of your network infrastructure
+        to ensure business continuity.  It helps maintain the performance and availability
+        of your network services.
+  utter_ask_adn_telecom_overview:
+    - text: I'm sorry, but I only have the title 'ADN Telecom Overview 1.'  I don't
+        have further details about ADN Telecom itself.
+  utter_ask_firewall_security:
+    - text: We offer advanced firewall and security services designed to protect business
+        networks from external threats.  This includes a range of features and technologies
+        to ensure robust network security.
+  utter_ask_business_types:
+    - text: This application is designed for businesses of all sizes.
+  utter_define_iptsp:
+    - text: IPTSP stands for IP Telephony Service Provider.
+  utter_ask_ipt_services:
+    - text: ADN Telecom's IPTSP (Internet Protocol Telephony Service) provides voice,
+        video, and other communication services over the internet.  It offers cost-effective
+        telephony solutions.
+  utter_ask_ipt_cost_effectiveness:
+    - text: Yes, ADN Telecom's IPTSP is designed to be a cost-effective telephony
+        solution for businesses, organizations, and individuals.
+  utter_ask_ipt_target_users:
+    - text: ADN Telecom's IPTSP caters to businesses, organizations, and individuals
+        looking to improve their communication systems.
+  utter_ask_ipt_communication_methods:
+    - text: ADN Telecom's IPTSP uses internet protocols (IP) to provide voice, video,
+        and other communication services over the internet.
+  utter_ask_cost_effectiveness:
+    - text: ADN's IPTSP uses internet protocols to significantly reduce the cost of
+        both international and local calls for businesses and individuals.
+  utter_ask_call_quality:
+    - text: ADN Telecom prioritizes clear, high-quality voice calls.  Their IPTSP
+        service offers superior call quality when compared to traditional telephone
+        systems.
+  utter_ask_scalability:
+    - text: Yes, IPTSP services are flexible and scalable, designed to accommodate
+        the growth of your business.
+  utter_ask_flexibility:
+    - text: Yes, IPTSP services are designed with flexibility in mind, allowing for
+        customization and adaptation to your business needs.
+  utter_ask_multi_location:
+    - text: Yes, IPTSP services are ideal for businesses with multiple locations,
+        providing seamless communication across all sites.
+  utter_ask_multiple_extensions:
+    - text: Yes, IPTSP services support multiple extensions, making them suitable
+        for businesses that require many phone lines.
+  utter_ask_unified_communications:
+    - text: Unified Communications, as offered by ADN Telecom, integrates voice, video,
+        messaging, and data into a single platform for businesses.  This allows for
+        streamlined communication and collaboration.
+  utter_ask_meaning_3:
+    - text: I'm sorry, but I don't have any information about the meaning or significance
+        of the number 3 in this context.  Please provide more context or a different
+        query.
+  utter_ask_company_background:
+    - text: I'm sorry, but I don't have access to the company background information.  To
+        find out more, please visit the company's website or contact their investor
+        relations department.
+  utter_ask_hosted_pbx:
+    - text: A hosted PBX is a cloud-based phone system. It eliminates the need for
+        on-site hardware, simplifying management and reducing costs.  It's a cost-effective
+        and flexible solution for businesses.
+  utter_ask_voip_gateway:
+    - text: A VoIP gateway is an on-premise solution that connects traditional phone
+        lines to VoIP systems. This allows businesses to integrate legacy phone systems
+        with modern VoIP technology.
+  utter_ask_call_management:
+    - text: Our call management solutions include features like call forwarding, voicemail,
+        call conferencing, and automatic call distribution to help you manage calls
+        effectively.
+  utter_ask_video_conferencing:
+    - text: We offer high-definition video conferencing solutions integrated into
+        our IPTSP services.  Please contact us for more details and pricing.
+  utter_ask_iptp_users:
+    - text: I'm sorry, but this document only contains the question 'Who Uses IPTSP?'
+        and does not provide any information about who uses IPTSP.  More context is
+        needed to answer your question.
+  utter_ask_company_name:
+    - text: The company name is ADN Telecom.
+  utter_ask_company_industry:
+    - text: ADN Telecom operates in the Telecommunications industry.
+  utter_ask_headquarters_location:
+    - text: Our headquarters are located in [Add Location (e.g., Dubai, UAE)]. Please
+        note that this information is subject to change, so it's always best to check
+        our website for the most up-to-date details.
+  utter_ask_year_founded:
+    - text: The company was founded in [Year Founded].  Please replace '[Year Founded]'
+        with the actual year from your document.
+  utter_ask_website:
+    - text: Our website is [URL].  You can find more information about our services
+        and company there.
+  utter_ask_services:
+    - text: ADN Telecom offers a range of telecommunication services in the Middle
+        East and beyond.  The specific services offered may vary by location, so please
+        check our website for more details.
+  utter_ask_location:
+    - text: Nepal is primarily located in the Himalayas, but also includes parts of
+        the Indo-Gangetic Plain.
+  utter_ask_services_offered:
+    - text: We offer a wide range of traditional and modern telecommunications solutions,
+        with a strong focus on business solutions, internet services, and IP-based
+        services.
+  utter_ask_internet_services:
+    - text: We offer high-speed broadband internet for individuals and businesses.  This
+        includes fiber optic connections for ultra-fast, reliable internet, and tailored
+        corporate solutions with dedicated bandwidth and VPN services.
+  utter_ask_broadband_services:
+    - text: ADN Telecom offers high-speed broadband services for both individuals
+        and businesses.  We offer a variety of plans to suit different needs and budgets.
+        Please visit our website for more details on specific packages.
+  utter_ask_fiber_optic_connections:
+    - text: Yes, ADN Telecom utilizes state-of-the-art fiber optic infrastructure
+        to provide ultra-fast and reliable internet to homes and offices. This ensures
+        a high-quality connection with minimal disruptions.
+  utter_ask_number_divisions:
+    - text: Bangladesh has 8 divisions.
+  utter_ask_number_districts:
+    - text: There are 64 districts in Bangladesh.
+  utter_ask_population:
+    - text: The estimated population of Bangladesh is approximately 241 million as
+        of 2024.
+  utter_ask_national_fish:
+    - text: The national fish of Bangladesh is Hilsha (Ilish, Tenualosa ilisha).
+  utter_ask_capital:
+    - text: The capital of bangladeshs is dhaka.
+  utter_ask_official_language:
+    - text: The official language of bangladesh is bengali.
+  utter_ask_currency:
+    - text: The currency of Pakistan is the Pakistani Rupee (PKR).
+  utter_ask_national_flower:
+    - text: The national flower of Bangladesh is the Shapla (Water Lily).
+  utter_ask_national_animal:
+    - text: The national animal of Bangladesh is the Royal Bengal Tiger.
+  utter_ask_national_bird:
+    - text: The national bird of Bangladesh is the Oriental Magpie-Robin (Doyel).
+  utter_ask_major_cities:
+    - text: The major cities in Pakistan are Karachi, Lahore, Faisalabad, Rawalpindi,
+        Islamabad, Multan, Peshawar, and Quetta.
+  utter_ask_religion_distribution:
+    - text: Approximately 96% of the population is Muslim, predominantly Sunni.  There
+        are also small minorities of Hindus, Christians, and Sikhs.
+  utter_ask_islamabad_info:
+    - text: Islamabad is the capital territory of Pakistan.  The provided text only
+        states 'Islamabad Capital Territory Islamabad 6'.  More detailed information
+        is not available in this source.
+  utter_ask_economy:
+    - text: I'm sorry, but I don't have any information about the economy of Muzaffarabad
+        based on the provided text.  The document only mentions that Muzaffarabad
+        is a capital.
+  utter_ask_government_type:
+    - text: Pakistan has a federal parliamentary republic government type.
+  utter_ask_calling_code:
+    - text: Pakistan's calling code is +92.
+  utter_ask_internet_tld:
+    - text: Pakistan's internet TLD is .pk
+  utter_ask_independence_date:
+    - text: Bangladesh gained independence on August 14, 1947, from British India.
+  utter_ask_borders:
+    - text: South Asia borders India to the east, Afghanistan and Iran to the west,
+        China to the north, and the Arabian Sea to the south.
+  utter_ask_area:
+    - text: The area of the country is approximately 881,913 square kilometers.  This
+        makes it the 33rd largest country in the world.
+  utter_ask_major_rivers:
+    - text: The major rivers are Indus, Jhelum, Chenab, Ravi, and Sutlej.
+  utter_list_mountain_ranges:
+    - text: The mountain ranges mentioned are Karakoram, Hindu Kush, and Himalayas.
+  utter_ask_highest_peak:
+    - text: The highest peak is K2, also known as Mount Godwin-Austen, with a height
+        of 8,611 meters.
+  utter_ask_population_rank:
+    - text: This country has the 2nd highest population in the world.
+  utter_ask_fifth_most_populous_country:
+    - text: I am not sure about the exact current ranking.  Population numbers change
+        frequently. To get the most up-to-date information, I recommend consulting
+        a reputable source like the World Bank or the UN's population division.
+  utter_ask_democracy_introduction:
+    - text: Parliamentary democracy was introduced in Nepal in 1951.
+  utter_ask_democracy_suspension:
+    - text: 'Parliamentary democracy in Nepal was suspended twice by Nepalese monarchs:
+        once in 1960 and again in 2005.'
+  utter_ask_nepalese_civil_war_outcome:
+    - text: The Nepalese Civil War (1996-2006) resulted in the establishment of a
+        secular republic in Nepal in 2008, ending the world's last Hindu monarchy.
+        This transition involved a significant political and social shift.
+  utter_ask_nepalese_monarchy_end:
+    - text: Nepal's Hindu monarchy ended in 2008 with the establishment of a secular
+        republic.  This followed the Nepalese Civil War, which lasted from 1996 to
+        2006.
+  utter_ask_nepali_political_system:
+    - text: Nepal is a federal parliamentary republic.
+  utter_ask_number_of_provinces:
+    - text: Nepal is divided into seven provinces.
+  utter_ask_nepali_constitution_adoption_year:
+    - text: The Constitution of Nepal was adopted in 2015.
+  utter_ask_un_admission_year:
+    - text: Nepal was admitted to the United Nations in 1955.
+  utter_ask_india_treaty_year:
+    - text: Nepal and India signed a friendship treaty in 1950.
+  utter_ask_china_treaty_year:
+    - text: Nepal and China signed a friendship treaty in 1960.
+  utter_ask_saarc_headquarters:
+    - text: The permanent secretariat of the South Asian Association for Regional
+        Cooperation (SAARC) is located in Nepal.
+  utter_ask_nepal_alignments:
+    - text: Nepal is a member of the Non-Aligned Movement and the Bay of Bengal Initiative,
+        in addition to being a founding member of SAARC.
+  utter_ask_saarc_membership:
+    - text: Yes, Nepal is a founding member of SAARC.
+  utter_ask_neighboring_countries:
+    - text: Nepal borders the Tibet Autonomous Region of China to the north, and India
+        to the south, east, and west.  It is narrowly separated from Bangladesh by
+        the Siliguri Corridor, and from Bhutan by the Indian state of Sikkim.
+  utter_ask_nepali_geography:
+    - text: Nepal boasts a remarkably diverse geography, ranging from fertile plains
+        to subalpine forested hills and, notably, eight of the world's ten tallest
+        mountains.
+  utter_ask_highest_mountains_nepal:
+    - text: Nepal is home to eight of the world's ten tallest mountains, including
+        Mount Everest.
+  utter_ask_mount_everest_location:
+    - text: Mount Everest is located in Nepal.
+  utter_ask_largest_city:
+    - text: Kathmandu is the largest city in Nepal.
+  utter_ask_origin_name_nepal:
+    - text: The name 'Nepal' is first recorded in texts from the Vedic period of the
+        Indian subcontinent.
+  utter_ask_buddha_birthplace:
+    - text: Gautama Buddha was born in Lumbini, in southern Nepal.
+  utter_ask_predominant_religion:
+    - text: Hinduism is the predominant religion in Nepal.
+  utter_ask_nepali_tibet_relation:
+    - text: Parts of northern Nepal shared cultural connections with Tibet.
+  utter_ask_kathmandu_valley_culture:
+    - text: The Kathmandu Valley's culture is intertwined with that of the Indo-Aryans
+        and was once the center of the prosperous Newar confederacy known as Nepal
+        Mandala.
+  utter_ask_newar_confederacy:
+    - text: The Newar confederacy, known as Nepal Mandala, was a prosperous group
+        in the Kathmandu Valley.
+  utter_ask_silk_road_dominance:
+    - text: The Himalayan branch of the ancient Silk Road was dominated by the valley's
+        traders.
+  utter_ask_art_architecture:
+    - text: The cosmopolitan region developed distinct traditional art and architecture.  More
+        specific information would require additional details about the region itself.
+  utter_ask_nepali_unification:
+    - text: Nepal was unified by the Gorkha Kingdom by the 18th century.
+  utter_ask_nepali_ruling_dynasty:
+    - text: The Shah dynasty established the Kingdom of Nepal.  Later, under the Rana
+        dynasty of premiers, Nepal formed an alliance with the British Empire.
+  utter_ask_british_alliance:
+    - text: Yes, Nepal formed an alliance with the British Empire under its Rana dynasty
+        of premiers.
+  utter_ask_colonization_status:
+    - text: No, the country was never colonized.
+  utter_ask_geopolitical_role:
+    - text: The country served as a buffer state between Imperial China and British
+        India.
+  utter_ask_poland_invasion:
+    - text: Germany's invasion of Poland on September 1, 1939, marked the beginning
+        of World War II.
+  utter_ask_holocaust_involvement:
+    - text: He was central to the perpetration of the Holocaust, the genocide of approximately
+        six million Jews and millions of others.
+  utter_ask_holocaust_victims:
+    - text: The Holocaust resulted in the genocide of about six million Jews and millions
+        of others.
+  utter_ask_war_involvement:
+    - text: He was closely involved in military operations throughout the war.
+  utter_ask_about_adn:
+    - text: ADN is one of the largest telecom companies in Bangladesh.
+  utter_ask_adn_telecom_background:
+    - text: 'ADN Telecom is a leading telecommunications provider in the Middle East
+        and beyond, offering traditional and modern solutions with a focus on business
+        solutions, internet services, and IP-based services.  Their headquarters are
+        located in [Add Location (e.g., Dubai, UAE)], and they were founded in [Year
+        Founded]. You can find more information on their website: [URL].'
+  utter_ask_adn_telecom_services:
+    - text: ADN Telecom offers a wide range of services, including internet services
+        (broadband, fiber optic, corporate solutions), data center solutions (hosting,
+        cloud services, disaster recovery), IP telephony services (VoIP, business
+        communication solutions, international calling, SIP trunking, mobile VoIP),
+        and managed IT services (network monitoring, firewall & security, cloud solutions).
+  utter_ask_data_center_solutions:
+    - text: We provide secure and reliable data center hosting, cloud services, and
+        disaster recovery solutions to help businesses manage their data effectively.
+  utter_ask_ip_telephony_services:
+    - text: Our IP Telephony Service Provider (IPTSP) department offers cost-effective
+        voice communication solutions over the internet.  Services include VoIP, hosted
+        PBX, virtual numbers, call management systems, international calling, SIP
+        trunking, and mobile VoIP solutions.
+  utter_ask_account_opening:
+    - text: Yes, You can open a new account here!
+  utter_ask_rimons_hometown:
+    - text: Rimon's hometown is Tangail.
+  utter_ask_about_tangail:
+    - text: Tangail is one of the most beautiful cities in Bangladesh.
+  utter_ask_putin_opinion:
+    - text: Based on the provided text, the opinion expressed is that Putin is a good
+        man.
+  utter_ask_ottoman_empire_duration:
+    - text: The Ottoman Empire existed for over 600 years, from the late 13th century
+        to the early 20th century.
+  utter_ask_ottoman_empire_territory:
+    - text: The Ottoman Empire controlled a vast territory spanning Southeastern Europe,
+        Western Asia, and North Africa.
+  utter_ask_ottoman_empire_founder:
+    - text: The Ottoman Empire was founded by the Turkic warrior Osman I.
+  utter_ask_ottoman_empire_characteristics:
+    - text: The Ottoman Empire was a vast, multi-ethnic and multi-religious state
+        that grew through conquest and diplomacy, becoming a major power with significant
+        influence on global affairs.
+  utter_bup_dept_count:
+    - text: There are 31 departments at BUP.
