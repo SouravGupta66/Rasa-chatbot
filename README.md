@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# Rasa-Chatbot-Management-System
-=======
 # Rasa Chatbot Management System
 
 A web-based chatbot management system built with Rasa and Flask. Upload documents to automatically generate training data and manage conversations.
@@ -15,29 +12,31 @@ A web-based chatbot management system built with Rasa and Flask. Upload document
 
 ## Quick Setup
 
-1. **Install dependencies**
+### 1. Install dependencies
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+pip install -r requirements.txt
+```
 
-2. **Set up database**
-   - Create MySQL database `chatbot_db`
-   - Update credentials in `app.py`
+### 2. Set up database
 
-3. **Run the application**
+- Create MySQL database `chatbot_db`
+- Update credentials in `app.py`
 
-   ```bash
-   # Start Rasa server
-   rasa run --enable-api
+### 3. Run the application
 
-   # Start Flask app (in new terminal)
-   python app.py
-   ```
+```bash
+# Start Rasa server
+rasa run --enable-api
 
-4. **Open browser**
-   - Main app: `http://localhost:5000`
-   - Chat interface: `http://localhost:5000/static/web/chatBox.html`
+# Start Flask app (in new terminal)
+python app.py
+```
+
+### 4. Open browser
+
+- Main app: `http://localhost:5000`
+- Chat interface: `http://localhost:5000/static/web/chatBox.html`
 
 ## Requirements
 
@@ -54,18 +53,21 @@ A web-based chatbot management system built with Rasa and Flask. Upload document
 
 ## API Endpoints
 
-- `POST /register` - User registration
-- `POST /login` - User login
-- `POST /save` - Save training data
-- `GET /nlu` - Get intents
-- `GET /domain` - Get responses
+| Method | Endpoint    | Description         |
+|--------|-------------|---------------------|
+| POST   | /register   | User registration   |
+| POST   | /login      | User login          |
+| POST   | /save       | Save training data  |
+| GET    | /nlu        | Get intents         |
+| GET    | /domain     | Get responses       |
 
 ## Project Structure
 
-- `app.py` - Main Flask application
-- `main_file.py` - Document processing
-- `actions/` - Rasa custom actions
-- `data/` - Training data
-- `static/web/` - Web interface
-- `models/` - Trained models
->>>>>>> aab4b54 (initial commit)
+```
+├── app.py              # Main Flask application
+├── main_file.py        # Document processing
+├── actions/            # Rasa custom actions
+├── data/               # Training data
+├── static/web/         # Web interface
+└── models/             # Trained models
+```
